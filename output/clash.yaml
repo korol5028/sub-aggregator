@@ -1787,7 +1787,7 @@
    }
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 52",
+   "name": "🇷🇺 Россия | speedvpn",
    "type": "vless",
    "server": "31.76.35.49",
    "port": 443,
@@ -1804,7 +1804,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 12",
+   "name": "🇳🇱 Нидерланды | speedvpn",
    "type": "vless",
    "server": "160.5.218.3",
    "port": 5011,
@@ -1821,7 +1821,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 10",
+   "name": "🇵🇱 Польша | speedvpn",
    "type": "vless",
    "server": "193.233.112.223",
    "port": 8443,
@@ -1838,7 +1838,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇬 Сингапур | vlessforu 2",
+   "name": "🇸🇬 Сингапур | speedvpn",
    "type": "vless",
    "server": "160.191.224.105",
    "port": 443,
@@ -1855,7 +1855,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇸 Испания | vlessforu",
+   "name": "🇪🇸 Испания | speedvpn",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 8443,
@@ -1872,7 +1872,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 2",
+   "name": "🇪🇪 Эстония | speedvpn",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 443,
@@ -1889,7 +1889,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 53",
+   "name": "🇷🇺 Россия | speedvpn 2",
    "type": "vless",
    "server": "193.233.112.223",
    "port": 8443,
@@ -1906,7 +1906,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 11",
+   "name": "🇵🇱 Польша | speedvpn 2",
    "type": "vless",
    "server": "knutgzqzhf.liberty-nodes.online",
    "port": 443,
@@ -1923,7 +1923,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🌐 Другое | vlessforu 36",
+   "name": "🌐 Другое | speedvpn",
    "type": "vless",
    "server": "api.mediasvyaz.cc",
    "port": 443,
@@ -1940,7 +1940,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇺LTE | vlessforu 40",
+   "name": "🇪🇺LTE | speedvpn",
    "type": "vless",
    "server": "176.114.83.149",
    "port": 443,
@@ -1956,7 +1956,7 @@
    ]
   },
   {
-   "name": "🌐 Другое | vlessforu 37",
+   "name": "🌐 Другое | Pizdukvpn",
    "type": "vless",
    "server": "178.130.46.218",
    "port": 443,
@@ -1973,7 +1973,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🌐 Другое | vlessforu 39",
+   "name": "🌐 Другое | Pizdukvpn 3",
    "type": "vless",
    "server": "143.246.200.104",
    "port": 443,
@@ -1986,7 +1986,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🌐 Другое | vlessforu 40",
+   "name": "🌐 Другое | Pizdukvpn 4",
    "type": "vless",
    "server": "38.180.39.175",
    "port": 443,
@@ -2003,7 +2003,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🌐 Другое | vlessforu 41",
+   "name": "🌐 Другое | Pizdukvpn 5",
    "type": "vless",
    "server": "45.144.54.77",
    "port": 443,
@@ -2019,7 +2019,7 @@
    }
   },
   {
-   "name": "🌐 Другое | vlessforu 42",
+   "name": "🌐 Другое | Pizdukvpn 6",
    "type": "vless",
    "server": "34.100.131.52",
    "port": 8443,
@@ -2038,7 +2038,7 @@
    }
   },
   {
-   "name": "🌐 Другое | vlessforu 43",
+   "name": "🌐 Другое | Pizdukvpn 7",
    "type": "vless",
    "server": "216.40.85.6",
    "port": 36265,
@@ -2056,7 +2056,7 @@
    }
   },
   {
-   "name": "🇺🇸 США | vlessforu 20",
+   "name": "🇺🇸 США | Pizdukvpn",
    "type": "vless",
    "server": "164.5.225.86",
    "port": 443,
@@ -2075,7 +2075,7 @@
    }
   },
   {
-   "name": "🇺🇸 США | vlessforu 23",
+   "name": "🇺🇸 США | Pizdukvpn 4",
    "type": "vless",
    "server": "91.193.233.86",
    "port": 443,
@@ -2092,7 +2092,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 24",
+   "name": "🇺🇸 США | Pizdukvpn 5",
    "type": "vless",
    "server": "186.244.245.117",
    "port": 443,
@@ -2109,7 +2109,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 25",
+   "name": "🇺🇸 США | Pizdukvpn 6",
    "type": "vless",
    "server": "198.12.109.33",
    "port": 2096,
@@ -2126,7 +2126,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 26",
+   "name": "🇺🇸 США | Pizdukvpn 7",
    "type": "vless",
    "server": "138.124.26.116",
    "port": 8880,
@@ -2142,7 +2142,7 @@
    }
   },
   {
-   "name": "🇺🇸 США | vlessforu 27",
+   "name": "🇺🇸 США | Pizdukvpn 8",
    "type": "vless",
    "server": "87.58.203.180",
    "port": 8443,
@@ -2159,7 +2159,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 23",
+   "name": "🇩🇪 Германия | Pizdukvpn 2",
    "type": "vless",
    "server": "206.1.96.41",
    "port": 443,
@@ -2176,7 +2176,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 24",
+   "name": "🇩🇪 Германия | Pizdukvpn 3",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 24445,
@@ -2193,7 +2193,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 26",
+   "name": "🇩🇪 Германия | Pizdukvpn 5",
    "type": "vless",
    "server": "31.76.35.49",
    "port": 443,
@@ -2210,7 +2210,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 27",
+   "name": "🇩🇪 Германия | Pizdukvpn 6",
    "type": "vless",
    "server": "179.236.128.39",
    "port": 3479,
@@ -2227,7 +2227,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 12",
+   "name": "🇫🇮 Финляндия | Pizdukvpn 2",
    "type": "vless",
    "server": "153.56.231.100",
    "port": 443,
@@ -2244,7 +2244,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 13",
+   "name": "🇫🇮 Финляндия | Pizdukvpn 3",
    "type": "vless",
    "server": "153.56.231.100",
    "port": 443,
@@ -2263,7 +2263,7 @@
    }
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 16",
+   "name": "🇫🇮 Финляндия | Pizdukvpn 6",
    "type": "vless",
    "server": "165.231.99.131",
    "port": 443,
@@ -2279,7 +2279,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 13",
+   "name": "🇳🇱 Нидерланды | Pizdukvpn",
    "type": "vless",
    "server": "193.27.90.244",
    "port": 443,
@@ -2292,7 +2292,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 14",
+   "name": "🇳🇱 Нидерланды | Pizdukvpn 2",
    "type": "vless",
    "server": "83.171.241.163",
    "port": 25497,
@@ -2309,7 +2309,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 16",
+   "name": "🇳🇱 Нидерланды | Pizdukvpn 4",
    "type": "vless",
    "server": "135.126.12.63",
    "port": 443,
@@ -2326,7 +2326,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 17",
+   "name": "🇳🇱 Нидерланды | Pizdukvpn 5",
    "type": "vless",
    "server": "153.56.231.170",
    "port": 443,
@@ -2342,7 +2342,7 @@
    }
   },
   {
-   "name": "🇯🇵 Япония | vlessforu",
+   "name": "🇯🇵 Япония | Pizdukvpn",
    "type": "vless",
    "server": "45.91.54.166",
    "port": 35812,
@@ -2361,7 +2361,7 @@
    }
   },
   {
-   "name": "🇯🇵 Япония | vlessforu 3",
+   "name": "🇯🇵 Япония | Pizdukvpn 3",
    "type": "vless",
    "server": "129.225.195.40",
    "port": 443,
@@ -2374,7 +2374,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇯🇵 Япония | vlessforu 4",
+   "name": "🇯🇵 Япония | Pizdukvpn 4",
    "type": "vless",
    "server": "69.63.209.240",
    "port": 14295,
@@ -2392,7 +2392,7 @@
    }
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 12",
+   "name": "🇵🇱 Польша | Pizdukvpn",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 24446,
@@ -2409,7 +2409,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 14",
+   "name": "🇵🇱 Польша | Pizdukvpn 3",
    "type": "vless",
    "server": "2.27.171.120",
    "port": 443,
@@ -2426,7 +2426,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇭🇰 Гонконг | vlessforu 2",
+   "name": "🇭🇰 Гонконг | Pizdukvpn",
    "type": "vless",
    "server": "139.28.168.7",
    "port": 443,
@@ -2443,7 +2443,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇭🇰 Гонконг | vlessforu 3",
+   "name": "🇭🇰 Гонконг | Pizdukvpn 2",
    "type": "vless",
    "server": "139.28.168.110",
    "port": 443,
@@ -2460,7 +2460,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇮🇳 Индия | vlessforu",
+   "name": "🇮🇳 Индия | Pizdukvpn",
    "type": "vless",
    "server": "34.100.131.52",
    "port": 443,
@@ -2477,7 +2477,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇮🇳 Индия | vlessforu 2",
+   "name": "🇮🇳 Индия | Pizdukvpn 2",
    "type": "vless",
    "server": "188.114.97.3",
    "port": 443,
@@ -2495,7 +2495,7 @@
    }
   },
   {
-   "name": "🇸🇬 Сингапур | vlessforu 3",
+   "name": "🇸🇬 Сингапур | Pizdukvpn",
    "type": "vless",
    "server": "170.114.45.6",
    "port": 443,
@@ -2513,7 +2513,7 @@
    }
   },
   {
-   "name": "🇸🇬 Сингапур | vlessforu 4",
+   "name": "🇸🇬 Сингапур | Pizdukvpn 2",
    "type": "vless",
    "server": "160.191.224.105",
    "port": 443,
@@ -2530,7 +2530,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇹🇷 Турция | vlessforu 10",
+   "name": "🇹🇷 Турция | Pizdukvpn 2",
    "type": "vless",
    "server": "38.17.65.244",
    "port": 443,
@@ -2547,7 +2547,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 4",
+   "name": "🇫🇷 Франция | Pizdukvpn 2",
    "type": "vless",
    "server": "199.19.77.70",
    "port": 443,
@@ -2566,7 +2566,7 @@
    }
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 3",
+   "name": "🇪🇪 Эстония | Pizdukvpn",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 8443,
@@ -2583,7 +2583,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇬🇧 Великобритания | vlessforu 3",
+   "name": "🇬🇧 Великобритания | Pizdukvpn",
    "type": "vless",
    "server": "136.176.68.179",
    "port": 443,
@@ -2600,7 +2600,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇸 Испания | vlessforu 2",
+   "name": "🇪🇸 Испания | Pizdukvpn",
    "type": "vless",
    "server": "164.5.225.105",
    "port": 443,
@@ -2619,7 +2619,7 @@
    }
   },
   {
-   "name": "🇲🇩 MD | vlessforu",
+   "name": "🇲🇩 MD | Pizdukvpn",
    "type": "vless",
    "server": "143.246.200.104",
    "port": 443,
@@ -2632,7 +2632,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 54",
+   "name": "🇷🇺 Россия | Pizdukvpn",
    "type": "vless",
    "server": "185.12.127.163",
    "port": 443,
@@ -2649,7 +2649,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇨🇿 Чехия | vlessforu",
+   "name": "🇨🇿 Чехия | Pizdukvpn",
    "type": "vless",
    "server": "45.91.54.166",
    "port": 34812,
@@ -2668,7 +2668,7 @@
    }
   },
   {
-   "name": "🇨🇭 Швейцария | vlessforu",
+   "name": "🇨🇭 Швейцария | Pizdukvpn",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 443,
@@ -2685,7 +2685,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 5",
+   "name": "🇸🇪 Швеция | Pizdukvpn",
    "type": "vless",
    "server": "206.168.213.212",
    "port": 443,
@@ -2702,7 +2702,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 16",
+   "name": "🇵🇱 Польша | Роскомпозор 2",
    "type": "vless",
    "server": "193.233.112.223",
    "port": 8443,
@@ -2719,7 +2719,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 28",
+   "name": "🇩🇪 Германия | Роскомпозор",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2740,7 +2740,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 24",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 7",
    "type": "vless",
    "server": "95.129.236.149",
    "port": 443,
@@ -2761,7 +2761,7 @@
    }
   },
   {
-   "name": "🇰🇿 Казахстан | vlessforu 2",
+   "name": "🇰🇿 Казахстан | Роскомпозор",
    "type": "vless",
    "server": "194.87.138.206",
    "port": 443,
@@ -2778,7 +2778,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 29",
+   "name": "🇩🇪 Германия | Роскомпозор 2",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2799,7 +2799,7 @@
    }
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 55",
+   "name": "🇷🇺 Россия | Роскомпозор",
    "type": "vless",
    "server": "95.174.92.199",
    "port": 443,
@@ -2816,7 +2816,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 30",
+   "name": "🇩🇪 Германия | Роскомпозор 3",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2837,7 +2837,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 31",
+   "name": "🇩🇪 Германия | Роскомпозор 4",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2858,7 +2858,7 @@
    }
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 17",
+   "name": "🇵🇱 Польша | Роскомпозор 3",
    "type": "vless",
    "server": "176.114.83.149",
    "port": 443,
@@ -2874,7 +2874,7 @@
    ]
   },
   {
-   "name": "🇦🇹 Австрия | vlessforu 2",
+   "name": "🇦🇹 Австрия | Роскомпозор",
    "type": "vless",
    "server": "185.86.147.77",
    "port": 10091,
@@ -2891,7 +2891,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 32",
+   "name": "🇩🇪 Германия | Роскомпозор 5",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2912,7 +2912,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 33",
+   "name": "🇩🇪 Германия | Роскомпозор 6",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2933,7 +2933,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 34",
+   "name": "🇩🇪 Германия | Роскомпозор 7",
    "type": "vless",
    "server": "87.242.94.32",
    "port": 8448,
@@ -2950,7 +2950,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 25",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 8",
    "type": "vless",
    "server": "160.5.218.3",
    "port": 5011,
@@ -2967,7 +2967,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 35",
+   "name": "🇩🇪 Германия | Роскомпозор 8",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -2988,7 +2988,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 36",
+   "name": "🇩🇪 Германия | Роскомпозор 9",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -3009,7 +3009,7 @@
    }
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 18",
+   "name": "🇵🇱 Польша | Роскомпозор 4",
    "type": "vless",
    "server": "185.178.208.140",
    "port": 443,
@@ -3030,7 +3030,7 @@
    }
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 19",
+   "name": "🇵🇱 Польша | Роскомпозор 5",
    "type": "vless",
    "server": "185.178.208.140",
    "port": 443,
@@ -3051,7 +3051,7 @@
    }
   },
   {
-   "name": "🇨🇭 Швейцария | vlessforu 2",
+   "name": "🇨🇭 Швейцария | Роскомпозор",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 443,
@@ -3068,7 +3068,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 37",
+   "name": "🇩🇪 Германия | Роскомпозор 10",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 24445,
@@ -3085,7 +3085,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 5",
+   "name": "🇫🇷 Франция | Роскомпозор",
    "type": "vless",
    "server": "160.5.218.73",
    "port": 5011,
@@ -3102,7 +3102,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 4",
+   "name": "🇪🇪 Эстония | Роскомпозор",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 8443,
@@ -3119,7 +3119,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 38",
+   "name": "🇩🇪 Германия | Роскомпозор 11",
    "type": "vless",
    "server": "168.113.142.147",
    "port": 2096,
@@ -3140,7 +3140,7 @@
    }
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 20",
+   "name": "🇵🇱 Польша | Роскомпозор 6",
    "type": "vless",
    "server": "89.223.6.106",
    "port": 24446,
@@ -3157,7 +3157,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 21",
+   "name": "🇵🇱 Польша | Роскомпозор 7",
    "type": "vless",
    "server": "185.178.208.140",
    "port": 443,
@@ -3178,7 +3178,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 26",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 9",
    "type": "vless",
    "server": "129.101.99.149",
    "port": 443,
@@ -3197,7 +3197,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 39",
+   "name": "🇩🇪 Германия | Роскомпозор 12",
    "type": "vless",
    "server": "160.5.219.150",
    "port": 8443,
@@ -3218,7 +3218,7 @@
    }
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 56",
+   "name": "🇷🇺 Россия | Роскомпозор 2",
    "type": "vless",
    "server": "5.59.204.19",
    "port": 443,
@@ -3235,7 +3235,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 5",
+   "name": "🇪🇪 Эстония | Роскомпозор 2",
    "type": "vless",
    "server": "176.109.103.20",
    "port": 8452,
@@ -3252,7 +3252,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 22",
+   "name": "🇵🇱 Польша | Роскомпозор 8",
    "type": "vless",
    "server": "185.178.208.140",
    "port": 443,
@@ -3273,7 +3273,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 27",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 10",
    "type": "vless",
    "server": "5.42.103.28",
    "port": 9471,
@@ -3291,7 +3291,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 40",
+   "name": "🇩🇪 Германия | Роскомпозор 13",
    "type": "vless",
    "server": "87.228.92.188",
    "port": 7443,
@@ -3308,7 +3308,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇰🇿 Казахстан | vlessforu 4",
+   "name": "🇰🇿 Казахстан | Роскомпозор 3",
    "type": "vless",
    "server": "129.101.97.3",
    "port": 8443,
@@ -3327,7 +3327,7 @@
    }
   },
   {
-   "name": "🇨🇿 Чехия | vlessforu 2",
+   "name": "🇨🇿 Чехия | Роскомпозор",
    "type": "vless",
    "server": "51.250.88.208",
    "port": 27812,
@@ -3346,7 +3346,7 @@
    }
   },
   {
-   "name": "🇨🇿 Чехия | vlessforu 3",
+   "name": "🇨🇿 Чехия | Роскомпозор 2",
    "type": "vless",
    "server": "51.250.88.208",
    "port": 27812,
@@ -3365,7 +3365,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 41",
+   "name": "🇩🇪 Германия | Роскомпозор 14",
    "type": "vless",
    "server": "45.144.54.77",
    "port": 443,
@@ -3381,7 +3381,7 @@
    }
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 6",
+   "name": "🇸🇪 Швеция | Роскомпозор",
    "type": "vless",
    "server": "193.124.125.45",
    "port": 443,
@@ -3398,7 +3398,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇰🇿 Казахстан | vlessforu 5",
+   "name": "🇰🇿 Казахстан | Роскомпозор 4",
    "type": "vless",
    "server": "82.202.157.252",
    "port": 443,
@@ -3415,7 +3415,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 19",
+   "name": "🇫🇮 Финляндия | Роскомпозор 3",
    "type": "vless",
    "server": "185.178.208.140",
    "port": 443,
@@ -3436,7 +3436,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 42",
+   "name": "🇩🇪 Германия | Роскомпозор 15",
    "type": "vless",
    "server": "168.113.142.147",
    "port": 9443,
@@ -3457,7 +3457,7 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 43",
+   "name": "🇩🇪 Германия | Роскомпозор 16",
    "type": "vless",
    "server": "37.139.42.179",
    "port": 443,
@@ -3478,7 +3478,7 @@
    }
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 6",
+   "name": "🇪🇪 Эстония | Роскомпозор 3",
    "type": "vless",
    "server": "188.225.78.217",
    "port": 443,
@@ -3495,7 +3495,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 7",
+   "name": "🇪🇪 Эстония | Роскомпозор 4",
    "type": "vless",
    "server": "185.229.9.159",
    "port": 443,
@@ -3512,7 +3512,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 44",
+   "name": "🇩🇪 Германия | Роскомпозор 17",
    "type": "vless",
    "server": "46.254.17.195",
    "port": 30131,
@@ -3529,7 +3529,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 45",
+   "name": "🇩🇪 Германия | Роскомпозор 18",
    "type": "vless",
    "server": "46.254.17.195",
    "port": 30132,
@@ -3546,7 +3546,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 28",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 11",
    "type": "vless",
    "server": "72.56.234.209",
    "port": 443,
@@ -3563,7 +3563,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 29",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 12",
    "type": "vless",
    "server": "188.225.35.86",
    "port": 443,
@@ -3580,7 +3580,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 23",
+   "name": "🇵🇱 Польша | Роскомпозор 9",
    "type": "vless",
    "server": "94.139.255.189",
    "port": 443,
@@ -3601,7 +3601,7 @@
    }
   },
   {
-   "name": "🇱🇻 Латвия | vlessforu 3",
+   "name": "🇱🇻 Латвия | Роскомпозор 2",
    "type": "vless",
    "server": "188.225.38.113",
    "port": 23679,
@@ -3618,7 +3618,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 24",
+   "name": "🇵🇱 Польша | Роскомпозор 10",
    "type": "vless",
    "server": "194.55.239.47",
    "port": 443,
@@ -3635,7 +3635,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 6",
+   "name": "🇫🇷 Франция | Роскомпозор 2",
    "type": "vless",
    "server": "188.225.32.127",
    "port": 443,
@@ -3652,7 +3652,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 25",
+   "name": "🇵🇱 Польша | Роскомпозор 11",
    "type": "vless",
    "server": "191.44.54.236",
    "port": 9043,
@@ -3669,7 +3669,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 46",
+   "name": "🇩🇪 Германия | Роскомпозор 19",
    "type": "vless",
    "server": "188.225.73.146",
    "port": 443,
@@ -3686,7 +3686,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 7",
+   "name": "🇸🇪 Швеция | Роскомпозор 2",
    "type": "vless",
    "server": "31.129.42.174",
    "port": 443,
@@ -3703,7 +3703,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 7",
+   "name": "🇫🇷 Франция | Роскомпозор 3",
    "type": "vless",
    "server": "188.225.78.57",
    "port": 443,
@@ -3720,7 +3720,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 30",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 13",
    "type": "vless",
    "server": "78.159.250.230",
    "port": 443,
@@ -3737,7 +3737,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 26",
+   "name": "🇵🇱 Польша | Роскомпозор 12",
    "type": "vless",
    "server": "171.22.74.2",
    "port": 443,
@@ -3758,7 +3758,7 @@
    }
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 20",
+   "name": "🇫🇮 Финляндия | Роскомпозор 4",
    "type": "vless",
    "server": "188.225.27.75",
    "port": 8443,
@@ -3777,7 +3777,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 31",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 14",
    "type": "vless",
    "server": "185.86.147.76",
    "port": 443,
@@ -3796,7 +3796,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 32",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 15",
    "type": "vless",
    "server": "146.158.68.188",
    "port": 443,
@@ -3813,7 +3813,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 27",
+   "name": "🇵🇱 Польша | Роскомпозор 13",
    "type": "vless",
    "server": "37.143.15.213",
    "port": 443,
@@ -3832,7 +3832,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 33",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 16",
    "type": "vless",
    "server": "185.86.145.119",
    "port": 10473,
@@ -3849,7 +3849,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 34",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 17",
    "type": "vless",
    "server": "87.228.32.17",
    "port": 443,
@@ -3866,7 +3866,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 21",
+   "name": "🇫🇮 Финляндия | Роскомпозор 5",
    "type": "vless",
    "server": "45.144.178.33",
    "port": 2053,
@@ -3883,7 +3883,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 8",
+   "name": "🇸🇪 Швеция | Роскомпозор 3",
    "type": "vless",
    "server": "45.144.178.33",
    "port": 8443,
@@ -3900,7 +3900,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 47",
+   "name": "🇩🇪 Германия | Роскомпозор 20",
    "type": "vless",
    "server": "45.144.178.33",
    "port": 443,
@@ -3917,7 +3917,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 28",
+   "name": "🇵🇱 Польша | Роскомпозор 14",
    "type": "vless",
    "server": "45.144.178.33",
    "port": 10443,
@@ -3934,7 +3934,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 35",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 18",
    "type": "vless",
    "server": "129.101.99.149",
    "port": 443,
@@ -3953,7 +3953,7 @@
    }
   },
   {
-   "name": "🇹🇷 Турция | vlessforu 11",
+   "name": "🇹🇷 Турция | Роскомпозор",
    "type": "vless",
    "server": "82.202.157.57",
    "port": 443,
@@ -3970,7 +3970,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 36",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 19",
    "type": "vless",
    "server": "188.225.58.244",
    "port": 443,
@@ -3986,7 +3986,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇮🇪 IE | vlessforu",
+   "name": "🇮🇪 IE | Роскомпозор",
    "type": "vless",
    "server": "200.165.237.210",
    "port": 443,
@@ -4005,7 +4005,7 @@
    }
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 37",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 20",
    "type": "vless",
    "server": "45.132.177.15",
    "port": 443,
@@ -4022,7 +4022,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 29",
+   "name": "🇵🇱 Польша | Роскомпозор 15",
    "type": "vless",
    "server": "188.225.38.248",
    "port": 443,
@@ -4039,7 +4039,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 38",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 21",
    "type": "vless",
    "server": "37.18.14.144",
    "port": 443,
@@ -4056,7 +4056,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 48",
+   "name": "🇩🇪 Германия | Роскомпозор 21",
    "type": "vless",
    "server": "188.225.73.146",
    "port": 443,
@@ -4073,7 +4073,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 39",
+   "name": "🇳🇱 Нидерланды | Роскомпозор 22",
    "type": "vless",
    "server": "171.22.134.252",
    "port": 443,
@@ -4090,7 +4090,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 30",
+   "name": "🇵🇱 Польша | Роскомпозор 16",
    "type": "vless",
    "server": "160.5.217.75",
    "port": 443,
@@ -4111,7 +4111,7 @@
    }
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 9",
+   "name": "🇸🇪 Швеция | Роскомпозор 4",
    "type": "vless",
    "server": "188.130.231.29",
    "port": 8508,
@@ -4128,7 +4128,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 10",
+   "name": "🇸🇪 Швеция | Роскомпозор 5",
    "type": "vless",
    "server": "188.130.231.33",
    "port": 8508,
@@ -4145,7 +4145,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🌐 Другое | vlessforu 45",
+   "name": "🌐 Другое | Роскомпозор",
    "type": "vless",
    "server": "188.225.37.75",
    "port": 443,
@@ -4274,140 +4274,140 @@
     "🇫🇮 Финляндия | vlessforu 10",
     "🇵🇱 Польша | vlessforu 9",
     "🇷🇺 Россия | vlessforu 51",
-    "🇷🇺 Россия | vlessforu 52",
-    "🇳🇱 Нидерланды | vlessforu 12",
-    "🇵🇱 Польша | vlessforu 10",
-    "🇸🇬 Сингапур | vlessforu 2",
-    "🇪🇸 Испания | vlessforu",
-    "🇪🇪 Эстония | vlessforu 2",
-    "🇷🇺 Россия | vlessforu 53",
-    "🇵🇱 Польша | vlessforu 11",
-    "🌐 Другое | vlessforu 36",
-    "🇪🇺LTE | vlessforu 40",
-    "🌐 Другое | vlessforu 37",
-    "🌐 Другое | vlessforu 39",
-    "🌐 Другое | vlessforu 40",
-    "🌐 Другое | vlessforu 41",
-    "🌐 Другое | vlessforu 42",
-    "🌐 Другое | vlessforu 43",
-    "🇺🇸 США | vlessforu 20",
-    "🇺🇸 США | vlessforu 23",
-    "🇺🇸 США | vlessforu 24",
-    "🇺🇸 США | vlessforu 25",
-    "🇺🇸 США | vlessforu 26",
-    "🇺🇸 США | vlessforu 27",
-    "🇩🇪 Германия | vlessforu 23",
-    "🇩🇪 Германия | vlessforu 24",
-    "🇩🇪 Германия | vlessforu 26",
-    "🇩🇪 Германия | vlessforu 27",
-    "🇫🇮 Финляндия | vlessforu 12",
-    "🇫🇮 Финляндия | vlessforu 13",
-    "🇫🇮 Финляндия | vlessforu 16",
-    "🇳🇱 Нидерланды | vlessforu 13",
-    "🇳🇱 Нидерланды | vlessforu 14",
-    "🇳🇱 Нидерланды | vlessforu 16",
-    "🇳🇱 Нидерланды | vlessforu 17",
-    "🇯🇵 Япония | vlessforu",
-    "🇯🇵 Япония | vlessforu 3",
-    "🇯🇵 Япония | vlessforu 4",
-    "🇵🇱 Польша | vlessforu 12",
-    "🇵🇱 Польша | vlessforu 14",
-    "🇭🇰 Гонконг | vlessforu 2",
-    "🇭🇰 Гонконг | vlessforu 3",
-    "🇮🇳 Индия | vlessforu",
-    "🇮🇳 Индия | vlessforu 2",
-    "🇸🇬 Сингапур | vlessforu 3",
-    "🇸🇬 Сингапур | vlessforu 4",
-    "🇹🇷 Турция | vlessforu 10",
-    "🇫🇷 Франция | vlessforu 4",
-    "🇪🇪 Эстония | vlessforu 3",
-    "🇬🇧 Великобритания | vlessforu 3",
-    "🇪🇸 Испания | vlessforu 2",
-    "🇲🇩 MD | vlessforu",
-    "🇷🇺 Россия | vlessforu 54",
-    "🇨🇿 Чехия | vlessforu",
-    "🇨🇭 Швейцария | vlessforu",
-    "🇸🇪 Швеция | vlessforu 5",
-    "🇵🇱 Польша | vlessforu 16",
-    "🇩🇪 Германия | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 24",
-    "🇰🇿 Казахстан | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 29",
-    "🇷🇺 Россия | vlessforu 55",
-    "🇩🇪 Германия | vlessforu 30",
-    "🇩🇪 Германия | vlessforu 31",
-    "🇵🇱 Польша | vlessforu 17",
-    "🇦🇹 Австрия | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 32",
-    "🇩🇪 Германия | vlessforu 33",
-    "🇩🇪 Германия | vlessforu 34",
-    "🇳🇱 Нидерланды | vlessforu 25",
-    "🇩🇪 Германия | vlessforu 35",
-    "🇩🇪 Германия | vlessforu 36",
-    "🇵🇱 Польша | vlessforu 18",
-    "🇵🇱 Польша | vlessforu 19",
-    "🇨🇭 Швейцария | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 37",
-    "🇫🇷 Франция | vlessforu 5",
-    "🇪🇪 Эстония | vlessforu 4",
-    "🇩🇪 Германия | vlessforu 38",
-    "🇵🇱 Польша | vlessforu 20",
-    "🇵🇱 Польша | vlessforu 21",
-    "🇳🇱 Нидерланды | vlessforu 26",
-    "🇩🇪 Германия | vlessforu 39",
-    "🇷🇺 Россия | vlessforu 56",
-    "🇪🇪 Эстония | vlessforu 5",
-    "🇵🇱 Польша | vlessforu 22",
-    "🇳🇱 Нидерланды | vlessforu 27",
-    "🇩🇪 Германия | vlessforu 40",
-    "🇰🇿 Казахстан | vlessforu 4",
-    "🇨🇿 Чехия | vlessforu 2",
-    "🇨🇿 Чехия | vlessforu 3",
-    "🇩🇪 Германия | vlessforu 41",
-    "🇸🇪 Швеция | vlessforu 6",
-    "🇰🇿 Казахстан | vlessforu 5",
-    "🇫🇮 Финляндия | vlessforu 19",
-    "🇩🇪 Германия | vlessforu 42",
-    "🇩🇪 Германия | vlessforu 43",
-    "🇪🇪 Эстония | vlessforu 6",
-    "🇪🇪 Эстония | vlessforu 7",
-    "🇩🇪 Германия | vlessforu 44",
-    "🇩🇪 Германия | vlessforu 45",
-    "🇳🇱 Нидерланды | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 29",
-    "🇵🇱 Польша | vlessforu 23",
-    "🇱🇻 Латвия | vlessforu 3",
-    "🇵🇱 Польша | vlessforu 24",
-    "🇫🇷 Франция | vlessforu 6",
-    "🇵🇱 Польша | vlessforu 25",
-    "🇩🇪 Германия | vlessforu 46",
-    "🇸🇪 Швеция | vlessforu 7",
-    "🇫🇷 Франция | vlessforu 7",
-    "🇳🇱 Нидерланды | vlessforu 30",
-    "🇵🇱 Польша | vlessforu 26",
-    "🇫🇮 Финляндия | vlessforu 20",
-    "🇳🇱 Нидерланды | vlessforu 31",
-    "🇳🇱 Нидерланды | vlessforu 32",
-    "🇵🇱 Польша | vlessforu 27",
-    "🇳🇱 Нидерланды | vlessforu 33",
-    "🇳🇱 Нидерланды | vlessforu 34",
-    "🇫🇮 Финляндия | vlessforu 21",
-    "🇸🇪 Швеция | vlessforu 8",
-    "🇩🇪 Германия | vlessforu 47",
-    "🇵🇱 Польша | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 35",
-    "🇹🇷 Турция | vlessforu 11",
-    "🇳🇱 Нидерланды | vlessforu 36",
-    "🇮🇪 IE | vlessforu",
-    "🇳🇱 Нидерланды | vlessforu 37",
-    "🇵🇱 Польша | vlessforu 29",
-    "🇳🇱 Нидерланды | vlessforu 38",
-    "🇩🇪 Германия | vlessforu 48",
-    "🇳🇱 Нидерланды | vlessforu 39",
-    "🇵🇱 Польша | vlessforu 30",
-    "🇸🇪 Швеция | vlessforu 9",
-    "🇸🇪 Швеция | vlessforu 10",
-    "🌐 Другое | vlessforu 45"
+    "🇷🇺 Россия | speedvpn",
+    "🇳🇱 Нидерланды | speedvpn",
+    "🇵🇱 Польша | speedvpn",
+    "🇸🇬 Сингапур | speedvpn",
+    "🇪🇸 Испания | speedvpn",
+    "🇪🇪 Эстония | speedvpn",
+    "🇷🇺 Россия | speedvpn 2",
+    "🇵🇱 Польша | speedvpn 2",
+    "🌐 Другое | speedvpn",
+    "🇪🇺LTE | speedvpn",
+    "🌐 Другое | Pizdukvpn",
+    "🌐 Другое | Pizdukvpn 3",
+    "🌐 Другое | Pizdukvpn 4",
+    "🌐 Другое | Pizdukvpn 5",
+    "🌐 Другое | Pizdukvpn 6",
+    "🌐 Другое | Pizdukvpn 7",
+    "🇺🇸 США | Pizdukvpn",
+    "🇺🇸 США | Pizdukvpn 4",
+    "🇺🇸 США | Pizdukvpn 5",
+    "🇺🇸 США | Pizdukvpn 6",
+    "🇺🇸 США | Pizdukvpn 7",
+    "🇺🇸 США | Pizdukvpn 8",
+    "🇩🇪 Германия | Pizdukvpn 2",
+    "🇩🇪 Германия | Pizdukvpn 3",
+    "🇩🇪 Германия | Pizdukvpn 5",
+    "🇩🇪 Германия | Pizdukvpn 6",
+    "🇫🇮 Финляндия | Pizdukvpn 2",
+    "🇫🇮 Финляндия | Pizdukvpn 3",
+    "🇫🇮 Финляндия | Pizdukvpn 6",
+    "🇳🇱 Нидерланды | Pizdukvpn",
+    "🇳🇱 Нидерланды | Pizdukvpn 2",
+    "🇳🇱 Нидерланды | Pizdukvpn 4",
+    "🇳🇱 Нидерланды | Pizdukvpn 5",
+    "🇯🇵 Япония | Pizdukvpn",
+    "🇯🇵 Япония | Pizdukvpn 3",
+    "🇯🇵 Япония | Pizdukvpn 4",
+    "🇵🇱 Польша | Pizdukvpn",
+    "🇵🇱 Польша | Pizdukvpn 3",
+    "🇭🇰 Гонконг | Pizdukvpn",
+    "🇭🇰 Гонконг | Pizdukvpn 2",
+    "🇮🇳 Индия | Pizdukvpn",
+    "🇮🇳 Индия | Pizdukvpn 2",
+    "🇸🇬 Сингапур | Pizdukvpn",
+    "🇸🇬 Сингапур | Pizdukvpn 2",
+    "🇹🇷 Турция | Pizdukvpn 2",
+    "🇫🇷 Франция | Pizdukvpn 2",
+    "🇪🇪 Эстония | Pizdukvpn",
+    "🇬🇧 Великобритания | Pizdukvpn",
+    "🇪🇸 Испания | Pizdukvpn",
+    "🇲🇩 MD | Pizdukvpn",
+    "🇷🇺 Россия | Pizdukvpn",
+    "🇨🇿 Чехия | Pizdukvpn",
+    "🇨🇭 Швейцария | Pizdukvpn",
+    "🇸🇪 Швеция | Pizdukvpn",
+    "🇵🇱 Польша | Роскомпозор 2",
+    "🇩🇪 Германия | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 7",
+    "🇰🇿 Казахстан | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 2",
+    "🇷🇺 Россия | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 4",
+    "🇵🇱 Польша | Роскомпозор 3",
+    "🇦🇹 Австрия | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 5",
+    "🇩🇪 Германия | Роскомпозор 6",
+    "🇩🇪 Германия | Роскомпозор 7",
+    "🇳🇱 Нидерланды | Роскомпозор 8",
+    "🇩🇪 Германия | Роскомпозор 8",
+    "🇩🇪 Германия | Роскомпозор 9",
+    "🇵🇱 Польша | Роскомпозор 4",
+    "🇵🇱 Польша | Роскомпозор 5",
+    "🇨🇭 Швейцария | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 10",
+    "🇫🇷 Франция | Роскомпозор",
+    "🇪🇪 Эстония | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 11",
+    "🇵🇱 Польша | Роскомпозор 6",
+    "🇵🇱 Польша | Роскомпозор 7",
+    "🇳🇱 Нидерланды | Роскомпозор 9",
+    "🇩🇪 Германия | Роскомпозор 12",
+    "🇷🇺 Россия | Роскомпозор 2",
+    "🇪🇪 Эстония | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 8",
+    "🇳🇱 Нидерланды | Роскомпозор 10",
+    "🇩🇪 Германия | Роскомпозор 13",
+    "🇰🇿 Казахстан | Роскомпозор 3",
+    "🇨🇿 Чехия | Роскомпозор",
+    "🇨🇿 Чехия | Роскомпозор 2",
+    "🇩🇪 Германия | Роскомпозор 14",
+    "🇸🇪 Швеция | Роскомпозор",
+    "🇰🇿 Казахстан | Роскомпозор 4",
+    "🇫🇮 Финляндия | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 15",
+    "🇩🇪 Германия | Роскомпозор 16",
+    "🇪🇪 Эстония | Роскомпозор 3",
+    "🇪🇪 Эстония | Роскомпозор 4",
+    "🇩🇪 Германия | Роскомпозор 17",
+    "🇩🇪 Германия | Роскомпозор 18",
+    "🇳🇱 Нидерланды | Роскомпозор 11",
+    "🇳🇱 Нидерланды | Роскомпозор 12",
+    "🇵🇱 Польша | Роскомпозор 9",
+    "🇱🇻 Латвия | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 10",
+    "🇫🇷 Франция | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 11",
+    "🇩🇪 Германия | Роскомпозор 19",
+    "🇸🇪 Швеция | Роскомпозор 2",
+    "🇫🇷 Франция | Роскомпозор 3",
+    "🇳🇱 Нидерланды | Роскомпозор 13",
+    "🇵🇱 Польша | Роскомпозор 12",
+    "🇫🇮 Финляндия | Роскомпозор 4",
+    "🇳🇱 Нидерланды | Роскомпозор 14",
+    "🇳🇱 Нидерланды | Роскомпозор 15",
+    "🇵🇱 Польша | Роскомпозор 13",
+    "🇳🇱 Нидерланды | Роскомпозор 16",
+    "🇳🇱 Нидерланды | Роскомпозор 17",
+    "🇫🇮 Финляндия | Роскомпозор 5",
+    "🇸🇪 Швеция | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 20",
+    "🇵🇱 Польша | Роскомпозор 14",
+    "🇳🇱 Нидерланды | Роскомпозор 18",
+    "🇹🇷 Турция | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 19",
+    "🇮🇪 IE | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 20",
+    "🇵🇱 Польша | Роскомпозор 15",
+    "🇳🇱 Нидерланды | Роскомпозор 21",
+    "🇩🇪 Германия | Роскомпозор 21",
+    "🇳🇱 Нидерланды | Роскомпозор 22",
+    "🇵🇱 Польша | Роскомпозор 16",
+    "🇸🇪 Швеция | Роскомпозор 4",
+    "🇸🇪 Швеция | Роскомпозор 5",
+    "🌐 Другое | Роскомпозор"
    ]
   },
   {
@@ -4519,140 +4519,140 @@
     "🇫🇮 Финляндия | vlessforu 10",
     "🇵🇱 Польша | vlessforu 9",
     "🇷🇺 Россия | vlessforu 51",
-    "🇷🇺 Россия | vlessforu 52",
-    "🇳🇱 Нидерланды | vlessforu 12",
-    "🇵🇱 Польша | vlessforu 10",
-    "🇸🇬 Сингапур | vlessforu 2",
-    "🇪🇸 Испания | vlessforu",
-    "🇪🇪 Эстония | vlessforu 2",
-    "🇷🇺 Россия | vlessforu 53",
-    "🇵🇱 Польша | vlessforu 11",
-    "🌐 Другое | vlessforu 36",
-    "🇪🇺LTE | vlessforu 40",
-    "🌐 Другое | vlessforu 37",
-    "🌐 Другое | vlessforu 39",
-    "🌐 Другое | vlessforu 40",
-    "🌐 Другое | vlessforu 41",
-    "🌐 Другое | vlessforu 42",
-    "🌐 Другое | vlessforu 43",
-    "🇺🇸 США | vlessforu 20",
-    "🇺🇸 США | vlessforu 23",
-    "🇺🇸 США | vlessforu 24",
-    "🇺🇸 США | vlessforu 25",
-    "🇺🇸 США | vlessforu 26",
-    "🇺🇸 США | vlessforu 27",
-    "🇩🇪 Германия | vlessforu 23",
-    "🇩🇪 Германия | vlessforu 24",
-    "🇩🇪 Германия | vlessforu 26",
-    "🇩🇪 Германия | vlessforu 27",
-    "🇫🇮 Финляндия | vlessforu 12",
-    "🇫🇮 Финляндия | vlessforu 13",
-    "🇫🇮 Финляндия | vlessforu 16",
-    "🇳🇱 Нидерланды | vlessforu 13",
-    "🇳🇱 Нидерланды | vlessforu 14",
-    "🇳🇱 Нидерланды | vlessforu 16",
-    "🇳🇱 Нидерланды | vlessforu 17",
-    "🇯🇵 Япония | vlessforu",
-    "🇯🇵 Япония | vlessforu 3",
-    "🇯🇵 Япония | vlessforu 4",
-    "🇵🇱 Польша | vlessforu 12",
-    "🇵🇱 Польша | vlessforu 14",
-    "🇭🇰 Гонконг | vlessforu 2",
-    "🇭🇰 Гонконг | vlessforu 3",
-    "🇮🇳 Индия | vlessforu",
-    "🇮🇳 Индия | vlessforu 2",
-    "🇸🇬 Сингапур | vlessforu 3",
-    "🇸🇬 Сингапур | vlessforu 4",
-    "🇹🇷 Турция | vlessforu 10",
-    "🇫🇷 Франция | vlessforu 4",
-    "🇪🇪 Эстония | vlessforu 3",
-    "🇬🇧 Великобритания | vlessforu 3",
-    "🇪🇸 Испания | vlessforu 2",
-    "🇲🇩 MD | vlessforu",
-    "🇷🇺 Россия | vlessforu 54",
-    "🇨🇿 Чехия | vlessforu",
-    "🇨🇭 Швейцария | vlessforu",
-    "🇸🇪 Швеция | vlessforu 5",
-    "🇵🇱 Польша | vlessforu 16",
-    "🇩🇪 Германия | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 24",
-    "🇰🇿 Казахстан | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 29",
-    "🇷🇺 Россия | vlessforu 55",
-    "🇩🇪 Германия | vlessforu 30",
-    "🇩🇪 Германия | vlessforu 31",
-    "🇵🇱 Польша | vlessforu 17",
-    "🇦🇹 Австрия | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 32",
-    "🇩🇪 Германия | vlessforu 33",
-    "🇩🇪 Германия | vlessforu 34",
-    "🇳🇱 Нидерланды | vlessforu 25",
-    "🇩🇪 Германия | vlessforu 35",
-    "🇩🇪 Германия | vlessforu 36",
-    "🇵🇱 Польша | vlessforu 18",
-    "🇵🇱 Польша | vlessforu 19",
-    "🇨🇭 Швейцария | vlessforu 2",
-    "🇩🇪 Германия | vlessforu 37",
-    "🇫🇷 Франция | vlessforu 5",
-    "🇪🇪 Эстония | vlessforu 4",
-    "🇩🇪 Германия | vlessforu 38",
-    "🇵🇱 Польша | vlessforu 20",
-    "🇵🇱 Польша | vlessforu 21",
-    "🇳🇱 Нидерланды | vlessforu 26",
-    "🇩🇪 Германия | vlessforu 39",
-    "🇷🇺 Россия | vlessforu 56",
-    "🇪🇪 Эстония | vlessforu 5",
-    "🇵🇱 Польша | vlessforu 22",
-    "🇳🇱 Нидерланды | vlessforu 27",
-    "🇩🇪 Германия | vlessforu 40",
-    "🇰🇿 Казахстан | vlessforu 4",
-    "🇨🇿 Чехия | vlessforu 2",
-    "🇨🇿 Чехия | vlessforu 3",
-    "🇩🇪 Германия | vlessforu 41",
-    "🇸🇪 Швеция | vlessforu 6",
-    "🇰🇿 Казахстан | vlessforu 5",
-    "🇫🇮 Финляндия | vlessforu 19",
-    "🇩🇪 Германия | vlessforu 42",
-    "🇩🇪 Германия | vlessforu 43",
-    "🇪🇪 Эстония | vlessforu 6",
-    "🇪🇪 Эстония | vlessforu 7",
-    "🇩🇪 Германия | vlessforu 44",
-    "🇩🇪 Германия | vlessforu 45",
-    "🇳🇱 Нидерланды | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 29",
-    "🇵🇱 Польша | vlessforu 23",
-    "🇱🇻 Латвия | vlessforu 3",
-    "🇵🇱 Польша | vlessforu 24",
-    "🇫🇷 Франция | vlessforu 6",
-    "🇵🇱 Польша | vlessforu 25",
-    "🇩🇪 Германия | vlessforu 46",
-    "🇸🇪 Швеция | vlessforu 7",
-    "🇫🇷 Франция | vlessforu 7",
-    "🇳🇱 Нидерланды | vlessforu 30",
-    "🇵🇱 Польша | vlessforu 26",
-    "🇫🇮 Финляндия | vlessforu 20",
-    "🇳🇱 Нидерланды | vlessforu 31",
-    "🇳🇱 Нидерланды | vlessforu 32",
-    "🇵🇱 Польша | vlessforu 27",
-    "🇳🇱 Нидерланды | vlessforu 33",
-    "🇳🇱 Нидерланды | vlessforu 34",
-    "🇫🇮 Финляндия | vlessforu 21",
-    "🇸🇪 Швеция | vlessforu 8",
-    "🇩🇪 Германия | vlessforu 47",
-    "🇵🇱 Польша | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 35",
-    "🇹🇷 Турция | vlessforu 11",
-    "🇳🇱 Нидерланды | vlessforu 36",
-    "🇮🇪 IE | vlessforu",
-    "🇳🇱 Нидерланды | vlessforu 37",
-    "🇵🇱 Польша | vlessforu 29",
-    "🇳🇱 Нидерланды | vlessforu 38",
-    "🇩🇪 Германия | vlessforu 48",
-    "🇳🇱 Нидерланды | vlessforu 39",
-    "🇵🇱 Польша | vlessforu 30",
-    "🇸🇪 Швеция | vlessforu 9",
-    "🇸🇪 Швеция | vlessforu 10",
-    "🌐 Другое | vlessforu 45"
+    "🇷🇺 Россия | speedvpn",
+    "🇳🇱 Нидерланды | speedvpn",
+    "🇵🇱 Польша | speedvpn",
+    "🇸🇬 Сингапур | speedvpn",
+    "🇪🇸 Испания | speedvpn",
+    "🇪🇪 Эстония | speedvpn",
+    "🇷🇺 Россия | speedvpn 2",
+    "🇵🇱 Польша | speedvpn 2",
+    "🌐 Другое | speedvpn",
+    "🇪🇺LTE | speedvpn",
+    "🌐 Другое | Pizdukvpn",
+    "🌐 Другое | Pizdukvpn 3",
+    "🌐 Другое | Pizdukvpn 4",
+    "🌐 Другое | Pizdukvpn 5",
+    "🌐 Другое | Pizdukvpn 6",
+    "🌐 Другое | Pizdukvpn 7",
+    "🇺🇸 США | Pizdukvpn",
+    "🇺🇸 США | Pizdukvpn 4",
+    "🇺🇸 США | Pizdukvpn 5",
+    "🇺🇸 США | Pizdukvpn 6",
+    "🇺🇸 США | Pizdukvpn 7",
+    "🇺🇸 США | Pizdukvpn 8",
+    "🇩🇪 Германия | Pizdukvpn 2",
+    "🇩🇪 Германия | Pizdukvpn 3",
+    "🇩🇪 Германия | Pizdukvpn 5",
+    "🇩🇪 Германия | Pizdukvpn 6",
+    "🇫🇮 Финляндия | Pizdukvpn 2",
+    "🇫🇮 Финляндия | Pizdukvpn 3",
+    "🇫🇮 Финляндия | Pizdukvpn 6",
+    "🇳🇱 Нидерланды | Pizdukvpn",
+    "🇳🇱 Нидерланды | Pizdukvpn 2",
+    "🇳🇱 Нидерланды | Pizdukvpn 4",
+    "🇳🇱 Нидерланды | Pizdukvpn 5",
+    "🇯🇵 Япония | Pizdukvpn",
+    "🇯🇵 Япония | Pizdukvpn 3",
+    "🇯🇵 Япония | Pizdukvpn 4",
+    "🇵🇱 Польша | Pizdukvpn",
+    "🇵🇱 Польша | Pizdukvpn 3",
+    "🇭🇰 Гонконг | Pizdukvpn",
+    "🇭🇰 Гонконг | Pizdukvpn 2",
+    "🇮🇳 Индия | Pizdukvpn",
+    "🇮🇳 Индия | Pizdukvpn 2",
+    "🇸🇬 Сингапур | Pizdukvpn",
+    "🇸🇬 Сингапур | Pizdukvpn 2",
+    "🇹🇷 Турция | Pizdukvpn 2",
+    "🇫🇷 Франция | Pizdukvpn 2",
+    "🇪🇪 Эстония | Pizdukvpn",
+    "🇬🇧 Великобритания | Pizdukvpn",
+    "🇪🇸 Испания | Pizdukvpn",
+    "🇲🇩 MD | Pizdukvpn",
+    "🇷🇺 Россия | Pizdukvpn",
+    "🇨🇿 Чехия | Pizdukvpn",
+    "🇨🇭 Швейцария | Pizdukvpn",
+    "🇸🇪 Швеция | Pizdukvpn",
+    "🇵🇱 Польша | Роскомпозор 2",
+    "🇩🇪 Германия | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 7",
+    "🇰🇿 Казахстан | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 2",
+    "🇷🇺 Россия | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 4",
+    "🇵🇱 Польша | Роскомпозор 3",
+    "🇦🇹 Австрия | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 5",
+    "🇩🇪 Германия | Роскомпозор 6",
+    "🇩🇪 Германия | Роскомпозор 7",
+    "🇳🇱 Нидерланды | Роскомпозор 8",
+    "🇩🇪 Германия | Роскомпозор 8",
+    "🇩🇪 Германия | Роскомпозор 9",
+    "🇵🇱 Польша | Роскомпозор 4",
+    "🇵🇱 Польша | Роскомпозор 5",
+    "🇨🇭 Швейцария | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 10",
+    "🇫🇷 Франция | Роскомпозор",
+    "🇪🇪 Эстония | Роскомпозор",
+    "🇩🇪 Германия | Роскомпозор 11",
+    "🇵🇱 Польша | Роскомпозор 6",
+    "🇵🇱 Польша | Роскомпозор 7",
+    "🇳🇱 Нидерланды | Роскомпозор 9",
+    "🇩🇪 Германия | Роскомпозор 12",
+    "🇷🇺 Россия | Роскомпозор 2",
+    "🇪🇪 Эстония | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 8",
+    "🇳🇱 Нидерланды | Роскомпозор 10",
+    "🇩🇪 Германия | Роскомпозор 13",
+    "🇰🇿 Казахстан | Роскомпозор 3",
+    "🇨🇿 Чехия | Роскомпозор",
+    "🇨🇿 Чехия | Роскомпозор 2",
+    "🇩🇪 Германия | Роскомпозор 14",
+    "🇸🇪 Швеция | Роскомпозор",
+    "🇰🇿 Казахстан | Роскомпозор 4",
+    "🇫🇮 Финляндия | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 15",
+    "🇩🇪 Германия | Роскомпозор 16",
+    "🇪🇪 Эстония | Роскомпозор 3",
+    "🇪🇪 Эстония | Роскомпозор 4",
+    "🇩🇪 Германия | Роскомпозор 17",
+    "🇩🇪 Германия | Роскомпозор 18",
+    "🇳🇱 Нидерланды | Роскомпозор 11",
+    "🇳🇱 Нидерланды | Роскомпозор 12",
+    "🇵🇱 Польша | Роскомпозор 9",
+    "🇱🇻 Латвия | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 10",
+    "🇫🇷 Франция | Роскомпозор 2",
+    "🇵🇱 Польша | Роскомпозор 11",
+    "🇩🇪 Германия | Роскомпозор 19",
+    "🇸🇪 Швеция | Роскомпозор 2",
+    "🇫🇷 Франция | Роскомпозор 3",
+    "🇳🇱 Нидерланды | Роскомпозор 13",
+    "🇵🇱 Польша | Роскомпозор 12",
+    "🇫🇮 Финляндия | Роскомпозор 4",
+    "🇳🇱 Нидерланды | Роскомпозор 14",
+    "🇳🇱 Нидерланды | Роскомпозор 15",
+    "🇵🇱 Польша | Роскомпозор 13",
+    "🇳🇱 Нидерланды | Роскомпозор 16",
+    "🇳🇱 Нидерланды | Роскомпозор 17",
+    "🇫🇮 Финляндия | Роскомпозор 5",
+    "🇸🇪 Швеция | Роскомпозор 3",
+    "🇩🇪 Германия | Роскомпозор 20",
+    "🇵🇱 Польша | Роскомпозор 14",
+    "🇳🇱 Нидерланды | Роскомпозор 18",
+    "🇹🇷 Турция | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 19",
+    "🇮🇪 IE | Роскомпозор",
+    "🇳🇱 Нидерланды | Роскомпозор 20",
+    "🇵🇱 Польша | Роскомпозор 15",
+    "🇳🇱 Нидерланды | Роскомпозор 21",
+    "🇩🇪 Германия | Роскомпозор 21",
+    "🇳🇱 Нидерланды | Роскомпозор 22",
+    "🇵🇱 Польша | Роскомпозор 16",
+    "🇸🇪 Швеция | Роскомпозор 4",
+    "🇸🇪 Швеция | Роскомпозор 5",
+    "🌐 Другое | Роскомпозор"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": 300,
@@ -4681,7 +4681,7 @@
     "🇪🇺LTE | vlessforu 37",
     "🇪🇺LTE | vlessforu 38",
     "🇪🇺LTE | vlessforu 39",
-    "🇪🇺LTE | vlessforu 40"
+    "🇪🇺LTE | speedvpn"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": 300,
