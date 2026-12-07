@@ -6657,6 +6657,39 @@
    }
   },
   {
+   "name": "🇳🇱 Нидерланды | Роскомпозор 25",
+   "type": "vless",
+   "server": "176.114.83.154",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "039173b6-bb57-0001-b176-0e1ce708a862",
+   "tls": true,
+   "servername": "xyjwejnigcdsxbavjr.fcloudservices.site",
+   "client-fingerprint": "firefox",
+   "alpn": [
+    "h2",
+    "http/1.1"
+   ]
+  },
+  {
+   "name": "🇩🇪 Германия | Роскомпозор 26",
+   "type": "vless",
+   "server": "217.16.29.234",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "6cf40a23-aa5d-4383-b214-7409afa7d3ce",
+   "tls": true,
+   "servername": "wl.vk.selfsteal.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs",
+    "short-id": "4423d84ee63c2f19"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
    "name": "🇳🇱 Нидерланды | PieProject 2",
    "type": "vless",
    "server": "185.197.75.2",
@@ -11530,6 +11563,8 @@
     "🇫🇮 Финляндия | Роскомпозор 16",
     "🇱🇾 LY | Роскомпозор",
     "🇩🇪 Германия | Роскомпозор 25",
+    "🇳🇱 Нидерланды | Роскомпозор 25",
+    "🇩🇪 Германия | Роскомпозор 26",
     "🇳🇱 Нидерланды | PieProject 2",
     "🇳🇱 Нидерланды | PieProject 3",
     "🇳🇱 Нидерланды | PieProject 4",
@@ -12190,6 +12225,8 @@
     "🇫🇮 Финляндия | Роскомпозор 16",
     "🇱🇾 LY | Роскомпозор",
     "🇩🇪 Германия | Роскомпозор 25",
+    "🇳🇱 Нидерланды | Роскомпозор 25",
+    "🇩🇪 Германия | Роскомпозор 26",
     "🇳🇱 Нидерланды | PieProject 2",
     "🇳🇱 Нидерланды | PieProject 3",
     "🇳🇱 Нидерланды | PieProject 4",
