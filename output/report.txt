@@ -1,14 +1,14 @@
-OK     199  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK     207  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
 OK       2  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
-OK      26  https://tgmansion.fun/sub/4a37e8e90b4f8331
-обновлено: 2026-12-24 11:50 UTC
-серверов скачано (без дублей): 261
-подошли для автовыбора: 257
-отвечают по TCP: 218 из 257 (hysteria/UDP не проверяются)
+OK      28  https://tgmansion.fun/sub/4a37e8e90b4f8331
+обновлено: 2026-12-24 12:17 UTC
+серверов скачано (без дублей): 271
+подошли для автовыбора: 266
+отвечают по TCP: 225 из 266 (hysteria/UDP не проверяются)
 записей в xray.json: 20
 содержимое у всех записей одинаковое: да
