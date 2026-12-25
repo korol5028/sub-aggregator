@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T03:56:21+00:00",
-  "count": 455,
+  "updated": "2026-12-25T04:13:50+00:00",
+  "count": 444,
   "servers": [
     {
       "name": "🇳🇱 Нидерланды | vlessforu",
@@ -2563,38 +2563,6 @@
       "link": "vless://bea91761-37e1-4130-aab9-b61a65cb8957@109.248.247.62:8443?security=reality&sni=2.dzen-kz-1.com&fp=firefox&pbk=gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE&sid=19aa25f681923dc8#%F0%9F%87%B0%F0%9F%87%BF%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%20%7C%20vlessforu%203"
     },
     {
-      "name": "🇩🇪 Германия | speedvpn",
-      "protocol": "vless",
-      "server": "48.102.252.190",
-      "port": 8443,
-      "lte": false,
-      "link": "vless://33a7199e-fa83-4823-9311-1c5283fcc861@48.102.252.190:8443?encryption=none&security=tls&sni=48.102.252.190&type=ws&path=%2FH6hPp7J5NUFQQD2sC5rKgQ&headers=%7B%0A%20%20%22Host%22%3A%20%22%22%0A%7D#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%7C%20speedvpn"
-    },
-    {
-      "name": "🇵🇱 Польша | speedvpn",
-      "protocol": "vless",
-      "server": "171.22.133.122",
-      "port": 25204,
-      "lte": false,
-      "link": "vless://634c0a23-30c4-4816-8a9b-a36d22745ac1@171.22.133.122:25204?encryption=none&security=reality&sni=sevravpn.ru&fp=firefox&pbk=iCuATCxMm2AlQS_fdeqKaMa8eeiJspfzZIelnY5o2Sg&sid=837a6c002cc7bae3&type=xhttp&mode=auto&path=%2Fsession#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%7C%20speedvpn"
-    },
-    {
-      "name": "🇨🇭 Швейцария | speedvpn",
-      "protocol": "vless",
-      "server": "171.22.133.122",
-      "port": 25205,
-      "lte": false,
-      "link": "vless://e55503eb-2387-4b1e-808c-963c1f170f1e@171.22.133.122:25205?encryption=none&security=reality&sni=sevravpn.ru&fp=firefox&pbk=iCuATCxMm2AlQS_fdeqKaMa8eeiJspfzZIelnY5o2Sg&sid=837a6c002cc7bae3&type=xhttp&mode=auto&path=%2Fsession#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F%20%7C%20speedvpn"
-    },
-    {
-      "name": "🇳🇱 Нидерланды | speedvpn",
-      "protocol": "vless",
-      "server": "171.22.133.122",
-      "port": 25206,
-      "lte": false,
-      "link": "vless://a061053a-673e-477d-aa33-3bd73b9f3a72@171.22.133.122:25206?encryption=none&security=reality&sni=sevravpn.ru&fp=firefox&pbk=iCuATCxMm2AlQS_fdeqKaMa8eeiJspfzZIelnY5o2Sg&sid=837a6c002cc7bae3&type=xhttp&mode=auto&path=%2Fsession#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20speedvpn"
-    },
-    {
       "name": "🇫🇮 Финляндия | steklo vpn",
       "protocol": "vless",
       "server": "185.70.223.54",
@@ -3585,62 +3553,6 @@
       "port": 1935,
       "lte": false,
       "link": "hysteria2://hy-20261223062921-93768d54%3Ak5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM@hy2-nl2.tofreedom.ru:1935?sni=hy2-nl2.tofreedom.ru&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20gidroksi"
-    },
-    {
-      "name": "🇩🇪 Германия | hiddifyvpn",
-      "protocol": "vless",
-      "server": "103.112.70.144",
-      "port": 43812,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:43812?encryption=none&type=grpc&serviceName=359506367b77&mode=gun&security=reality&sni=de.jetstoreapp.ru&fp=chrome&pbk=vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA&sid=74d2306dfa48ad69#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%7C%20hiddifyvpn"
-    },
-    {
-      "name": "🇱🇹 Литва | hiddifyvpn",
-      "protocol": "vless",
-      "server": "103.112.70.144",
-      "port": 51812,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:51812?encryption=none&type=grpc&serviceName=a011cbbf93c9&mode=gun&security=reality&sni=lt.jetstoreapp.ru&fp=firefox&pbk=aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw&sid=979bdae065ce88f5#%F0%9F%87%B1%F0%9F%87%B9%20%D0%9B%D0%B8%D1%82%D0%B2%D0%B0%20%7C%20hiddifyvpn"
-    },
-    {
-      "name": "🇳🇱 Нидерланды | hiddifyvpn",
-      "protocol": "vless",
-      "server": "103.112.70.144",
-      "port": 52811,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:52811?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl.jetstoreapp.ru&fp=firefox&pbk=-ypRPm3XEGWcCzmwwHPQw6t12r7G5XrbVEXEfuvfmlI&sid=54efdbd96dfa7bdb#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20hiddifyvpn"
-    },
-    {
-      "name": "🇳🇱 Нидерланды | hiddifyvpn 2",
-      "protocol": "vless",
-      "server": "103.118.210.62",
-      "port": 25812,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.118.210.62:25812?encryption=none&type=grpc&serviceName=ef908d70dd07&mode=gun&security=reality&sni=nl.jetstoreapp.ru&fp=firefox&pbk=YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4&sid=c14e067061c051e4#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%7C%20hiddifyvpn%202"
-    },
-    {
-      "name": "🇵🇱 Польша | hiddifyvpn",
-      "protocol": "vless",
-      "server": "103.112.70.144",
-      "port": 32812,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:32812?encryption=none&type=grpc&serviceName=9d0812dacc59&mode=gun&security=reality&sni=pl2.jetstoreapp.ru&fp=firefox&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&sid=d43a51d6b0196f97#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%7C%20hiddifyvpn"
-    },
-    {
-      "name": "🇺🇸 США | hiddifyvpn",
-      "protocol": "vless",
-      "server": "136.148.83.158",
-      "port": 54813,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@136.148.83.158:54813?encryption=none&type=xhttp&path=%2Fchi-stream&mode=auto&security=reality&sni=jetstoreapp.ru&fp=firefox&pbk=Gbc3zxPtkB-mG8CvQr5rndJbk_toc4IguHBGRQNiVlU&sid=7af038d9fc1030f4#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20hiddifyvpn"
-    },
-    {
-      "name": "🇫🇮 Финляндия | hiddifyvpn",
-      "protocol": "vless",
-      "server": "201.10.75.78",
-      "port": 25812,
-      "lte": false,
-      "link": "vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@201.10.75.78:25812?encryption=none&type=grpc&serviceName=a77d1f0dc312&mode=gun&security=reality&sni=fi.jetstoreapp.ru&fp=firefox&pbk=D1yUOFX3NqwRZUwpH9zQuOQa36xJ-wJGLTXYjuD83nA&sid=8d55e7b36527a52c#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F%20%7C%20hiddifyvpn"
     }
   ]
 }

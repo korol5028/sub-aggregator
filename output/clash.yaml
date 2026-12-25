@@ -3381,23 +3381,6 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | speedvpn",
-   "type": "vless",
-   "server": "48.102.252.190",
-   "port": 8443,
-   "udp": true,
-   "network": "ws",
-   "uuid": "33a7199e-fa83-4823-9311-1c5283fcc861",
-   "tls": true,
-   "servername": "48.102.252.190",
-   "ws-opts": {
-    "path": "/H6hPp7J5NUFQQD2sC5rKgQ",
-    "headers": {
-     "Host": ""
-    }
-   }
-  },
-  {
    "name": "🇫🇮 Финляндия | steklo vpn",
    "type": "vless",
    "server": "185.70.223.54",
@@ -4799,118 +4782,6 @@
     "short-id": "217d9020b82aa769"
    },
    "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇩🇪 Германия | hiddifyvpn",
-   "type": "vless",
-   "server": "103.112.70.144",
-   "port": 43812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "de.jetstoreapp.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA",
-    "short-id": "74d2306dfa48ad69"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "359506367b77"
-   }
-  },
-  {
-   "name": "🇱🇹 Литва | hiddifyvpn",
-   "type": "vless",
-   "server": "103.112.70.144",
-   "port": 51812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "lt.jetstoreapp.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw",
-    "short-id": "979bdae065ce88f5"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "a011cbbf93c9"
-   }
-  },
-  {
-   "name": "🇳🇱 Нидерланды | hiddifyvpn",
-   "type": "vless",
-   "server": "103.112.70.144",
-   "port": 52811,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "nl.jetstoreapp.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "-ypRPm3XEGWcCzmwwHPQw6t12r7G5XrbVEXEfuvfmlI",
-    "short-id": "54efdbd96dfa7bdb"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | hiddifyvpn 2",
-   "type": "vless",
-   "server": "103.118.210.62",
-   "port": 25812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "nl.jetstoreapp.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "YgSLUN90ily6rmi8gSpA1OsjBbLQwr37ENxuQEtvlk4",
-    "short-id": "c14e067061c051e4"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "ef908d70dd07"
-   }
-  },
-  {
-   "name": "🇵🇱 Польша | hiddifyvpn",
-   "type": "vless",
-   "server": "103.112.70.144",
-   "port": 32812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "pl2.jetstoreapp.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
-    "short-id": "d43a51d6b0196f97"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "9d0812dacc59"
-   }
-  },
-  {
-   "name": "🇫🇮 Финляндия | hiddifyvpn",
-   "type": "vless",
-   "server": "201.10.75.78",
-   "port": 25812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "fi.jetstoreapp.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "D1yUOFX3NqwRZUwpH9zQuOQa36xJ-wJGLTXYjuD83nA",
-    "short-id": "8d55e7b36527a52c"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "a77d1f0dc312"
-   }
   }
  ],
  "proxy-groups": [
@@ -5117,7 +4988,6 @@
     "🇩🇪 Германия | vlessforu 43",
     "🇵🇱 Польша | vlessforu 17",
     "🇰🇿 Казахстан | vlessforu 3",
-    "🇩🇪 Германия | speedvpn",
     "🇫🇮 Финляндия | steklo vpn",
     "🇳🇱 Нидерланды | steklo vpn",
     "🇩🇪 Германия | steklo vpn",
@@ -5199,13 +5069,7 @@
     "🇮🇱 Израиль | gidroksi",
     "🇮🇱 Израиль | gidroksi 2",
     "🇩🇪 Германия | gidroksi 2",
-    "🇮🇱 Израиль | gidroksi 4",
-    "🇩🇪 Германия | hiddifyvpn",
-    "🇱🇹 Литва | hiddifyvpn",
-    "🇳🇱 Нидерланды | hiddifyvpn",
-    "🇳🇱 Нидерланды | hiddifyvpn 2",
-    "🇵🇱 Польша | hiddifyvpn",
-    "🇫🇮 Финляндия | hiddifyvpn"
+    "🇮🇱 Израиль | gidroksi 4"
    ]
   },
   {
@@ -5409,7 +5273,6 @@
     "🇩🇪 Германия | vlessforu 43",
     "🇵🇱 Польша | vlessforu 17",
     "🇰🇿 Казахстан | vlessforu 3",
-    "🇩🇪 Германия | speedvpn",
     "🇫🇮 Финляндия | steklo vpn",
     "🇳🇱 Нидерланды | steklo vpn",
     "🇩🇪 Германия | steklo vpn",
@@ -5491,13 +5354,7 @@
     "🇮🇱 Израиль | gidroksi",
     "🇮🇱 Израиль | gidroksi 2",
     "🇩🇪 Германия | gidroksi 2",
-    "🇮🇱 Израиль | gidroksi 4",
-    "🇩🇪 Германия | hiddifyvpn",
-    "🇱🇹 Литва | hiddifyvpn",
-    "🇳🇱 Нидерланды | hiddifyvpn",
-    "🇳🇱 Нидерланды | hiddifyvpn 2",
-    "🇵🇱 Польша | hiddifyvpn",
-    "🇫🇮 Финляндия | hiddifyvpn"
+    "🇮🇱 Израиль | gidroksi 4"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": 300,
