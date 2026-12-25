@@ -1,19 +1,19 @@
-OK     320  https://sub.vlessfo.ru/vlessforu/working_configs.txt
-FAIL https://bit.ly/SubMain: HTTP Error 503: Backend.max_conn reached
+OK     197  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
 OK       0  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
-FAIL https://tgmansion.fun/sub/4a37e8e90b4f8331: <urlopen error timed out>
-OK     130  https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56
-OK      41  https://gidroksi.fun/free
+FAIL https://tgmansion.fun/sub/4a37e8e90b4f8331: <urlopen error [Errno 113] No route to host>
+OK     184  https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56
+OK      16  https://gidroksi.fun/free
 OK       0  https://sub.safecdn.eu.cc/sub
-FAIL https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven: HTTP Error 503: Backend.max_conn reached
-FAIL https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn: HTTP Error 503: Backend.max_conn reached
-обновлено: 2026-12-25 04:13 UTC
-серверов скачано (без дублей): 444
-подошли для автовыбора: 370
-по TCP отвечают: 333, не отвечают: 51; убрано не ответивших: 51; hysteria/UDP не проверяются
+FAIL https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven: HTTP Error 404: Not Found
+OK       6  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn
+обновлено: 2026-12-25 10:55 UTC
+серверов скачано (без дублей): 343
+подошли для автовыбора: 287
+по TCP отвечают: 252, не отвечают: 38; убрано не ответивших: 38; hysteria/UDP не проверяются
 записей в xray.json: 20
 набор серверов у всех записей одинаковый: да
