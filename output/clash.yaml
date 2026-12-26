@@ -3,24 +3,24 @@
  "mode": "rule",
  "proxies": [
   {
-   "name": "🇪🇺LTE | vlessforu",
+   "name": "🇱🇹 Литва | vlessforu",
    "type": "vless",
-   "server": "185.178.208.140",
+   "server": "157.22.192.234",
    "port": 443,
    "udp": true,
-   "network": "ws",
-   "uuid": "ada7e824-5efe-46f9-bbe9-0568f7798800",
+   "network": "tcp",
+   "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
    "tls": true,
-   "servername": "h1.werfad.online",
-   "ws-opts": {
-    "path": "/ws/ek7Qp2mZ",
-    "headers": {
-     "Host": ""
-    }
-   }
+   "servername": "www.lamoda.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
+    "short-id": "14b06766e0c1d3b2"
+   },
+   "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇺LTE | vlessforu 2",
+   "name": "🇪🇺LTE | vlessforu",
    "type": "vless",
    "server": "trx.tools",
    "port": 443,
@@ -41,19 +41,19 @@
    }
   },
   {
-   "name": "🇪🇺LTE | vlessforu 3",
+   "name": "🇪🇺LTE | vlessforu 2",
    "type": "vless",
-   "server": "chanel-1000-xy0.whitenetwork.cloud",
-   "port": 7450,
+   "server": "sub-edge-02-1g.whitenw.net",
+   "port": 20001,
    "udp": true,
    "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
+   "uuid": "1b451e16-540b-48f5-9c1b-68535bad068b",
    "tls": true,
-   "servername": "pl.global-cdn.org",
-   "client-fingerprint": "firefox",
+   "servername": "api-maps.yandex.ru",
+   "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "fz-ncRVRmWnpd2sFb5Q3bR3BQEdpL6N_zbDSD16g5QI",
-    "short-id": "7a3f9e2b1c8d4f6a"
+    "public-key": "Nm9CbPW-VXmcLPmEK3rUPTj3NDZI-P6IjBJX48ttlC8",
+    "short-id": "1e3628c4005d9149"
    },
    "flow": "xtls-rprx-vision"
   },
@@ -79,40 +79,6 @@
   {
    "name": "🇪🇺LTE | vlessforu 7",
    "type": "vless",
-   "server": "analniy-vixlop.yarkiye-okna-defiz.pro",
-   "port": 12496,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "ro.static-s3.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
-    "short-id": "1fc0086b06f0c819"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 8",
-   "type": "vless",
-   "server": "185.86.145.174",
-   "port": 10473,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "de3.global-cdn.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg",
-    "short-id": "f7d0420b8ab26060"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 9",
-   "type": "vless",
    "server": "cdn76.whitenetwork.cloud",
    "port": 7452,
    "udp": true,
@@ -128,143 +94,66 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇺LTE | vlessforu 10",
+   "name": "🇪🇺LTE | vlessforu 8",
    "type": "vless",
-   "server": "cdn588.whitenw.net",
-   "port": 7490,
+   "server": "185.178.208.140",
+   "port": 443,
    "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
+   "network": "ws",
+   "uuid": "ada7e824-5efe-46f9-bbe9-0568f7798800",
    "tls": true,
-   "servername": "de3.global-cdn.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg",
-    "short-id": "f7d0420b8ab26060"
-   },
-   "flow": "xtls-rprx-vision"
+   "servername": "h1.werfad.online",
+   "ws-opts": {
+    "path": "/ws/ek7Qp2mZ",
+    "headers": {
+     "Host": ""
+    }
+   }
   },
   {
    "name": "🇪🇺LTE | vlessforu 14",
    "type": "vless",
-   "server": "87.242.127.51",
-   "port": 10469,
+   "server": "api.downloader-pet.xyz",
+   "port": 443,
    "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
+   "network": "ws",
+   "uuid": "f282e729-1261-47cd-86f5-fb44a186bd46",
    "tls": true,
-   "servername": "bg-adapt.static-s3.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk",
-    "short-id": "486a1a9c7288b70e"
-   },
-   "flow": "xtls-rprx-vision"
+   "servername": "api.downloader-pet.xyz",
+   "client-fingerprint": "hellosafari_16_0",
+   "alpn": [
+    "http/1.1"
+   ],
+   "ws-opts": {
+    "path": "/gateway/v1/ws/808a14393562e5b9bc3a841456e5481a",
+    "headers": {
+     "Host": "api.downloader-pet.xyz"
+    }
+   }
+  },
+  {
+   "name": "🇪🇺LTE | vlessforu 15",
+   "type": "vless",
+   "server": "metrics.start.re-all.app",
+   "port": 443,
+   "udp": true,
+   "network": "ws",
+   "uuid": "f282e729-1261-47cd-86f5-fb44a186bd46",
+   "tls": true,
+   "servername": "metrics.start.re-all.app",
+   "client-fingerprint": "hellosafari_16_0",
+   "alpn": [
+    "http/1.1"
+   ],
+   "ws-opts": {
+    "path": "/gateway/v1/ws/b961b03748d6d9f9656aebf90a2218fa",
+    "headers": {
+     "Host": "metrics.start.re-all.app"
+    }
+   }
   },
   {
    "name": "🇪🇺LTE | vlessforu 16",
-   "type": "vless",
-   "server": "prilet-bpla-po-usa.xrent.cloud",
-   "port": 10468,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "ra12m.static-s3.org",
-   "client-fingerprint": "edge",
-   "reality-opts": {
-    "public-key": "D64vJKy2YKz-w3093r9wNmo328Bk71Ss8DgSJT2YwUQ",
-    "short-id": "f65889eef586d32d"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 17",
-   "type": "vless",
-   "server": "cdn59455.xrent.cloud",
-   "port": 24994,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "ra12m.static-s3.org",
-   "client-fingerprint": "edge",
-   "reality-opts": {
-    "public-key": "D64vJKy2YKz-w3093r9wNmo328Bk71Ss8DgSJT2YwUQ",
-    "short-id": "f65889eef586d32d"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 18",
-   "type": "vless",
-   "server": "185.86.147.143",
-   "port": 10472,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "steamcdn-a.akamaihd.net",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "TQMU8SNr1pGL1gE0dLb6B5XI5jiTXeomqU_KiL1jiTU",
-    "short-id": "9dbeeab4855037fa"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 21",
-   "type": "vless",
-   "server": "171.22.74.79",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c8e9953b-0b2c-4c88-8043-c8f1a67f4eaa",
-   "tls": true,
-   "servername": "mirror.ifixlab.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "0D01nocZcygRdRYxappT_jS_0y7pDIjlWkkOrfe2-jI",
-    "short-id": "cce8423452ad07d5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 24",
-   "type": "vless",
-   "server": "79.174.92.10",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "e328d380-cfa4-4396-bde8-bba370a64bfb",
-   "tls": true,
-   "servername": "data-1.1984vpn.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI",
-    "short-id": "4640a2f00a8b7e02"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 26",
-   "type": "vless",
-   "server": "cdn585.whitenw.net",
-   "port": 7489,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "ee510335-6343-43c6-816b-1b2938ab318d",
-   "tls": true,
-   "servername": "ra12m.static-s3.org",
-   "client-fingerprint": "edge",
-   "reality-opts": {
-    "public-key": "D64vJKy2YKz-w3093r9wNmo328Bk71Ss8DgSJT2YwUQ",
-    "short-id": "f65889eef586d32d"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇺LTE | vlessforu 27",
    "type": "vless",
    "server": "81.163.22.114",
    "port": 443,
@@ -276,7 +165,7 @@
    "client-fingerprint": "ios"
   },
   {
-   "name": "🇪🇺LTE | vlessforu 28",
+   "name": "🇪🇺LTE | vlessforu 17",
    "type": "vless",
    "server": "87.242.95.122",
    "port": 443,
@@ -295,7 +184,7 @@
    }
   },
   {
-   "name": "🇪🇺LTE | vlessforu 29",
+   "name": "🇪🇺LTE | vlessforu 18",
    "type": "vless",
    "server": "cdn.playremote.stream",
    "port": 443,
@@ -316,7 +205,7 @@
    }
   },
   {
-   "name": "🇪🇺LTE | vlessforu 30",
+   "name": "🇪🇺LTE | vlessforu 19",
    "type": "vless",
    "server": "185.189.195.19",
    "port": 443,
@@ -328,7 +217,7 @@
    "client-fingerprint": "chrome"
   },
   {
-   "name": "🇪🇺LTE | vlessforu 31",
+   "name": "🇪🇺LTE | vlessforu 20",
    "type": "vless",
    "server": "78.159.250.199",
    "port": 443,
@@ -345,69 +234,36 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 2",
+   "name": "🇪🇺LTE | vlessforu 23",
    "type": "vless",
-   "server": "pl1.alif-proxy.ru",
-   "port": 4443,
+   "server": "79.174.92.10",
+   "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "48802392-206f-44de-85e8-2f5fc88711f7",
+   "uuid": "e328d380-cfa4-4396-bde8-bba370a64bfb",
    "tls": true,
-   "servername": "pl1.alif-proxy.ru",
-   "client-fingerprint": "chrome",
+   "servername": "data-1.1984vpn.ru",
+   "client-fingerprint": "firefox",
    "reality-opts": {
-    "public-key": "4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8",
-    "short-id": "112b9fe2d0fd5089"
+    "public-key": "iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI",
+    "short-id": "4640a2f00a8b7e02"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu",
+   "name": "🇷🇺 Россия | vlessforu",
    "type": "vless",
-   "server": "37.228.117.66",
+   "server": "az-ru.anti-zapret.com",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+   "uuid": "6b2f9383-6c96-4eef-af83-76cdc2f7402e",
    "tls": true,
-   "servername": "city-notes.ru",
+   "servername": "ru.srv.anti-zapret.com",
    "client-fingerprint": "safari",
    "reality-opts": {
-    "public-key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
-    "short-id": "0ce2fa2646efd228"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇸🇪 Швеция | vlessforu 2",
-   "type": "vless",
-   "server": "45.131.41.209",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-   "tls": true,
-   "servername": "park-notes.online",
-   "client-fingerprint": "ios",
-   "reality-opts": {
-    "public-key": "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE",
-    "short-id": "468c24cd9125cb78"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19461,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
-    "short-id": "fe51a8683abd815c"
+    "public-key": "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY",
+    "short-id": "17faf32cb516c9cb"
    },
    "flow": "xtls-rprx-vision"
   },
@@ -415,169 +271,20 @@
    "name": "🇬🇧 Великобритания | vlessforu 2",
    "type": "vless",
    "server": "187.52.41.236",
-   "port": 19452,
+   "port": 19459,
    "udp": true,
-   "network": "tcp",
+   "network": "grpc",
    "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
    "tls": true,
-   "servername": "187.52.41.236",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw",
-    "short-id": "01aab7b64049fae9"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇲🇩 Молдова | vlessforu",
-   "type": "vless",
-   "server": "45.86.86.145",
-   "port": 7443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "1c34f8b9-7be0-49ed-a14d-c68ead03fd31",
-   "tls": true,
-   "servername": "pilot.shtora-vpn.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ",
-    "short-id": "49ca80eadf19f50d"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇩🇪 Германия | vlessforu 2",
-   "type": "vless",
-   "server": "179.254.115.246",
-   "port": 35443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "f9f26b6f-f237-46f6-9eab-fc348c913f4f",
-   "tls": true,
-   "servername": "esta2.skiki.pro",
+   "servername": "us.google.com",
    "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
-    "short-id": "9fc3bd7cfb5bf8ff"
+    "public-key": "Z8sTlwCccKo9xDIxTvpKc8FJXo3aQrYLJEZuWzhOKUs",
+    "short-id": "1a2b3c4d5e6f7a8b"
    },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 2",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19450,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "y7hllauNd5lt5j1z0tgMDMC8zewvaRJ-O8d2ZlXKi0w",
-    "short-id": "28365f84b6d34939"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇷🇺 Россия | vlessforu",
-   "type": "vless",
-   "server": "russia-tcp.h1.vpnprime.ru",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-   "tls": true,
-   "servername": "90ac46t.msk1.safetunn.shop",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-    "short-id": "ec25ece1e3a2ca63"
+   "grpc-opts": {
+    "grpc-service-name": "MediaStreamService"
    }
-  },
-  {
-   "name": "🇱🇻 Латвия | vlessforu",
-   "type": "vless",
-   "server": "lve.chick-chirik.com",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-   "tls": true,
-   "servername": "lv-forward-test.chick-chirik.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
-    "short-id": "14cb261561314187"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 4",
-   "type": "vless",
-   "server": "5.231.240.131",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
-   "tls": true,
-   "servername": "storage.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
-    "short-id": "9f3c71a2b8d4e5f6"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇹 Литва | vlessforu",
-   "type": "vless",
-   "server": "84.32.151.173",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "a5d47cbf-5cc7-4054-a4af-9db90eb080f1",
-   "tls": true,
-   "servername": "lt.bvps.cloud",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ",
-    "short-id": "8cb4b6e9719e"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇻 Латвия | vlessforu 2",
-   "type": "vless",
-   "server": "194.55.245.93",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
-   "tls": true,
-   "servername": "lv-forward-test.chick-chirik.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
-    "short-id": "14cb261561314187"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu",
-   "type": "vless",
-   "server": "23.162.152.26",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
   },
   {
    "name": "🇬🇧 Великобритания | vlessforu 3",
@@ -599,43 +306,44 @@
    }
   },
   {
-   "name": "🇫🇮 Финляндия | vlessforu 2",
+   "name": "🇵🇱 Польша | vlessforu",
+   "type": "vless",
+   "server": "app-sh-1.worlds-aii-agents.com",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+   "tls": true,
+   "servername": "assets-sh-1.worlds-aii-agents.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8",
+    "short-id": "546e8403f5ba85cc"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇩🇪 Германия | vlessforu",
+   "type": "vless",
+   "server": "45.8.146.172",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
+   "tls": true,
+   "servername": "www.logitech.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
+    "short-id": "f78bf48629ccc913"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇸🇪 Швеция | vlessforu",
    "type": "vless",
    "server": "155.212.185.162",
-   "port": 19468,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "ft4XJOsmwyg-ms0sg9h_mcln3Gdf3_w6t9jc3rq2NmU",
-    "short-id": "1f78c2e45a11250b"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 2",
-   "type": "vless",
-   "server": "172.99.189.7",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 6",
-   "type": "vless",
-   "server": "187.52.41.236",
-   "port": 2053,
+   "port": 19454,
    "udp": true,
    "network": "tcp",
    "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
@@ -648,104 +356,72 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 4",
+   "name": "🇫🇮 Финляндия | vlessforu",
    "type": "vless",
-   "server": "200.165.230.156",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "7914b0c4-dbef-437c-8034-13f45ea204ea",
-   "tls": true,
-   "servername": "nordway.superbuba.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q",
-    "short-id": "4fa44664f6a566d3"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇩🇪 Германия | vlessforu 4",
-   "type": "vless",
-   "server": "45.91.8.183",
-   "port": 55553,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "45d6a946-cc37-4865-bff1-092c115a51d8",
-   "tls": true,
-   "servername": "kookas.fi",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
-    "short-id": "43dcff53849b81e6"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 5",
-   "type": "vless",
-   "server": "195.2.78.181",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972",
-   "tls": true,
-   "servername": "dzen.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig",
-    "short-id": "fc8ad4c8bcdf2be7"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 7",
-   "type": "vless",
-   "server": "187.52.41.236",
-   "port": 9443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "servername": "187.52.41.236",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
-    "short-id": "fe51a8683abd815c"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇨🇦 Канада | vlessforu",
-   "type": "vless",
-   "server": "173.245.49.24",
+   "server": "179.198.51.185",
    "port": 443,
    "udp": true,
    "network": "ws",
-   "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
    "tls": true,
-   "servername": "xx.jimobenpao.com",
+   "servername": "fi.jetstoreapp.ru",
+   "client-fingerprint": "firefox",
    "alpn": [
     "http/1.1"
    ],
    "ws-opts": {
-    "path": "/",
+    "path": "/jet-ws",
     "headers": {
-     "Host": "xx.jimobenpao.com"
+     "Host": ""
     }
    }
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 3",
+   "name": "🇳🇱 Нидерланды | vlessforu 4",
    "type": "vless",
-   "server": "172.99.189.113",
+   "server": "50.7.169.11",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "7315136a-00cf-46b9-af32-516b3e1cd1d2",
+   "tls": true,
+   "servername": "liderboard.syserv.ink",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "w8kuWYOwOsMCIHUMTe260xsUUI529pbqXFTJF8kajng",
+    "short-id": "f57383834055e1dd"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇨🇿 Чехия | vlessforu",
+   "type": "vless",
+   "server": "volnagrid.top",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "7a84171f-d290-4243-a78a-56b805f01fb8",
+   "tls": true,
+   "servername": "volnagrid.top",
+   "client-fingerprint": "firefox",
+   "alpn": [
+    "h2"
+   ],
+   "grpc-opts": {
+    "grpc-service-name": "r7Kp4mN9tQ2v"
+   }
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 2",
+   "type": "vless",
+   "server": "167.17.64.182",
    "port": 8443,
    "udp": true,
    "network": "tcp",
    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
    "tls": true,
    "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
+   "client-fingerprint": "random",
    "reality-opts": {
     "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
     "short-id": "d4b7e8c1a9f2b3e5"
@@ -755,73 +431,22 @@
   {
    "name": "🇳🇱 Нидерланды | vlessforu 6",
    "type": "vless",
-   "server": "138.16.160.132",
-   "port": 443,
+   "server": "5.231.240.131",
+   "port": 8443,
    "udp": true,
    "network": "tcp",
-   "uuid": "Fluffy_VPN-IrUwcGXw",
+   "uuid": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
    "tls": true,
-   "servername": "ya.ru",
-   "client-fingerprint": "firefox",
+   "servername": "storage.yandex.ru",
+   "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
-    "short-id": ""
+    "public-key": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
+    "short-id": "9f3c71a2b8d4e5f6"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇱🇻 Латвия | vlessforu 3",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 2053,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "SM18XQnz_rj9IKlheoC2SeE2lEQuKqu_WsB_AdqnriU",
-    "short-id": "996b844e6f02506a"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 4",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19457,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "tTrD3NPf57eDH6IExYorVODefZ_hMXn_kDLSqgQ0cBw",
-    "short-id": "01aab7b64049fae9"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇺🇸 США | vlessforu 5",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19459,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "servername": "us.google.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "Z8sTlwCccKo9xDIxTvpKc8FJXo3aQrYLJEZuWzhOKUs",
-    "short-id": "1a2b3c4d5e6f7a8b"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "MediaStreamService"
-   }
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 7",
+   "name": "🇷🇺 Россия | vlessforu 2",
    "type": "vless",
    "server": "155.212.185.162",
    "port": 19474,
@@ -839,90 +464,42 @@
    }
   },
   {
-   "name": "🇬🇧 Великобритания | vlessforu 8",
+   "name": "🇦🇲 Армения | vlessforu",
    "type": "vless",
-   "server": "89.125.94.171",
-   "port": 11443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "98f12cc3-a513-415a-a3f1-6627f3d9c4e3",
-   "tls": true,
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg",
-    "short-id": "21bb339df984afbd"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 8",
-   "type": "vless",
-   "server": "109.66.98.170",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
-   "tls": true,
-   "servername": "6bab49t.pl4.fernpath.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
-    "short-id": "3fa7061ba75a8305"
-   }
-  },
-  {
-   "name": "🇨🇿 Чехия | vlessforu",
-   "type": "vless",
-   "server": "153.76.190.228",
-   "port": 11443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "34840579-7feb-4b0d-ba02-70e5aee611e1",
-   "tls": true,
-   "servername": "153.76.190.38",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "iADr-jlZ699Py-KTqIDOtkCM7Oe33_WGm8LNQ569YCY",
-    "short-id": "2469c9b9343568c6"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 5",
-   "type": "vless",
-   "server": "172.99.189.174",
+   "server": "88.218.92.157",
    "port": 8443,
    "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇺🇸 США | vlessforu 6",
-   "type": "vless",
-   "server": "zgo.dehumidifier.top",
-   "port": 8886,
-   "udp": true,
    "network": "ws",
-   "uuid": "7c09dc41-6cd8-49fb-9caa-243c1a3a1cc8",
+   "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
    "tls": true,
-   "servername": "zgo.dehumidifier.top",
+   "servername": "v2n4.11676767.xyz",
+   "client-fingerprint": "firefox",
    "ws-opts": {
-    "path": "/asd65265a",
+    "path": "/resource/topics",
     "headers": {
-     "Host": "zgo.dehumidifier.top"
+     "Host": "v2n4.11676767.xyz"
     }
    }
   },
   {
-   "name": "🇬🇧 Великобритания | vlessforu 9",
+   "name": "🇷🇺 Россия | vlessforu 4",
+   "type": "vless",
+   "server": "45.9.88.243",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "0dc8ef64-8680-4552-bbc2-282a28e9219c",
+   "tls": true,
+   "servername": "vkontakte.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk",
+    "short-id": "7127"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 5",
    "type": "vless",
    "server": "92.243.66.100",
    "port": 443,
@@ -941,73 +518,24 @@
    }
   },
   {
-   "name": "🇩🇪 Германия | vlessforu 6",
+   "name": "🇪🇸 Испания | vlessforu",
    "type": "vless",
-   "server": "app-ss-4.worlds-aii-agents.com",
+   "server": "50.7.30.228",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+   "uuid": "7d0625f7-8d8d-41b6-b99f-804579eba779",
    "tls": true,
-   "servername": "assets-ss-4.worlds-aii-agents.com",
-   "client-fingerprint": "randomized",
+   "servername": "wex.syserv.store",
+   "client-fingerprint": "edge",
    "reality-opts": {
-    "public-key": "3aoFhS4h13tXzuhV71yIkBmMPe_MJEv-6qGgcTV07Tc",
-    "short-id": "1cbed99e4d3aec06"
+    "public-key": "TSGe9X5eq618KHx_R6aUTsqGCDuLVOdESAaTGuLE3HA",
+    "short-id": "0d9629f072398e4e"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | vlessforu 3",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19470,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "qzLYVILcABwVFZDT5HzBsj0b15npYFf73x6mqQraEDY",
-    "short-id": "01aab7b64049fae9"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 6",
-   "type": "vless",
-   "server": "167.17.64.182",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇹 Литва | vlessforu 3",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19466,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc",
-    "short-id": "c39ac10c96e3f8e2"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇸🇪 Швеция | vlessforu 3",
+   "name": "🇷🇺 Россия | vlessforu 7",
    "type": "vless",
    "server": "188.68.220.238",
    "port": 443,
@@ -1024,9 +552,1058 @@
    "flow": "xtls-rprx-vision"
   },
   {
+   "name": "🇫🇷 Франция | vlessforu 3",
+   "type": "vless",
+   "server": "167.17.64.154",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 8",
+   "type": "vless",
+   "server": "2.26.89.92",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+   "tls": true,
+   "servername": "assets-sh-1.worlds-aii-agents.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8",
+    "short-id": "546e8403f5ba85cc"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 10",
+   "type": "vless",
+   "server": "195.2.78.181",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972",
+   "tls": true,
+   "servername": "dzen.ru",
+   "client-fingerprint": "edge",
+   "reality-opts": {
+    "public-key": "B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig",
+    "short-id": "fc8ad4c8bcdf2be7"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 13",
+   "type": "vless",
+   "server": "138.16.160.132",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "Fluffy_VPN-IrUwcGXw",
+   "tls": true,
+   "servername": "ya.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
+    "short-id": ""
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 5",
+   "type": "vless",
+   "server": "89.125.94.171",
+   "port": 11443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "98f12cc3-a513-415a-a3f1-6627f3d9c4e3",
+   "tls": true,
+   "servername": "89.125.94.171",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg",
+    "short-id": "21bb339df984afbd"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 15",
+   "type": "vless",
+   "server": "213.176.19.168",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "525253ff-1c7d-4303-a11a-5de41ad00ae1",
+   "tls": true,
+   "servername": "hub.shlyapcord.space",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "3yddqUiJeYh6absBxMNR6OSMRjvi_-wVXy1GGS5K-y0",
+    "short-id": "ae97223a8f799872"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇳🇱 Нидерланды | vlessforu 8",
+   "type": "vless",
+   "server": "150.251.142.174",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "98f12cc3-a513-415a-a3f1-6627f3d9c4e3",
+   "tls": true,
+   "servername": "ligastavok.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
+    "short-id": "f28145401b4f633a"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 16",
+   "type": "vless",
+   "server": "178.20.46.61",
+   "port": 2053,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
+   "tls": true,
+   "servername": "spbu.ru",
+   "client-fingerprint": "qq",
+   "reality-opts": {
+    "public-key": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
+    "short-id": "be6f7f3b9e3a816c"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇱🇻 Латвия | vlessforu 2",
+   "type": "vless",
+   "server": "31.58.46.81",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "61256f14-a0a7-5bbe-864d-af285fb94799",
+   "tls": true,
+   "servername": "lsm.lv",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
+    "short-id": "2213b3d6"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 17",
+   "type": "vless",
+   "server": "81.177.220.97",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "9acefc01-f649-42f8-a09e-9d62414f140b",
+   "tls": true,
+   "servername": "s3.storage.selcloud.ru",
+   "client-fingerprint": "ios",
+   "reality-opts": {
+    "public-key": "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc",
+    "short-id": "5ae2728a338a03ce"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 6",
+   "type": "vless",
+   "server": "187.52.41.236",
+   "port": 19455,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "servername": "autobalancer.google.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "pXupwNF4jioplGhCmo_RalPC1K0m5d4w-AUtKMbG9Vk",
+    "short-id": "f4f932917cebad9f"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "VectraAuto"
+   }
+  },
+  {
+   "name": "🇳🇱 Нидерланды | vlessforu 9",
+   "type": "vless",
+   "server": "5.231.240.131",
+   "port": 2087,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
+   "tls": true,
+   "servername": "storage.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
+    "short-id": "9f3c71a2b8d4e5f6"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 4",
+   "type": "vless",
+   "server": "177.202.71.199",
+   "port": 2053,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "6cc640c4-6c30-47a0-92bb-e9b8251d188e",
+   "tls": true,
+   "servername": "www.asus.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI",
+    "short-id": "a1b2c3d4e5f6a7b8"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "grpc"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 20",
+   "type": "vless",
+   "server": "lve.chick-chirik.com",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+   "tls": true,
+   "servername": "lv-forward-test.chick-chirik.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
+    "short-id": "14cb261561314187"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 21",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19459,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "servername": "us.google.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "Z8sTlwCccKo9xDIxTvpKc8FJXo3aQrYLJEZuWzhOKUs",
+    "short-id": "1a2b3c4d5e6f7a8b"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "MediaStreamService"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 24",
+   "type": "vless",
+   "server": "ee.edge.jettunnel.cc",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "5fef2cf9-85b0-44fb-a8bb-511700b18b04",
+   "tls": true,
+   "servername": "ee.edge.jettunnel.cc",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI",
+    "short-id": "809632663635bb2c"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "npam-ee-r2-d2acef55aa5b"
+   }
+  },
+  {
+   "name": "🇩🇪 Германия | vlessforu 6",
+   "type": "vless",
+   "server": "5.178.101.178",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+   "tls": true,
+   "servername": "jetstoreapp.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "iHrC80piUiw4dDS9829K4l2UTOrqEmijYt1WKvV93U4",
+    "short-id": "8e0909e7bd328a02"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "jetde3"
+   }
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 4",
+   "type": "vless",
+   "server": "167.17.64.14",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 27",
+   "type": "vless",
+   "server": "ru4.fghy27.top",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "44d5a68b-3d8c-4a64-9429-aea3a66adc22",
+   "tls": true,
+   "servername": "ru4.fghy27.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE",
+    "short-id": "bda91e052efe830f"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 10",
+   "type": "vless",
+   "server": "187.52.41.236",
+   "port": 2053,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "tC1GePGHrAIo9QMKCNXOvfqLe0Be74pZ8NAHIkZ8KR8",
+    "short-id": "01aab7b64049fae9"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 29",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19461,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
+    "short-id": "fe51a8683abd815c"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 5",
+   "type": "vless",
+   "server": "167.17.64.132",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 30",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19450,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "y7hllauNd5lt5j1z0tgMDMC8zewvaRJ-O8d2ZlXKi0w",
+    "short-id": "28365f84b6d34939"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 6",
+   "type": "vless",
+   "server": "172.99.189.175",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 31",
+   "type": "vless",
+   "server": "bridge.cxhub.su",
+   "port": 243,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "9168f445-80c2-4f08-b907-4d33c11ee527",
+   "tls": true,
+   "servername": "luxe.warsa.site",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4",
+    "short-id": "f30326a091ba43cd"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇩🇪 Германия | vlessforu 7",
+   "type": "vless",
+   "server": "179.254.115.246",
+   "port": 35443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "f9f26b6f-f237-46f6-9eab-fc348c913f4f",
+   "tls": true,
+   "servername": "esta2.skiki.pro",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q",
+    "short-id": "9fc3bd7cfb5bf8ff"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇸🇪 Швеция | vlessforu 4",
+   "type": "vless",
+   "server": "138.199.55.237",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇨🇭 Швейцария | vlessforu",
+   "type": "vless",
+   "server": "45.95.232.233",
+   "port": 8446,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "dac0e736-5c69-4b7c-8b1d-27cbbc3bd948",
+   "tls": true,
+   "servername": "1c.hlclub.tech",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA",
+    "short-id": "555ac69b22424282"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "grpc-tunnel"
+   }
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 7",
+   "type": "vless",
+   "server": "172.99.189.190",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 11",
+   "type": "vless",
+   "server": "89.125.94.171",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "98f12cc3-a513-415a-a3f1-6627f3d9c4e3",
+   "tls": true,
+   "servername": "auth.wetkiss.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
+    "short-id": "d27809ab7c93561d"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇧🇦 BA | vlessforu",
+   "type": "vless",
+   "server": "45.8.147.155",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+   "tls": true,
+   "servername": "www.asus.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
+    "short-id": "66b0cc1f14a27ff9"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 7",
+   "type": "vless",
+   "server": "195.133.80.217",
+   "port": 4443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "4fa99947-1d0a-4b57-a299-3295f9b4143f",
+   "tls": true,
+   "servername": "pl1.alif-proxy.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8",
+    "short-id": "112b9fe2d0fd5089"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
    "name": "🇫🇷 Франция | vlessforu 8",
    "type": "vless",
+   "server": "172.99.189.192",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 33",
+   "type": "vless",
+   "server": "37.228.117.66",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+   "tls": true,
+   "servername": "city-notes.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE",
+    "short-id": "0ce2fa2646efd228"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 34",
+   "type": "vless",
+   "server": "85.198.64.28",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "5fef2cf9-85b0-44fb-a8bb-511700b18b04",
+   "tls": true,
+   "servername": "ee.edge.jettunnel.cc",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI",
+    "short-id": "809632663635bb2c"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "npam-ee-r2-d2acef55aa5b"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 35",
+   "type": "vless",
+   "server": "201.24.113.15",
+   "port": 7443,
+   "udp": true,
+   "network": "ws",
+   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+   "tls": true,
+   "servername": "rockdash113.argonaft2.online",
+   "ws-opts": {
+    "path": "/api",
+    "headers": {
+     "Host": "rockdash113.argonaft2.online"
+    }
+   }
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 8",
+   "type": "vless",
+   "server": "pl1.alif-proxy.ru",
+   "port": 4443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "4fa99947-1d0a-4b57-a299-3295f9b4143f",
+   "tls": true,
+   "servername": "pl1.alif-proxy.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8",
+    "short-id": "112b9fe2d0fd5089"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 38",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19470,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "qzLYVILcABwVFZDT5HzBsj0b15npYFf73x6mqQraEDY",
+    "short-id": "01aab7b64049fae9"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 9",
+   "type": "vless",
+   "server": "23.162.152.26",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 10",
+   "type": "vless",
+   "server": "217.60.33.103",
+   "port": 9443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "16390237-db45-4698-989e-51c12d9327ad",
+   "tls": true,
+   "servername": "sirnichki.online",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo",
+    "short-id": "4de271fe8843f745"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇨🇦 Канада | vlessforu 2",
+   "type": "vless",
+   "server": "173.245.49.24",
+   "port": 443,
+   "udp": true,
+   "network": "ws",
+   "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+   "tls": true,
+   "servername": "xx.jimobenpao.com",
+   "client-fingerprint": "chrome",
+   "alpn": [
+    "http/1.1"
+   ],
+   "ws-opts": {
+    "path": "/",
+    "headers": {
+     "Host": "xx.jimobenpao.com"
+    }
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 39",
+   "type": "vless",
+   "server": "smart-api28.maxcdn.cx",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "2407da5e-ab70-47d2-89f6-faf2fc285d00",
+   "tls": true,
+   "servername": "smart-api28.maxcdn.cx",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
+    "short-id": ""
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 40",
+   "type": "vless",
+   "server": "45.15.179.54",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+   "tls": true,
+   "servername": "bdc5a0t.lt4.h1clayd.click",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+    "short-id": "0b7a02ad3ef5b4e3"
+   }
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 11",
+   "type": "vless",
+   "server": "31.59.190.72",
+   "port": 2053,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "09800095-2159-4b80-809c-462ac9675f3f",
+   "tls": true,
+   "servername": "de.vernavpn.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk",
+    "short-id": ""
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 41",
+   "type": "vless",
+   "server": "95.81.123.150",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "3f053e97-3329-459c-bf20-d8c74ca7d03a",
+   "tls": true,
+   "servername": "make-academy.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs",
+    "short-id": "11fabcaec9235f38"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 42",
+   "type": "vless",
+   "server": "45.131.41.209",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
+   "tls": true,
+   "servername": "park-notes.online",
+   "client-fingerprint": "ios",
+   "reality-opts": {
+    "public-key": "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE",
+    "short-id": "468c24cd9125cb78"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 10",
+   "type": "vless",
+   "server": "172.99.189.174",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇮 Финляндия | vlessforu 5",
+   "type": "vless",
+   "server": "fi-259-980n.tunel-to-russia.site",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
+   "tls": true,
+   "servername": "fi-259-980n.tunel-to-russia.site",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "--eFPE0O46ZkMULIXuKKFosQ5uTRVLGnAMCxH7EcSnY",
+    "short-id": "3ed234b309c9db8d"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 43",
+   "type": "vless",
+   "server": "141.98.189.242",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e",
+   "tls": true,
+   "servername": "usa28.tcpnet.fun",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw",
+    "short-id": "d9a5ad41"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "grpc"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 45",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19457,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "tTrD3NPf57eDH6IExYorVODefZ_hMXn_kDLSqgQ0cBw",
+    "short-id": "01aab7b64049fae9"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 46",
+   "type": "vless",
+   "server": "45.144.177.157",
+   "port": 243,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "9168f445-80c2-4f08-b907-4d33c11ee527",
+   "tls": true,
+   "servername": "luxe.warsa.site",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4",
+    "short-id": "f30326a091ba43cd"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇸🇪 Швеция | vlessforu 5",
+   "type": "vless",
+   "server": "138.199.55.247",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 11",
+   "type": "vless",
+   "server": "167.17.64.218",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 12",
+   "type": "vless",
+   "server": "172.99.189.151",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇴 Румыния | vlessforu",
+   "type": "vless",
+   "server": "187.54.9.239",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "8d235a6e-1f0a-4960-987f-24c488d39877",
+   "tls": true,
+   "servername": "ro.static-s3.org",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
+    "short-id": "1fc0086b06f0c819"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇴 Румыния | vlessforu 2",
+   "type": "vless",
+   "server": "187.54.9.129",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+   "tls": true,
+   "servername": "ro.static-s3.org",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
+    "short-id": "1fc0086b06f0c819"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 13",
+   "type": "vless",
+   "server": "172.99.189.184",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇵🇱 Польша | vlessforu 12",
+   "type": "vless",
+   "server": "2.26.224.79",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "156e8a8c-4641-4b2b-bd6f-dc3f3614922d",
+   "tls": true,
+   "servername": "journal.meadowlaneatelier.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "QOf5GD8PgupPZ7cWdH1cINavnPWIdmlU--l4AqYEK1Q",
+    "short-id": "6c7862b86452e920"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 14",
+   "type": "vless",
    "server": "172.99.189.212",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 15",
+   "type": "vless",
+   "server": "172.99.189.219",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇳🇱 Нидерланды | vlessforu 13",
+   "type": "vless",
+   "server": "2.26.150.159",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "156e8a8c-4641-4b2b-bd6f-dc3f3614922d",
+   "tls": true,
+   "servername": "panel.meadowlaneatelier.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "v4KbDbBuBZ7pDlHpPECqm68dc85eYnoWvKHZ4lFqfSY",
+    "short-id": "5b42cb87986a4fae"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 16",
+   "type": "vless",
+   "server": "167.17.64.19",
    "port": 8443,
    "udp": true,
    "network": "tcp",
@@ -1058,427 +1635,6 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 3",
-   "type": "vless",
-   "server": "45.92.143.76",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
-   "tls": true,
-   "servername": "ru-234-0dph.tunel-to-russia.site",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "oJcYaLJiUlg1HCdbqBUUQi7krMienYLepO-QjrpLLDE",
-    "short-id": "29e66522568a8d25"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇩🇪 Германия | vlessforu 7",
-   "type": "vless",
-   "server": "212.109.218.189",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
-   "tls": true,
-   "servername": "www.lenovo.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
-    "short-id": "0c203e78519eb899"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇷🇺 Россия | vlessforu 4",
-   "type": "vless",
-   "server": "81.177.220.97",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "9acefc01-f649-42f8-a09e-9d62414f140b",
-   "tls": true,
-   "servername": "s3.storage.selcloud.ru",
-   "client-fingerprint": "ios",
-   "reality-opts": {
-    "public-key": "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc",
-    "short-id": "5ae2728a338a03ce"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇷🇴 Румыния | vlessforu",
-   "type": "vless",
-   "server": "ro2.wlvpn.store",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "61e35d06-e0a2-4088-bc62-cd0433cc3ff1",
-   "tls": true,
-   "servername": "ro2.wlvpn.store",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU",
-    "short-id": ""
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇸🇪 Швеция | vlessforu 5",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19455,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "servername": "autobalancer.google.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "pXupwNF4jioplGhCmo_RalPC1K0m5d4w-AUtKMbG9Vk",
-    "short-id": "f4f932917cebad9f"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "VectraAuto"
-   }
-  },
-  {
-   "name": "🇺🇸 США | vlessforu 8",
-   "type": "vless",
-   "server": "67.219.151.14",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 9",
-   "type": "vless",
-   "server": "172.99.189.151",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇮 Финляндия | vlessforu 5",
-   "type": "vless",
-   "server": "178.170.197.43",
-   "port": 443,
-   "udp": true,
-   "network": "ws",
-   "uuid": "08b70a26-9e4a-4b02-9124-22069c0d9d95",
-   "tls": true,
-   "servername": "178.170.197.43",
-   "client-fingerprint": "firefox",
-   "alpn": [
-    "h2",
-    "http/1.1"
-   ],
-   "ws-opts": {
-    "path": "/client/collect/d10a4f035813/",
-    "headers": {
-     "Host": "178.170.197.43"
-    }
-   }
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 10",
-   "type": "vless",
-   "server": "167.17.64.122",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇨🇿 Чехия | vlessforu 2",
-   "type": "vless",
-   "server": "46.8.113.72",
-   "port": 25812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "jetv.jetstoreapp.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
-    "short-id": "cef9befe30aa0fce"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "jetcz23b433908d6"
-   }
-  },
-  {
-   "name": "🇷🇺 Россия | vlessforu 6",
-   "type": "vless",
-   "server": "ru-234-0dph.tunel-to-russia.site",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
-   "tls": true,
-   "servername": "ru-234-0dph.tunel-to-russia.site",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "oJcYaLJiUlg1HCdbqBUUQi7krMienYLepO-QjrpLLDE",
-    "short-id": "29e66522568a8d25"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 11",
-   "type": "vless",
-   "server": "167.17.64.19",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 12",
-   "type": "vless",
-   "server": "172.99.189.192",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇮🇹 Италия | vlessforu 2",
-   "type": "vless",
-   "server": "201.24.113.15",
-   "port": 7443,
-   "udp": true,
-   "network": "ws",
-   "uuid": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
-   "tls": true,
-   "servername": "rockdash113.argonaft2.online",
-   "ws-opts": {
-    "path": "/api",
-    "headers": {
-     "Host": "rockdash113.argonaft2.online"
-    }
-   }
-  },
-  {
-   "name": "🇵🇱 Польша | vlessforu 7",
-   "type": "vless",
-   "server": "217.60.33.103",
-   "port": 9443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "16390237-db45-4698-989e-51c12d9327ad",
-   "tls": true,
-   "servername": "sirnichki.online",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo",
-    "short-id": "4de271fe8843f745"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 13",
-   "type": "vless",
-   "server": "167.17.64.218",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 14",
-   "type": "vless",
-   "server": "172.99.189.190",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 10",
-   "type": "vless",
-   "server": "91.132.190.191",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
-   "tls": true,
-   "servername": "www.wildberries.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
-    "short-id": "793396d68d218397"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 11",
-   "type": "vless",
-   "server": "45.9.88.243",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "0dc8ef64-8680-4552-bbc2-282a28e9219c",
-   "tls": true,
-   "servername": "vkontakte.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "295w2CwR-u_xgumoM0ci9gUZvQL_ZuADRTTiQCH-zHk",
-    "short-id": "7127"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇲🇩 Молдова | vlessforu 4",
-   "type": "vless",
-   "server": "pilot.shtora-vpn.com",
-   "port": 7443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "1c34f8b9-7be0-49ed-a14d-c68ead03fd31",
-   "tls": true,
-   "servername": "pilot.shtora-vpn.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ",
-    "short-id": "49ca80eadf19f50d"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 13",
-   "type": "vless",
-   "server": "187.52.41.236",
-   "port": 19459,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "servername": "us.google.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "Z8sTlwCccKo9xDIxTvpKc8FJXo3aQrYLJEZuWzhOKUs",
-    "short-id": "1a2b3c4d5e6f7a8b"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "MediaStreamService"
-   }
-  },
-  {
-   "name": "🇺🇸 США | vlessforu 10",
-   "type": "vless",
-   "server": "141.98.189.242",
-   "port": 443,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e",
-   "tls": true,
-   "servername": "usa28.tcpnet.fun",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw",
-    "short-id": "d9a5ad41"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   }
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 15",
-   "type": "vless",
-   "server": "172.99.189.110",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 16",
-   "type": "vless",
-   "server": "172.99.189.239",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
    "name": "🇫🇷 Франция | vlessforu 17",
    "type": "vless",
    "server": "23.162.152.214",
@@ -1496,36 +1652,70 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 11",
+   "name": "🇷🇺 Россия | vlessforu 47",
    "type": "vless",
-   "server": "152.233.5.178",
-   "port": 8443,
+   "server": "212.109.218.189",
+   "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "uuid": "83c44052-7b61-4b4e-8e23-7f7e27c6ce16",
    "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
+   "servername": "www.lenovo.com",
+   "client-fingerprint": "firefox",
    "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
+    "public-key": "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE",
+    "short-id": "0c203e78519eb899"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇷🇺 Россия | vlessforu 7",
+   "name": "🇷🇺 Россия | vlessforu 48",
    "type": "vless",
-   "server": "141.98.189.25",
+   "server": "155.212.185.162",
+   "port": 19466,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "servername": "155.212.185.162",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc",
+    "short-id": "c39ac10c96e3f8e2"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 50",
+   "type": "vless",
+   "server": "157.22.192.233",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e",
+   "uuid": "235235d8-698d-4d1e-8174-f81d8ec0991d",
    "tls": true,
-   "servername": "boosty.to",
+   "servername": "www.wildberries.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI",
+    "short-id": "843f1527bf032568"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇩🇪 Германия | vlessforu 11",
+   "type": "vless",
+   "server": "bla-bla-bl.anti-zapret.com",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "ca3dc010-2348-eac4-9dae-98fec02c6e46",
+   "tls": true,
+   "servername": "bla-bla-bl.anti-zapret.com",
    "client-fingerprint": "firefox",
    "reality-opts": {
-    "public-key": "zK2JZcQzhmFu0KV5MKqqPlYmjBqCweDtAgcVbOYl31c",
-    "short-id": "19eac5c2"
+    "public-key": "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY",
+    "short-id": "cbb0a5c1dc905505"
    }
   },
   {
@@ -1547,7 +1737,7 @@
   {
    "name": "🇫🇷 Франция | vlessforu 19",
    "type": "vless",
-   "server": "172.99.189.175",
+   "server": "172.99.189.167",
    "port": 8443,
    "udp": true,
    "network": "tcp",
@@ -1562,83 +1752,16 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇳🇱 Нидерланды | vlessforu 12",
+   "name": "🇷🇺 Россия | vlessforu 52",
    "type": "vless",
-   "server": "5.231.240.131",
-   "port": 2087,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
-   "tls": true,
-   "servername": "storage.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
-    "short-id": "9f3c71a2b8d4e5f6"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 20",
-   "type": "vless",
-   "server": "172.99.189.219",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇹 Литва | vlessforu 4",
-   "type": "vless",
-   "server": "45.15.179.54",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-   "tls": true,
-   "servername": "bdc5a0t.lt4.h1clayd.click",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-    "short-id": "0b7a02ad3ef5b4e3"
-   }
-  },
-  {
-   "name": "🇺🇸 США | vlessforu 12",
-   "type": "vless",
-   "server": "23.157.40.70",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 15",
-   "type": "vless",
-   "server": "187.52.41.236",
+   "server": "155.212.185.162",
    "port": 19455,
    "udp": true,
    "network": "grpc",
    "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
    "tls": true,
    "servername": "autobalancer.google.com",
-   "client-fingerprint": "firefox",
+   "client-fingerprint": "chrome",
    "reality-opts": {
     "public-key": "pXupwNF4jioplGhCmo_RalPC1K0m5d4w-AUtKMbG9Vk",
     "short-id": "f4f932917cebad9f"
@@ -1648,77 +1771,60 @@
    }
   },
   {
-   "name": "🇸🇪 Швеция | vlessforu 7",
+   "name": "🇬🇧 Великобритания | vlessforu 13",
    "type": "vless",
-   "server": "138.199.55.237",
-   "port": 8443,
+   "server": "187.52.41.236",
+   "port": 2087,
    "udp": true,
    "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
    "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇹 Литва | vlessforu 5",
-   "type": "vless",
-   "server": "157.22.192.234",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
-   "tls": true,
-   "servername": "www.lamoda.ru",
+   "servername": "187.52.41.236",
    "client-fingerprint": "firefox",
    "reality-opts": {
-    "public-key": "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg",
-    "short-id": "14b06766e0c1d3b2"
+    "public-key": "DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc",
+    "short-id": "c39ac10c96e3f8e2"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇭🇰 Гонконг | vlessforu 3",
+   "name": "🇫🇷 Франция | vlessforu 20",
    "type": "vless",
-   "server": "16.162.137.159",
-   "port": 34105,
+   "server": "172.99.189.239",
+   "port": 8443,
    "udp": true,
    "network": "tcp",
-   "uuid": "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
    "tls": true,
-   "servername": "makona.is",
+   "servername": "adfstat.yandex.ru",
    "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg",
-    "short-id": "c6c33208"
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇧🇦 BA | vlessforu",
+   "name": "🇷🇺 Россия | vlessforu 54",
    "type": "vless",
-   "server": "45.8.147.155",
-   "port": 443,
+   "server": "176.108.251.220",
+   "port": 9443,
    "udp": true,
    "network": "tcp",
-   "uuid": "ea773469-7fe9-42fb-9373-a4587bcd29ed",
+   "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
    "tls": true,
-   "servername": "www.asus.com",
+   "servername": "www.io.ozone.ru",
    "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA",
-    "short-id": "66b0cc1f14a27ff9"
+    "public-key": "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4",
+    "short-id": ""
    },
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | vlessforu 13",
+   "name": "🇫🇷 Франция | vlessforu 21",
    "type": "vless",
-   "server": "66.163.125.120",
+   "server": "167.17.64.91",
    "port": 8443,
    "udp": true,
    "network": "tcp",
@@ -1729,6 +1835,128 @@
    "reality-opts": {
     "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
     "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 22",
+   "type": "vless",
+   "server": "172.99.189.110",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇮 Финляндия | vlessforu 10",
+   "type": "vless",
+   "server": "196.244.194.82",
+   "port": 4443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "0741cea1-e32c-4ed1-aefd-d975aa05a27d",
+   "tls": true,
+   "servername": "fig.spacessupport.ru",
+   "client-fingerprint": "firefox",
+   "grpc-opts": {
+    "grpc-service-name": "grpcfin21a14c5a81"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 55",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19452,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw",
+    "short-id": "01aab7b64049fae9"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇭🇰 Гонконг | vlessforu",
+   "type": "vless",
+   "server": "156.226.168.118",
+   "port": 56045,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
+   "tls": true
+  },
+  {
+   "name": "🇨🇿 Чехия | vlessforu 2",
+   "type": "vless",
+   "server": "46.8.113.72",
+   "port": 25812,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+   "tls": true,
+   "servername": "jetv.jetstoreapp.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
+    "short-id": "cef9befe30aa0fce"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "jetcz23b433908d6"
+   }
+  },
+  {
+   "name": "🇸🇬 Сингапур | vlessforu 6",
+   "type": "trojan",
+   "server": "45.129.228.124",
+   "port": 20003,
+   "udp": true,
+   "network": "tcp",
+   "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+   "tls": true,
+   "sni": "hk.catxstar.com"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 57",
+   "type": "vless",
+   "server": "pl06d.kubservice.icu",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c28dabec-ac32-4389-b6ae-5dbb00c760b1",
+   "tls": true,
+   "servername": "pl06d.kubservice.icu",
+   "client-fingerprint": "qq",
+   "reality-opts": {
+    "public-key": "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU",
+    "short-id": ""
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 58",
+   "type": "vless",
+   "server": "170.168.18.112",
+   "port": 8455,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+   "tls": true,
+   "servername": "ca-adapt.static-s3.org",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "Abu3F12PPEaHlEV7-ZZGARI-cknZSs8_liuJYm2lWgU",
+    "short-id": "16121153649aff69"
    },
    "flow": "xtls-rprx-vision"
   },
@@ -1750,9 +1978,9 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 22",
+   "name": "🇺🇸 США | vlessforu 9",
    "type": "vless",
-   "server": "172.99.189.167",
+   "server": "66.163.125.120",
    "port": 8443,
    "udp": true,
    "network": "tcp",
@@ -1769,14 +1997,14 @@
   {
    "name": "🇫🇷 Франция | vlessforu 23",
    "type": "vless",
-   "server": "167.17.64.14",
+   "server": "172.99.189.113",
    "port": 8443,
    "udp": true,
    "network": "tcp",
    "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
    "tls": true,
    "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
+   "client-fingerprint": "chrome",
    "reality-opts": {
     "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
     "short-id": "d4b7e8c1a9f2b3e5"
@@ -1784,253 +2012,32 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇪🇪 Эстония | vlessforu 4",
+   "name": "🇷🇺 Россия | vlessforu 60",
+   "type": "vless",
+   "server": "194.55.245.93",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+   "tls": true,
+   "servername": "lv-forward-test.chick-chirik.com",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI",
+    "short-id": "14cb261561314187"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 61",
    "type": "vless",
    "server": "155.212.185.162",
-   "port": 19463,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "O56yIoApcXd9LP_J-pdpCB4wjA-Bs72lCdo-3IciGG8",
-    "short-id": "020709fcf2a06031"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 24",
-   "type": "vless",
-   "server": "172.99.189.142",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇩🇪 Германия | vlessforu 10",
-   "type": "vless",
-   "server": "45.8.146.172",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7",
-   "tls": true,
-   "servername": "www.logitech.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg",
-    "short-id": "f78bf48629ccc913"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 25",
-   "type": "vless",
-   "server": "172.99.189.184",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇵🇱 Польша | vlessforu 11",
-   "type": "vless",
-   "server": "app-sh-1.worlds-aii-agents.com",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
-   "tls": true,
-   "servername": "assets-sh-1.worlds-aii-agents.com",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8",
-    "short-id": "546e8403f5ba85cc"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 26",
-   "type": "vless",
-   "server": "167.17.64.132",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 27",
-   "type": "vless",
-   "server": "167.17.64.91",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 19",
-   "type": "vless",
-   "server": "187.52.41.236",
-   "port": 2087,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "servername": "187.52.41.236",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc",
-    "short-id": "c39ac10c96e3f8e2"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 28",
-   "type": "vless",
-   "server": "172.99.189.129",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 15",
-   "type": "vless",
-   "server": "178.20.46.61",
    "port": 2053,
    "udp": true,
    "network": "tcp",
-   "uuid": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
-   "tls": true,
-   "servername": "spbu.ru",
-   "client-fingerprint": "qq",
-   "reality-opts": {
-    "public-key": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ",
-    "short-id": "be6f7f3b9e3a816c"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇸🇬 Сингапур | vlessforu 3",
-   "type": "vless",
-   "server": "149.88.107.38",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 20",
-   "type": "vless",
-   "server": "smart-api28.maxcdn.cx",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "2407da5e-ab70-47d2-89f6-faf2fc285d00",
-   "tls": true,
-   "servername": "smart-api28.maxcdn.cx",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI",
-    "short-id": ""
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇱🇻 Латвия | vlessforu 6",
-   "type": "vless",
-   "server": "31.58.46.81",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "61256f14-a0a7-5bbe-864d-af285fb94799",
-   "tls": true,
-   "servername": "lsm.lv",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
-    "short-id": "2213b3d6"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇸🇪 Швеция | vlessforu 9",
-   "type": "vless",
-   "server": "187.54.12.120",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "cee8abed-00ea-4c12-a93b-5cd907caed89",
-   "tls": true,
-   "servername": "se02.static-s3.org",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "nkzC6rEOtAUzy1HRf41xUGqYtFFWbquZSX9yw68dEHs",
-    "short-id": "2f5d85f8051704fa"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇬🇧 Великобритания | vlessforu 22",
-   "type": "vless",
-   "server": "187.52.41.236",
-   "port": 19461,
-   "udp": true,
-   "network": "tcp",
    "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
    "tls": true,
-   "servername": "187.52.41.236",
-   "client-fingerprint": "firefox",
+   "client-fingerprint": "chrome",
    "reality-opts": {
     "public-key": "SM18XQnz_rj9IKlheoC2SeE2lEQuKqu_WsB_AdqnriU",
     "short-id": "996b844e6f02506a"
@@ -2038,113 +2045,7 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇭🇰 Гонконг | vlessforu 4",
-   "type": "vless",
-   "server": "156.226.168.118",
-   "port": 56045,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a",
-   "tls": true
-  },
-  {
-   "name": "🇫🇷 Франция | vlessforu 29",
-   "type": "vless",
-   "server": "167.17.64.16",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-   "tls": true,
-   "servername": "adfstat.yandex.ru",
-   "client-fingerprint": "random",
-   "reality-opts": {
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-    "short-id": "d4b7e8c1a9f2b3e5"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇪🇪 Эстония | vlessforu 6",
-   "type": "vless",
-   "server": "79.182.72.202",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-   "tls": true,
-   "servername": "ea3933t.ee5.tidalnest.shop",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
-    "short-id": "8bb8b79f1b956c75"
-   }
-  },
-  {
-   "name": "🇸🇬 Сингапур | vlessforu 4",
-   "type": "trojan",
-   "server": "45.129.228.124",
-   "port": 20003,
-   "udp": true,
-   "network": "tcp",
-   "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-   "tls": true,
-   "sni": "hk.catxstar.com"
-  },
-  {
-   "name": "🇳🇱 Нидерланды | vlessforu 16",
-   "type": "vless",
-   "server": "150.251.142.174",
-   "port": 8443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "98f12cc3-a513-415a-a3f1-6627f3d9c4e3",
-   "tls": true,
-   "servername": "ligastavok.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10",
-    "short-id": "f28145401b4f633a"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇵🇱 Польша | vlessforu 13",
-   "type": "vless",
-   "server": "177.202.71.199",
-   "port": 2053,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "6cc640c4-6c30-47a0-92bb-e9b8251d188e",
-   "tls": true,
-   "servername": "www.asus.com",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI",
-    "short-id": "a1b2c3d4e5f6a7b8"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "grpc"
-   }
-  },
-  {
-   "name": "🇩🇪 Германия | vlessforu 13",
-   "type": "vless",
-   "server": "155.212.185.162",
-   "port": 19452,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
-   "tls": true,
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "PrSnUOm8z4-atpONH3s55K4dXfwCIIeQWfnXBYmcPgw",
-    "short-id": "01aab7b64049fae9"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇵🇱 Польша | vlessforu 14",
+   "name": "🇵🇱 Польша | vlessforu 16",
    "type": "vless",
    "server": "217.60.33.73",
    "port": 9443,
@@ -2161,76 +2062,364 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇫🇷 Франция | vlessforu 30",
+   "name": "🇳🇱 Нидерланды | vlessforu 14",
    "type": "vless",
-   "server": "217.16.29.65",
-   "port": 10443,
+   "server": "109.66.98.170",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
+   "tls": true,
+   "servername": "6bab49t.pl4.fernpath.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
+    "short-id": "3fa7061ba75a8305"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 62",
+   "type": "vless",
+   "server": "155.212.185.162",
+   "port": 19463,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "O56yIoApcXd9LP_J-pdpCB4wjA-Bs72lCdo-3IciGG8",
+    "short-id": "020709fcf2a06031"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇹🇼 Тайвань | vlessforu 2",
+   "type": "trojan",
+   "server": "tw.wuotanz.xyz",
+   "port": 443,
    "udp": true,
    "network": "ws",
-   "uuid": "953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc",
+   "password": "9fee1c7e-4392-4ae2-8366-32b113b80c8b",
    "tls": true,
-   "servername": "web.max.vapery.ru",
-   "client-fingerprint": "firefox",
-   "alpn": [
-    "http/1.1"
-   ],
+   "sni": "tw.wuotanz.xyz",
+   "client-fingerprint": "chrome",
    "ws-opts": {
-    "path": "/mediansk",
+    "path": "/",
     "headers": {
      "Host": ""
     }
    }
   },
   {
-   "name": "🇷🇴 Румыния | vlessforu 2",
+   "name": "🇷🇺 Россия | vlessforu 63",
    "type": "vless",
-   "server": "201.8.80.243",
+   "server": "91.132.190.191",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "61e35d06-e0a2-4088-bc62-cd0433cc3ff1",
+   "uuid": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
    "tls": true,
-   "servername": "ro2.wlvpn.store",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU",
-    "short-id": ""
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇰🇿 Казахстан | vlessforu",
-   "type": "vless",
-   "server": "2.27.130.64",
-   "port": 443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "2a33b816-991a-4a10-8dd4-d570758dc484",
-   "tls": true,
-   "servername": "kz.pink-service.ru",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0",
-    "short-id": "86b80f1e713a33ad"
-   },
-   "flow": "xtls-rprx-vision"
-  },
-  {
-   "name": "🇵🇱 Польша | vlessforu 15",
-   "type": "vless",
-   "server": "195.133.80.217",
-   "port": 4443,
-   "udp": true,
-   "network": "tcp",
-   "uuid": "48802392-206f-44de-85e8-2f5fc88711f7",
-   "tls": true,
-   "servername": "pl1.alif-proxy.ru",
+   "servername": "www.wildberries.ru",
    "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8",
-    "short-id": "112b9fe2d0fd5089"
+    "public-key": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
+    "short-id": "793396d68d218397"
    },
    "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 24",
+   "type": "vless",
+   "server": "167.17.64.122",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇴 Румыния | vlessforu 3",
+   "type": "vless",
+   "server": "187.54.9.130",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+   "tls": true,
+   "servername": "ro.static-s3.org",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg",
+    "short-id": "1fc0086b06f0c819"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇺🇸 США | vlessforu 10",
+   "type": "vless",
+   "server": "153.52.145.73",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "eb2c21bf-ac84-442e-8869-c0f208ef9a4c",
+   "tls": true,
+   "servername": "us1.global-cdn.org",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "TQMU8SNr1pGL1gE0dLb6B5XI5jiTXeomqU_KiL1jiTU",
+    "short-id": "9dbeeab4855037fa"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 25",
+   "type": "vless",
+   "server": "167.17.64.16",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 26",
+   "type": "vless",
+   "server": "172.99.189.7",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇸🇬 Сингапур | vlessforu 7",
+   "type": "vless",
+   "server": "149.88.107.38",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 16",
+   "type": "vless",
+   "server": "187.52.41.236",
+   "port": 9443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "servername": "187.52.41.236",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "2tnOAUw6s8KDWgwpBKGbVEewW31avmNSaCGH1DCd-Hg",
+    "short-id": "fe51a8683abd815c"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇺🇸 США | vlessforu 11",
+   "type": "vless",
+   "server": "23.157.40.70",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 65",
+   "type": "vless",
+   "server": "189.74.106.13",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "dfc9d685-998f-4f09-bbde-ef302dfd7d58",
+   "tls": true,
+   "servername": "api.kieselgarten.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+    "short-id": "a8"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 27",
+   "type": "vless",
+   "server": "172.99.189.129",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇪🇪 Эстония | vlessforu 4",
+   "type": "vless",
+   "server": "79.182.72.202",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+   "tls": true,
+   "servername": "ea3933t.ee5.tidalnest.shop",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
+    "short-id": "8bb8b79f1b956c75"
+   }
+  },
+  {
+   "name": "🇬🇧 Великобритания | vlessforu 18",
+   "type": "vless",
+   "server": "187.52.41.236",
+   "port": 19461,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "c7e6ab00-89dd-48b5-acf0-759eb3ade519",
+   "tls": true,
+   "servername": "187.52.41.236",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "SM18XQnz_rj9IKlheoC2SeE2lEQuKqu_WsB_AdqnriU",
+    "short-id": "996b844e6f02506a"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇫🇷 Франция | vlessforu 29",
+   "type": "vless",
+   "server": "172.99.189.142",
+   "port": 8443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+   "tls": true,
+   "servername": "adfstat.yandex.ru",
+   "client-fingerprint": "random",
+   "reality-opts": {
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+    "short-id": "d4b7e8c1a9f2b3e5"
+   },
+   "flow": "xtls-rprx-vision"
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 67",
+   "type": "vless",
+   "server": "176.108.243.97",
+   "port": 9881,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124",
+   "tls": true,
+   "servername": "dl.google.com",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+    "short-id": "aabb"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "grpc-tunnel"
+   }
+  },
+  {
+   "name": "🇳🇱 Нидерланды | vlessforu 15",
+   "type": "vless",
+   "server": "bcfac2g.pl4.fernpath.top",
+   "port": 443,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+   "tls": true,
+   "servername": "bcfac2g.pl4.fernpath.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+    "short-id": "ed2826587d6cd9a7"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "a3bc68a87656"
+   }
+  },
+  {
+   "name": "🇷🇺 Россия | vlessforu 68",
+   "type": "vless",
+   "server": "136.234.36.148",
+   "port": 64029,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+   "tls": true,
+   "servername": "bcfac2g.pl4.fernpath.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
+    "short-id": "ed2826587d6cd9a7"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "a3bc68a87656"
+   }
+  },
+  {
+   "name": "🇳🇱 Нидерланды | vlessforu 17",
+   "type": "vless",
+   "server": "3642abt.pl4.fernpath.top",
+   "port": 443,
+   "udp": true,
+   "network": "tcp",
+   "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+   "tls": true,
+   "servername": "3642abt.pl4.fernpath.top",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo",
+    "short-id": "1fd40b10222db7e5"
+   }
   },
   {
    "name": "🇩🇪 Германия | speedvpn",
@@ -4021,55 +4210,18 @@
   {
    "name": "🇮🇱 Израиль | gidroksi 3",
    "type": "vless",
-   "server": "bcfac2g.pl4.fernpath.top",
+   "server": "33999at.de22.hopnode.icu",
    "port": 443,
    "udp": true,
-   "network": "grpc",
-   "uuid": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
-   "tls": true,
-   "servername": "bcfac2g.pl4.fernpath.top",
-   "client-fingerprint": "firefox",
-   "reality-opts": {
-    "public-key": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
-    "short-id": "ed2826587d6cd9a7"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "a3bc68a87656"
-   }
-  },
-  {
-   "name": "🇮🇱 Израиль | gidroksi 4",
-   "type": "vless",
-   "server": "c624e4g.de22.hopnode.icu",
-   "port": 443,
-   "udp": true,
-   "network": "grpc",
+   "network": "tcp",
    "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
    "tls": true,
-   "servername": "c624e4g.de22.hopnode.icu",
-   "client-fingerprint": "firefox",
+   "client-fingerprint": "chrome",
    "reality-opts": {
-    "public-key": "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg",
-    "short-id": "c65dcdc7948e0259"
+    "public-key": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
+    "short-id": "217d9020b82aa769"
    },
-   "grpc-opts": {
-    "grpc-service-name": "475640fa45ba"
-   }
-  },
-  {
-   "name": "🇺🇸 США | gidroksi",
-   "type": "vless",
-   "server": "104.17.3.81",
-   "port": 80,
-   "udp": true,
-   "network": "ws",
-   "uuid": "fdd8f4d0-4500-11ef-8227-1577c1651679",
-   "ws-opts": {
-    "path": "//worryfree",
-    "headers": {
-     "Host": "sg-vless-ws.bypass.id"
-    }
-   }
+   "flow": "xtls-rprx-vision"
   },
   {
    "name": "🇦🇹 Австрия | hiddifyvpn",
@@ -4078,7 +4230,7 @@
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "nevadock.top",
    "client-fingerprint": "firefox",
@@ -4095,7 +4247,7 @@
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "alderport.top",
    "client-fingerprint": "firefox",
@@ -4108,30 +4260,11 @@
   {
    "name": "🇩🇪 Германия | hiddifyvpn",
    "type": "vless",
-   "server": "103.112.70.144",
-   "port": 43812,
-   "udp": true,
-   "network": "grpc",
-   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
-   "tls": true,
-   "servername": "de.jetstoreapp.ru",
-   "client-fingerprint": "chrome",
-   "reality-opts": {
-    "public-key": "vJz_VJOY2yUq045ZAp4zd1xiD1_Z95lfr60c3-iulFA",
-    "short-id": "74d2306dfa48ad69"
-   },
-   "grpc-opts": {
-    "grpc-service-name": "359506367b77"
-   }
-  },
-  {
-   "name": "🇩🇪 Германия | hiddifyvpn 2",
-   "type": "vless",
    "server": "rusnano-edge.top",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "api.kieselgarten.top",
    "client-fingerprint": "firefox",
@@ -4186,7 +4319,7 @@
    "port": 443,
    "udp": true,
    "network": "grpc",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "portal.noordeno.space",
    "client-fingerprint": "firefox",
@@ -4200,11 +4333,30 @@
   {
    "name": "🇵🇱 Польша | hiddifyvpn",
    "type": "vless",
+   "server": "103.112.70.144",
+   "port": 32812,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+   "tls": true,
+   "servername": "pl2.jetstoreapp.ru",
+   "client-fingerprint": "firefox",
+   "reality-opts": {
+    "public-key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
+    "short-id": "d43a51d6b0196f97"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "9d0812dacc59"
+   }
+  },
+  {
+   "name": "🇵🇱 Польша | hiddifyvpn 2",
+   "type": "vless",
    "server": "visladata.top",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "vistulamesh.top",
    "client-fingerprint": "firefox",
@@ -4215,13 +4367,13 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇵🇱 Польша | hiddifyvpn 2",
+   "name": "🇵🇱 Польша | hiddifyvpn 3",
    "type": "vless",
    "server": "orbitalmeshnet.top",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "orbitalmeshnet.top",
    "client-fingerprint": "firefox",
@@ -4232,13 +4384,13 @@
    "flow": "xtls-rprx-vision"
   },
   {
-   "name": "🇺🇸 США | hiddifyvpn",
+   "name": "🇺🇸 США | hiddifyvpn 2",
    "type": "vless",
    "server": "potomacgrid.top",
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "blueridgelink.top",
    "client-fingerprint": "firefox",
@@ -4255,7 +4407,7 @@
    "port": 443,
    "udp": true,
    "network": "tcp",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
    "servername": "loirepoint.top",
    "client-fingerprint": "firefox",
@@ -4268,13 +4420,32 @@
   {
    "name": "🇨🇿 Чехия | hiddifyvpn",
    "type": "vless",
-   "server": "kordivo.site",
+   "server": "46.8.113.72",
+   "port": 25812,
+   "udp": true,
+   "network": "grpc",
+   "uuid": "1e8ba274-ed2a-4374-bab9-e0f4372af9a7",
+   "tls": true,
+   "servername": "jetv.jetstoreapp.ru",
+   "client-fingerprint": "chrome",
+   "reality-opts": {
+    "public-key": "fZ44FiFINtaDHbv2gyj2WE_SgVQh4Y8hjpxQZxq2rxI",
+    "short-id": "cef9befe30aa0fce"
+   },
+   "grpc-opts": {
+    "grpc-service-name": "jetcz23b433908d6"
+   }
+  },
+  {
+   "name": "🇨🇿 Чехия | hiddifyvpn 2",
+   "type": "vless",
+   "server": "volnagrid.top",
    "port": 443,
    "udp": true,
    "network": "grpc",
-   "uuid": "47399a0c-49fe-414f-90b6-9b630dbc4554",
+   "uuid": "632ab0ef-9d19-4801-92ca-93a548e8d3c6",
    "tls": true,
-   "servername": "kordivo.site",
+   "servername": "volnagrid.top",
    "client-fingerprint": "firefox",
    "alpn": [
     "h2"
@@ -4291,137 +4462,147 @@
    "proxies": [
     "⚡ Авто выбор",
     "📶 Авто LTE",
+    "🇱🇹 Литва | vlessforu",
     "🇪🇺LTE | vlessforu",
     "🇪🇺LTE | vlessforu 2",
-    "🇪🇺LTE | vlessforu 3",
     "🇪🇺LTE | vlessforu 4",
     "🇪🇺LTE | vlessforu 7",
     "🇪🇺LTE | vlessforu 8",
-    "🇪🇺LTE | vlessforu 9",
-    "🇪🇺LTE | vlessforu 10",
     "🇪🇺LTE | vlessforu 14",
+    "🇪🇺LTE | vlessforu 15",
     "🇪🇺LTE | vlessforu 16",
     "🇪🇺LTE | vlessforu 17",
     "🇪🇺LTE | vlessforu 18",
-    "🇪🇺LTE | vlessforu 21",
-    "🇪🇺LTE | vlessforu 24",
-    "🇪🇺LTE | vlessforu 26",
-    "🇪🇺LTE | vlessforu 27",
-    "🇪🇺LTE | vlessforu 28",
-    "🇪🇺LTE | vlessforu 29",
-    "🇪🇺LTE | vlessforu 30",
-    "🇪🇺LTE | vlessforu 31",
-    "🇵🇱 Польша | vlessforu 2",
-    "🇸🇪 Швеция | vlessforu",
-    "🇸🇪 Швеция | vlessforu 2",
-    "🇬🇧 Великобритания | vlessforu",
-    "🇬🇧 Великобритания | vlessforu 2",
-    "🇲🇩 Молдова | vlessforu",
-    "🇩🇪 Германия | vlessforu 2",
-    "🇳🇱 Нидерланды | vlessforu 2",
+    "🇪🇺LTE | vlessforu 19",
+    "🇪🇺LTE | vlessforu 20",
+    "🇪🇺LTE | vlessforu 23",
     "🇷🇺 Россия | vlessforu",
-    "🇱🇻 Латвия | vlessforu",
-    "🇳🇱 Нидерланды | vlessforu 4",
-    "🇱🇹 Литва | vlessforu",
-    "🇱🇻 Латвия | vlessforu 2",
-    "🇫🇷 Франция | vlessforu",
+    "🇬🇧 Великобритания | vlessforu 2",
     "🇬🇧 Великобритания | vlessforu 3",
-    "🇫🇮 Финляндия | vlessforu 2",
-    "🇫🇷 Франция | vlessforu 2",
-    "🇬🇧 Великобритания | vlessforu 6",
-    "🇺🇸 США | vlessforu 4",
-    "🇩🇪 Германия | vlessforu 4",
-    "🇳🇱 Нидерланды | vlessforu 5",
-    "🇬🇧 Великобритания | vlessforu 7",
-    "🇨🇦 Канада | vlessforu",
-    "🇫🇷 Франция | vlessforu 3",
-    "🇳🇱 Нидерланды | vlessforu 6",
-    "🇱🇻 Латвия | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 4",
-    "🇺🇸 США | vlessforu 5",
-    "🇳🇱 Нидерланды | vlessforu 7",
-    "🇬🇧 Великобритания | vlessforu 8",
-    "🇳🇱 Нидерланды | vlessforu 8",
+    "🇵🇱 Польша | vlessforu",
+    "🇩🇪 Германия | vlessforu",
+    "🇸🇪 Швеция | vlessforu",
+    "🇫🇮 Финляндия | vlessforu",
+    "🇳🇱 Нидерланды | vlessforu 4",
     "🇨🇿 Чехия | vlessforu",
-    "🇫🇷 Франция | vlessforu 5",
-    "🇺🇸 США | vlessforu 6",
-    "🇬🇧 Великобритания | vlessforu 9",
-    "🇩🇪 Германия | vlessforu 6",
-    "🇵🇱 Польша | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 6",
-    "🇱🇹 Литва | vlessforu 3",
-    "🇸🇪 Швеция | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 8",
-    "🇮🇹 Италия | vlessforu",
-    "🇷🇺 Россия | vlessforu 3",
-    "🇩🇪 Германия | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 2",
+    "🇳🇱 Нидерланды | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 2",
+    "🇦🇲 Армения | vlessforu",
     "🇷🇺 Россия | vlessforu 4",
-    "🇷🇴 Румыния | vlessforu",
-    "🇸🇪 Швеция | vlessforu 5",
-    "🇺🇸 США | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 5",
+    "🇪🇸 Испания | vlessforu",
+    "🇷🇺 Россия | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 3",
+    "🇷🇺 Россия | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 13",
+    "🇬🇧 Великобритания | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 15",
+    "🇳🇱 Нидерланды | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 16",
+    "🇱🇻 Латвия | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 17",
+    "🇬🇧 Великобритания | vlessforu 6",
+    "🇳🇱 Нидерланды | vlessforu 9",
+    "🇵🇱 Польша | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 20",
+    "🇷🇺 Россия | vlessforu 21",
+    "🇷🇺 Россия | vlessforu 24",
+    "🇩🇪 Германия | vlessforu 6",
+    "🇫🇷 Франция | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 27",
+    "🇬🇧 Великобритания | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 29",
+    "🇫🇷 Франция | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 30",
+    "🇫🇷 Франция | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 31",
+    "🇩🇪 Германия | vlessforu 7",
+    "🇸🇪 Швеция | vlessforu 4",
+    "🇨🇭 Швейцария | vlessforu",
+    "🇫🇷 Франция | vlessforu 7",
+    "🇬🇧 Великобритания | vlessforu 11",
+    "🇧🇦 BA | vlessforu",
+    "🇵🇱 Польша | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 33",
+    "🇷🇺 Россия | vlessforu 34",
+    "🇷🇺 Россия | vlessforu 35",
+    "🇵🇱 Польша | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 38",
     "🇫🇷 Франция | vlessforu 9",
-    "🇫🇮 Финляндия | vlessforu 5",
+    "🇵🇱 Польша | vlessforu 10",
+    "🇨🇦 Канада | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 39",
+    "🇷🇺 Россия | vlessforu 40",
+    "🇵🇱 Польша | vlessforu 11",
+    "🇷🇺 Россия | vlessforu 41",
+    "🇷🇺 Россия | vlessforu 42",
     "🇫🇷 Франция | vlessforu 10",
-    "🇨🇿 Чехия | vlessforu 2",
-    "🇷🇺 Россия | vlessforu 6",
+    "🇫🇮 Финляндия | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 43",
+    "🇷🇺 Россия | vlessforu 45",
+    "🇷🇺 Россия | vlessforu 46",
+    "🇸🇪 Швеция | vlessforu 5",
     "🇫🇷 Франция | vlessforu 11",
     "🇫🇷 Франция | vlessforu 12",
-    "🇮🇹 Италия | vlessforu 2",
-    "🇵🇱 Польша | vlessforu 7",
+    "🇷🇴 Румыния | vlessforu",
+    "🇷🇴 Румыния | vlessforu 2",
     "🇫🇷 Франция | vlessforu 13",
+    "🇵🇱 Польша | vlessforu 12",
     "🇫🇷 Франция | vlessforu 14",
-    "🇳🇱 Нидерланды | vlessforu 10",
-    "🇳🇱 Нидерланды | vlessforu 11",
-    "🇲🇩 Молдова | vlessforu 4",
-    "🇬🇧 Великобритания | vlessforu 13",
-    "🇺🇸 США | vlessforu 10",
     "🇫🇷 Франция | vlessforu 15",
+    "🇳🇱 Нидерланды | vlessforu 13",
     "🇫🇷 Франция | vlessforu 16",
+    "🇮🇹 Италия | vlessforu",
     "🇫🇷 Франция | vlessforu 17",
-    "🇺🇸 США | vlessforu 11",
-    "🇷🇺 Россия | vlessforu 7",
+    "🇷🇺 Россия | vlessforu 47",
+    "🇷🇺 Россия | vlessforu 48",
+    "🇷🇺 Россия | vlessforu 50",
+    "🇩🇪 Германия | vlessforu 11",
     "🇫🇷 Франция | vlessforu 18",
     "🇫🇷 Франция | vlessforu 19",
-    "🇳🇱 Нидерланды | vlessforu 12",
+    "🇷🇺 Россия | vlessforu 52",
+    "🇬🇧 Великобритания | vlessforu 13",
     "🇫🇷 Франция | vlessforu 20",
-    "🇱🇹 Литва | vlessforu 4",
-    "🇺🇸 США | vlessforu 12",
-    "🇬🇧 Великобритания | vlessforu 15",
-    "🇸🇪 Швеция | vlessforu 7",
-    "🇱🇹 Литва | vlessforu 5",
-    "🇭🇰 Гонконг | vlessforu 3",
-    "🇧🇦 BA | vlessforu",
-    "🇺🇸 США | vlessforu 13",
-    "🇸🇪 Швеция | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 54",
+    "🇫🇷 Франция | vlessforu 21",
     "🇫🇷 Франция | vlessforu 22",
+    "🇫🇮 Финляндия | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 55",
+    "🇭🇰 Гонконг | vlessforu",
+    "🇨🇿 Чехия | vlessforu 2",
+    "🇸🇬 Сингапур | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 57",
+    "🇷🇺 Россия | vlessforu 58",
+    "🇸🇪 Швеция | vlessforu 8",
+    "🇺🇸 США | vlessforu 9",
     "🇫🇷 Франция | vlessforu 23",
-    "🇪🇪 Эстония | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 60",
+    "🇷🇺 Россия | vlessforu 61",
+    "🇵🇱 Польша | vlessforu 16",
+    "🇳🇱 Нидерланды | vlessforu 14",
+    "🇷🇺 Россия | vlessforu 62",
+    "🇹🇼 Тайвань | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 63",
     "🇫🇷 Франция | vlessforu 24",
-    "🇩🇪 Германия | vlessforu 10",
+    "🇷🇴 Румыния | vlessforu 3",
+    "🇺🇸 США | vlessforu 10",
     "🇫🇷 Франция | vlessforu 25",
-    "🇵🇱 Польша | vlessforu 11",
     "🇫🇷 Франция | vlessforu 26",
+    "🇸🇬 Сингапур | vlessforu 7",
+    "🇬🇧 Великобритания | vlessforu 16",
+    "🇺🇸 США | vlessforu 11",
+    "🇷🇺 Россия | vlessforu 65",
     "🇫🇷 Франция | vlessforu 27",
-    "🇬🇧 Великобритания | vlessforu 19",
-    "🇫🇷 Франция | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 15",
-    "🇸🇬 Сингапур | vlessforu 3",
-    "🇬🇧 Великобритания | vlessforu 20",
-    "🇱🇻 Латвия | vlessforu 6",
-    "🇸🇪 Швеция | vlessforu 9",
-    "🇬🇧 Великобритания | vlessforu 22",
-    "🇭🇰 Гонконг | vlessforu 4",
+    "🇪🇪 Эстония | vlessforu 4",
+    "🇬🇧 Великобритания | vlessforu 18",
     "🇫🇷 Франция | vlessforu 29",
-    "🇪🇪 Эстония | vlessforu 6",
-    "🇸🇬 Сингапур | vlessforu 4",
-    "🇳🇱 Нидерланды | vlessforu 16",
-    "🇵🇱 Польша | vlessforu 13",
-    "🇩🇪 Германия | vlessforu 13",
-    "🇵🇱 Польша | vlessforu 14",
-    "🇫🇷 Франция | vlessforu 30",
-    "🇷🇴 Румыния | vlessforu 2",
-    "🇰🇿 Казахстан | vlessforu",
-    "🇵🇱 Польша | vlessforu 15",
+    "🇷🇺 Россия | vlessforu 67",
+    "🇳🇱 Нидерланды | vlessforu 15",
+    "🇷🇺 Россия | vlessforu 68",
+    "🇳🇱 Нидерланды | vlessforu 17",
     "🇩🇪 Германия | speedvpn",
     "🇫🇮 Финляндия | steklo vpn",
     "🇳🇱 Нидерланды | steklo vpn",
@@ -4524,157 +4705,166 @@
     "🌐 Другое | newcode 46",
     "🇮🇱 Израиль | gidroksi",
     "🇮🇱 Израиль | gidroksi 3",
-    "🇮🇱 Израиль | gidroksi 4",
-    "🇺🇸 США | gidroksi",
     "🇦🇹 Австрия | hiddifyvpn",
     "🇬🇧 Великобритания | hiddifyvpn",
     "🇩🇪 Германия | hiddifyvpn",
-    "🇩🇪 Германия | hiddifyvpn 2",
     "🇱🇹 Литва | hiddifyvpn",
     "🇳🇱 Нидерланды | hiddifyvpn",
     "🇳🇱 Нидерланды | hiddifyvpn 2",
     "🇵🇱 Польша | hiddifyvpn",
     "🇵🇱 Польша | hiddifyvpn 2",
-    "🇺🇸 США | hiddifyvpn",
+    "🇵🇱 Польша | hiddifyvpn 3",
+    "🇺🇸 США | hiddifyvpn 2",
     "🇫🇷 Франция | hiddifyvpn",
-    "🇨🇿 Чехия | hiddifyvpn"
+    "🇨🇿 Чехия | hiddifyvpn",
+    "🇨🇿 Чехия | hiddifyvpn 2"
    ]
   },
   {
    "name": "⚡ Авто выбор",
    "type": "url-test",
    "proxies": [
+    "🇱🇹 Литва | vlessforu",
     "🇪🇺LTE | vlessforu",
     "🇪🇺LTE | vlessforu 2",
-    "🇪🇺LTE | vlessforu 3",
     "🇪🇺LTE | vlessforu 4",
     "🇪🇺LTE | vlessforu 7",
     "🇪🇺LTE | vlessforu 8",
-    "🇪🇺LTE | vlessforu 9",
-    "🇪🇺LTE | vlessforu 10",
     "🇪🇺LTE | vlessforu 14",
+    "🇪🇺LTE | vlessforu 15",
     "🇪🇺LTE | vlessforu 16",
     "🇪🇺LTE | vlessforu 17",
     "🇪🇺LTE | vlessforu 18",
-    "🇪🇺LTE | vlessforu 21",
-    "🇪🇺LTE | vlessforu 24",
-    "🇪🇺LTE | vlessforu 26",
-    "🇪🇺LTE | vlessforu 27",
-    "🇪🇺LTE | vlessforu 28",
-    "🇪🇺LTE | vlessforu 29",
-    "🇪🇺LTE | vlessforu 30",
-    "🇪🇺LTE | vlessforu 31",
-    "🇵🇱 Польша | vlessforu 2",
-    "🇸🇪 Швеция | vlessforu",
-    "🇸🇪 Швеция | vlessforu 2",
-    "🇬🇧 Великобритания | vlessforu",
-    "🇬🇧 Великобритания | vlessforu 2",
-    "🇲🇩 Молдова | vlessforu",
-    "🇩🇪 Германия | vlessforu 2",
-    "🇳🇱 Нидерланды | vlessforu 2",
+    "🇪🇺LTE | vlessforu 19",
+    "🇪🇺LTE | vlessforu 20",
+    "🇪🇺LTE | vlessforu 23",
     "🇷🇺 Россия | vlessforu",
-    "🇱🇻 Латвия | vlessforu",
-    "🇳🇱 Нидерланды | vlessforu 4",
-    "🇱🇹 Литва | vlessforu",
-    "🇱🇻 Латвия | vlessforu 2",
-    "🇫🇷 Франция | vlessforu",
+    "🇬🇧 Великобритания | vlessforu 2",
     "🇬🇧 Великобритания | vlessforu 3",
-    "🇫🇮 Финляндия | vlessforu 2",
-    "🇫🇷 Франция | vlessforu 2",
-    "🇬🇧 Великобритания | vlessforu 6",
-    "🇺🇸 США | vlessforu 4",
-    "🇩🇪 Германия | vlessforu 4",
-    "🇳🇱 Нидерланды | vlessforu 5",
-    "🇬🇧 Великобритания | vlessforu 7",
-    "🇨🇦 Канада | vlessforu",
-    "🇫🇷 Франция | vlessforu 3",
-    "🇳🇱 Нидерланды | vlessforu 6",
-    "🇱🇻 Латвия | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 4",
-    "🇺🇸 США | vlessforu 5",
-    "🇳🇱 Нидерланды | vlessforu 7",
-    "🇬🇧 Великобритания | vlessforu 8",
-    "🇳🇱 Нидерланды | vlessforu 8",
+    "🇵🇱 Польша | vlessforu",
+    "🇩🇪 Германия | vlessforu",
+    "🇸🇪 Швеция | vlessforu",
+    "🇫🇮 Финляндия | vlessforu",
+    "🇳🇱 Нидерланды | vlessforu 4",
     "🇨🇿 Чехия | vlessforu",
-    "🇫🇷 Франция | vlessforu 5",
-    "🇺🇸 США | vlessforu 6",
-    "🇬🇧 Великобритания | vlessforu 9",
-    "🇩🇪 Германия | vlessforu 6",
-    "🇵🇱 Польша | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 6",
-    "🇱🇹 Литва | vlessforu 3",
-    "🇸🇪 Швеция | vlessforu 3",
-    "🇫🇷 Франция | vlessforu 8",
-    "🇮🇹 Италия | vlessforu",
-    "🇷🇺 Россия | vlessforu 3",
-    "🇩🇪 Германия | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 2",
+    "🇳🇱 Нидерланды | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 2",
+    "🇦🇲 Армения | vlessforu",
     "🇷🇺 Россия | vlessforu 4",
-    "🇷🇴 Румыния | vlessforu",
-    "🇸🇪 Швеция | vlessforu 5",
-    "🇺🇸 США | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 5",
+    "🇪🇸 Испания | vlessforu",
+    "🇷🇺 Россия | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 3",
+    "🇷🇺 Россия | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 13",
+    "🇬🇧 Великобритания | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 15",
+    "🇳🇱 Нидерланды | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 16",
+    "🇱🇻 Латвия | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 17",
+    "🇬🇧 Великобритания | vlessforu 6",
+    "🇳🇱 Нидерланды | vlessforu 9",
+    "🇵🇱 Польша | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 20",
+    "🇷🇺 Россия | vlessforu 21",
+    "🇷🇺 Россия | vlessforu 24",
+    "🇩🇪 Германия | vlessforu 6",
+    "🇫🇷 Франция | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 27",
+    "🇬🇧 Великобритания | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 29",
+    "🇫🇷 Франция | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 30",
+    "🇫🇷 Франция | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 31",
+    "🇩🇪 Германия | vlessforu 7",
+    "🇸🇪 Швеция | vlessforu 4",
+    "🇨🇭 Швейцария | vlessforu",
+    "🇫🇷 Франция | vlessforu 7",
+    "🇬🇧 Великобритания | vlessforu 11",
+    "🇧🇦 BA | vlessforu",
+    "🇵🇱 Польша | vlessforu 7",
+    "🇫🇷 Франция | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 33",
+    "🇷🇺 Россия | vlessforu 34",
+    "🇷🇺 Россия | vlessforu 35",
+    "🇵🇱 Польша | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 38",
     "🇫🇷 Франция | vlessforu 9",
-    "🇫🇮 Финляндия | vlessforu 5",
+    "🇵🇱 Польша | vlessforu 10",
+    "🇨🇦 Канада | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 39",
+    "🇷🇺 Россия | vlessforu 40",
+    "🇵🇱 Польша | vlessforu 11",
+    "🇷🇺 Россия | vlessforu 41",
+    "🇷🇺 Россия | vlessforu 42",
     "🇫🇷 Франция | vlessforu 10",
-    "🇨🇿 Чехия | vlessforu 2",
-    "🇷🇺 Россия | vlessforu 6",
+    "🇫🇮 Финляндия | vlessforu 5",
+    "🇷🇺 Россия | vlessforu 43",
+    "🇷🇺 Россия | vlessforu 45",
+    "🇷🇺 Россия | vlessforu 46",
+    "🇸🇪 Швеция | vlessforu 5",
     "🇫🇷 Франция | vlessforu 11",
     "🇫🇷 Франция | vlessforu 12",
-    "🇮🇹 Италия | vlessforu 2",
-    "🇵🇱 Польша | vlessforu 7",
+    "🇷🇴 Румыния | vlessforu",
+    "🇷🇴 Румыния | vlessforu 2",
     "🇫🇷 Франция | vlessforu 13",
+    "🇵🇱 Польша | vlessforu 12",
     "🇫🇷 Франция | vlessforu 14",
-    "🇳🇱 Нидерланды | vlessforu 10",
-    "🇳🇱 Нидерланды | vlessforu 11",
-    "🇲🇩 Молдова | vlessforu 4",
-    "🇬🇧 Великобритания | vlessforu 13",
-    "🇺🇸 США | vlessforu 10",
     "🇫🇷 Франция | vlessforu 15",
+    "🇳🇱 Нидерланды | vlessforu 13",
     "🇫🇷 Франция | vlessforu 16",
+    "🇮🇹 Италия | vlessforu",
     "🇫🇷 Франция | vlessforu 17",
-    "🇺🇸 США | vlessforu 11",
-    "🇷🇺 Россия | vlessforu 7",
+    "🇷🇺 Россия | vlessforu 47",
+    "🇷🇺 Россия | vlessforu 48",
+    "🇷🇺 Россия | vlessforu 50",
+    "🇩🇪 Германия | vlessforu 11",
     "🇫🇷 Франция | vlessforu 18",
     "🇫🇷 Франция | vlessforu 19",
-    "🇳🇱 Нидерланды | vlessforu 12",
+    "🇷🇺 Россия | vlessforu 52",
+    "🇬🇧 Великобритания | vlessforu 13",
     "🇫🇷 Франция | vlessforu 20",
-    "🇱🇹 Литва | vlessforu 4",
-    "🇺🇸 США | vlessforu 12",
-    "🇬🇧 Великобритания | vlessforu 15",
-    "🇸🇪 Швеция | vlessforu 7",
-    "🇱🇹 Литва | vlessforu 5",
-    "🇭🇰 Гонконг | vlessforu 3",
-    "🇧🇦 BA | vlessforu",
-    "🇺🇸 США | vlessforu 13",
-    "🇸🇪 Швеция | vlessforu 8",
+    "🇷🇺 Россия | vlessforu 54",
+    "🇫🇷 Франция | vlessforu 21",
     "🇫🇷 Франция | vlessforu 22",
+    "🇫🇮 Финляндия | vlessforu 10",
+    "🇷🇺 Россия | vlessforu 55",
+    "🇭🇰 Гонконг | vlessforu",
+    "🇨🇿 Чехия | vlessforu 2",
+    "🇸🇬 Сингапур | vlessforu 6",
+    "🇷🇺 Россия | vlessforu 57",
+    "🇷🇺 Россия | vlessforu 58",
+    "🇸🇪 Швеция | vlessforu 8",
+    "🇺🇸 США | vlessforu 9",
     "🇫🇷 Франция | vlessforu 23",
-    "🇪🇪 Эстония | vlessforu 4",
+    "🇷🇺 Россия | vlessforu 60",
+    "🇷🇺 Россия | vlessforu 61",
+    "🇵🇱 Польша | vlessforu 16",
+    "🇳🇱 Нидерланды | vlessforu 14",
+    "🇷🇺 Россия | vlessforu 62",
+    "🇹🇼 Тайвань | vlessforu 2",
+    "🇷🇺 Россия | vlessforu 63",
     "🇫🇷 Франция | vlessforu 24",
-    "🇩🇪 Германия | vlessforu 10",
+    "🇷🇴 Румыния | vlessforu 3",
+    "🇺🇸 США | vlessforu 10",
     "🇫🇷 Франция | vlessforu 25",
-    "🇵🇱 Польша | vlessforu 11",
     "🇫🇷 Франция | vlessforu 26",
+    "🇸🇬 Сингапур | vlessforu 7",
+    "🇬🇧 Великобритания | vlessforu 16",
+    "🇺🇸 США | vlessforu 11",
+    "🇷🇺 Россия | vlessforu 65",
     "🇫🇷 Франция | vlessforu 27",
-    "🇬🇧 Великобритания | vlessforu 19",
-    "🇫🇷 Франция | vlessforu 28",
-    "🇳🇱 Нидерланды | vlessforu 15",
-    "🇸🇬 Сингапур | vlessforu 3",
-    "🇬🇧 Великобритания | vlessforu 20",
-    "🇱🇻 Латвия | vlessforu 6",
-    "🇸🇪 Швеция | vlessforu 9",
-    "🇬🇧 Великобритания | vlessforu 22",
-    "🇭🇰 Гонконг | vlessforu 4",
+    "🇪🇪 Эстония | vlessforu 4",
+    "🇬🇧 Великобритания | vlessforu 18",
     "🇫🇷 Франция | vlessforu 29",
-    "🇪🇪 Эстония | vlessforu 6",
-    "🇸🇬 Сингапур | vlessforu 4",
-    "🇳🇱 Нидерланды | vlessforu 16",
-    "🇵🇱 Польша | vlessforu 13",
-    "🇩🇪 Германия | vlessforu 13",
-    "🇵🇱 Польша | vlessforu 14",
-    "🇫🇷 Франция | vlessforu 30",
-    "🇷🇴 Румыния | vlessforu 2",
-    "🇰🇿 Казахстан | vlessforu",
-    "🇵🇱 Польша | vlessforu 15",
+    "🇷🇺 Россия | vlessforu 67",
+    "🇳🇱 Нидерланды | vlessforu 15",
+    "🇷🇺 Россия | vlessforu 68",
+    "🇳🇱 Нидерланды | vlessforu 17",
     "🇩🇪 Германия | speedvpn",
     "🇫🇮 Финляндия | steklo vpn",
     "🇳🇱 Нидерланды | steklo vpn",
@@ -4777,20 +4967,19 @@
     "🌐 Другое | newcode 46",
     "🇮🇱 Израиль | gidroksi",
     "🇮🇱 Израиль | gidroksi 3",
-    "🇮🇱 Израиль | gidroksi 4",
-    "🇺🇸 США | gidroksi",
     "🇦🇹 Австрия | hiddifyvpn",
     "🇬🇧 Великобритания | hiddifyvpn",
     "🇩🇪 Германия | hiddifyvpn",
-    "🇩🇪 Германия | hiddifyvpn 2",
     "🇱🇹 Литва | hiddifyvpn",
     "🇳🇱 Нидерланды | hiddifyvpn",
     "🇳🇱 Нидерланды | hiddifyvpn 2",
     "🇵🇱 Польша | hiddifyvpn",
     "🇵🇱 Польша | hiddifyvpn 2",
-    "🇺🇸 США | hiddifyvpn",
+    "🇵🇱 Польша | hiddifyvpn 3",
+    "🇺🇸 США | hiddifyvpn 2",
     "🇫🇷 Франция | hiddifyvpn",
-    "🇨🇿 Чехия | hiddifyvpn"
+    "🇨🇿 Чехия | hiddifyvpn",
+    "🇨🇿 Чехия | hiddifyvpn 2"
    ],
    "url": "http://www.gstatic.com/generate_204",
    "interval": 300,
@@ -4802,24 +4991,17 @@
    "proxies": [
     "🇪🇺LTE | vlessforu",
     "🇪🇺LTE | vlessforu 2",
-    "🇪🇺LTE | vlessforu 3",
     "🇪🇺LTE | vlessforu 4",
     "🇪🇺LTE | vlessforu 7",
     "🇪🇺LTE | vlessforu 8",
-    "🇪🇺LTE | vlessforu 9",
-    "🇪🇺LTE | vlessforu 10",
     "🇪🇺LTE | vlessforu 14",
+    "🇪🇺LTE | vlessforu 15",
     "🇪🇺LTE | vlessforu 16",
     "🇪🇺LTE | vlessforu 17",
     "🇪🇺LTE | vlessforu 18",
-    "🇪🇺LTE | vlessforu 21",
-    "🇪🇺LTE | vlessforu 24",
-    "🇪🇺LTE | vlessforu 26",
-    "🇪🇺LTE | vlessforu 27",
-    "🇪🇺LTE | vlessforu 28",
-    "🇪🇺LTE | vlessforu 29",
-    "🇪🇺LTE | vlessforu 30",
-    "🇪🇺LTE | vlessforu 31",
+    "🇪🇺LTE | vlessforu 19",
+    "🇪🇺LTE | vlessforu 20",
+    "🇪🇺LTE | vlessforu 23",
     "🇪🇺LTE | newcode",
     "🇪🇺LTE | newcode 2",
     "🇪🇺LTE | newcode 3",
