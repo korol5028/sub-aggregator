@@ -1,19 +1,19 @@
-OK     259  https://sub.vlessfo.ru/vlessforu/working_configs.txt
+OK     142  https://sub.vlessfo.ru/vlessforu/working_configs.txt
 OK       4  https://bit.ly/SubMain
 FAIL https://github.com/theakres/VPN/raw/main/all: HTTP Error 404: Not Found
-FAIL https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl: <urlopen error [Errno -3] Temporary failure in name resolution>
+OK       0  https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl
 FAIL https://bit.ly/SubscribeMirror#PieProject: HTTP Error 404: Not Found
 OK      56  https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt
 FAIL https://pozor.bond/sub/aeryxvpn: HTTP Error 404: Not Found
 FAIL https://tgmansion.fun/sub/4a37e8e90b4f8331: <urlopen error timed out>
 OK     184  https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56
-OK      23  https://gidroksi.fun/free
+OK       7  https://gidroksi.fun/free
 OK       0  https://sub.safecdn.eu.cc/sub
 FAIL https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven: HTTP Error 404: Not Found
-OK      16  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn
-обновлено: 2026-12-26 02:30 UTC
-серверов скачано (без дублей): 412
-подошли для автовыбора: 355
-по TCP отвечают: 306, не отвечают: 40; убрано не ответивших: 40; hysteria/UDP не проверяются
+OK      10  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn
+обновлено: 2026-12-26 08:56 UTC
+серверов скачано (без дублей): 282
+подошли для автовыбора: 228
+по TCP отвечают: 186, не отвечают: 44; убрано не ответивших: 44; hysteria/UDP не проверяются
 записей в xray.json: 20
 набор серверов у всех записей одинаковый: да
