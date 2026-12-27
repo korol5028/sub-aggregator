@@ -250,7 +250,7 @@
   "name_suffix": "🧟🧬",
   "brands_in_names": false,
   "auto_in_names": false,
-  "all_max": 0,
+  "all_max": 20,
   "same_auto_max_entries": 0,
   "same_auto_max_mb": 30,
   "check_alive": true,
@@ -259,35 +259,50 @@
   "same_auto_json": false,
   "own_first_server": true,
   "names": {
-    "all": "🚀 Балансер | Все",
-    "lte_auto": "🇪🇺 🚀 Балансер | LTE",
-    "lte_n": "🇪🇺 🔥 LTE - {n} способ",
+    "all": "⚡ Автовыбор | Все",
+    "lte_auto": "🇪🇺 📶 Автовыбор | LTE",
+    "lte_n": "🇪🇺 🔥 LTE - вариант {n}",
     "country": "{flag} {emoji} {country} - {label}",
     "labels": {
       "tcp-reality": [
         "⭐",
-        "Стабильный"
+        "Надёжный"
       ],
       "tcp-tls": [
         "⭐",
-        "Стабильный"
+        "Надёжный"
       ],
       "grpc": [
-        "👑",
-        "Быстрый"
+        "⚡",
+        "Скоростной"
       ],
       "xhttp": [
         "🔥",
-        "2 способ"
+        "Резервный"
       ],
       "ws": [
         "🔥",
-        "3 способ"
+        "Запасной"
       ],
       "hysteria": [
         "🚀",
         "UDP"
       ]
-    }
-  }
+    },
+    "author": "Автор подписки @vpnradarnet"
+  },
+  "info_title": "Sub Aggregator",
+  "info_description": "Создатель @vpnradarnet",
+  "ping_url": "http://www.gstatic.com/generate_204",
+  "ping_timeout": 5,
+  "max_ping_ms": 3000,
+  "proxy_check_max": 600,
+  "proxy_check_seconds": 300,
+  "proxy_check_batch": 60,
+  "keep_ru_sni_dead": true,
+  "xray_path": "xray",
+  "proxy_check_workers": 40,
+  "exclude_protocols": [
+    "hysteria"
+  ]
 }

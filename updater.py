@@ -1,7 +1,12 @@
 import base64
 import json
 import re
+import os
+import shutil
 import socket
+import subprocess
+import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 import urllib.parse
 import urllib.request
@@ -382,6 +387,7 @@ def write_xray(named: list) -> None:
     if not pairs:
         return
     pairs, alive_stats = sort_alive(pairs)  # живые серверы первыми
+    pairs = [p for p in pairs if p[1].get("protocol") not in CFG.get("exclude_protocols", ["hysteria"])]  # UDP/hysteria часто ломают Happ
     lte_label = CFG["keyword_rules"][0]["label"]
     order = [src["brand"] for src in CFG["sources"]]
     groups = {}
@@ -400,13 +406,17 @@ def write_xray(named: list) -> None:
     base = _interleave(pairs)[:CFG.get("all_max") or None]  # общий набор серверов для всех записей
     entries = [("all", None, base)]  # (вид записи, параметр названия, свои серверы)
     keys = sorted(groups, key=lambda k: (not k.startswith(lte_label), -len(groups[k])))
-    limit = CFG.get("max_entries", 20) - 1  # минус общая группа
+    limit = CFG.get("max_entries", 20) - 1 - (1 if _names().get("author") else 0)  # минус общая группа и строка с автором
     for k in keys[:max(limit, 0)]:
         if k.startswith(lte_label):
             entries.append(("lte_auto", None, _interleave(groups[k])))
         else:
             flag, _, country = k.partition(" ")
             entries.append(("country", (flag, country), _interleave(groups[k])))
+    if _names().get("author"):  # последняя запись: подпись автора (внутри тот же автовыбор)
+        entries.append(("author", None, base))
+    # служебная запись: Happ не показывает её как сервер, поле ниже читается как описание подписки
+    info = None  # служебная запись с пустыми outbounds могла ронять Happ; выключено
     configs = []
     for kind, arg, own in entries:
         if CFG.get("same_auto", True):
@@ -417,7 +427,7 @@ def write_xray(named: list) -> None:
             head, items = own[0], own[:AUTO_MAX]
         configs.append(_auto_config(entry_name(kind, arg, head[1]), items))
     all_cfg = configs[0]
-    (OUT / "xray.json").write_text(json.dumps(configs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (OUT / "xray.json").write_text(json.dumps(([info] if info else []) + configs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     sig = lambda c: frozenset(json.dumps({k: v for k, v in o.items() if k != "tag"}, sort_keys=True)
                               for o in c["outbounds"])
     same = len({sig(c) for c in configs}) == 1
@@ -425,7 +435,6 @@ def write_xray(named: list) -> None:
         f"обновлено: {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC",
         f"серверов скачано (без дублей): {len(named)}",
         f"подошли для автовыбора: {len(pairs)}",
-        alive_stats,
         f"записей в xray.json: {len(configs)}",
         f"набор серверов у всех записей одинаковый: {'да' if same else 'НЕТ'}",
     ]), encoding="utf-8")
@@ -480,59 +489,222 @@ def ru_sni(ob: dict) -> bool:
     return "white" in host or any(host == d or host.endswith("." + d) for d in _RU_DOMAINS)
 
 
-def _endpoint(ob: dict):
-    st = ob.get("settings", {})
+class _XrayFail(Exception):
+    pass
+
+
+_PING_CACHE = {}  # ключ outbound -> пинг в мс (None = не ответил)
+
+
+def _ob_key(ob: dict) -> str:
+    return json.dumps({k: v for k, v in ob.items() if k != "tag"}, sort_keys=True)
+
+
+def _find_xray():
+    for cand in (CFG.get("xray_path", "xray"), str(ROOT / "xray")):
+        path = shutil.which(cand) or (cand if os.path.isfile(cand) and os.access(cand, os.X_OK) else None)
+        if path:
+            return path
+    return None
+
+
+def _recv_exact(s, n: int) -> bytes:
+    buf = b""
+    while len(buf) < n:
+        chunk = s.recv(n - len(buf))
+        if not chunk:
+            raise OSError("соединение закрыто")
+        buf += chunk
+    return buf
+
+
+def _proxy_get_ms(port: int, url: str, timeout: float):
+    """GET через SOCKS5 (локальный Xray) — то же, что «пинг через прокси (GET)» в Happ. Мс или None."""
+    u = urllib.parse.urlparse(url)
+    host = u.hostname
+    path = (u.path or "/") + (f"?{u.query}" if u.query else "")
+    t0 = time.monotonic()
+    s = None
     try:
-        if ob["protocol"] == "vless":
-            v = st["vnext"][0]
-        elif ob["protocol"] == "trojan":
-            v = st["servers"][0]
+        s = socket.create_connection(("127.0.0.1", port), timeout=timeout)
+        s.settimeout(timeout)
+        s.sendall(b"\x05\x01\x00")
+        if _recv_exact(s, 2) != b"\x05\x00":
+            return None
+        s.sendall(b"\x05\x01\x00\x03" + bytes([len(host)]) + host.encode() + (u.port or 80).to_bytes(2, "big"))
+        head = _recv_exact(s, 4)
+        if head[1] != 0:
+            return None
+        if head[3] == 3:
+            n = _recv_exact(s, 1)[0] + 2
         else:
-            return None  # hysteria — это UDP, по TCP не проверить
-        return v["address"], int(v["port"])
-    except (KeyError, IndexError, ValueError, TypeError):
-        return None
-
-
-def _tcp_ok(ep) -> bool:
-    try:
-        with socket.create_connection(ep, timeout=3):
-            return True
+            n = (16 if head[3] == 4 else 4) + 2
+        _recv_exact(s, n)
+        s.sendall(f"GET {path} HTTP/1.1\r\nHost: {host}\r\nConnection: close\r\n\r\n".encode())
+        status = s.recv(256).split(b" ", 2)
+        if len(status) > 1 and status[1] in (b"200", b"204"):
+            return max(int((time.monotonic() - t0) * 1000), 1)
     except OSError:
-        return False
+        pass
+    finally:
+        if s:
+            s.close()
+    return None
+
+
+def _run_batch(xray: str, items: list, port0: int, url: str, timeout: float) -> dict:
+    """items: [(индекс, outbound)] -> {индекс: мс или None}. _XrayFail, если Xray не запустился."""
+    n = len(items)
+    cfg = {
+        "log": {"loglevel": "none"},
+        "inbounds": [{"tag": f"in{i}", "listen": "127.0.0.1", "port": port0 + i, "protocol": "socks",
+                      "settings": {"auth": "noauth", "udp": False}} for i in range(n)],
+        "outbounds": [dict(ob, tag=f"out{i}") for i, (_, ob) in enumerate(items)]
+                     + [{"tag": "direct", "protocol": "freedom"}],
+        "routing": {"domainStrategy": "AsIs",
+                    "rules": [{"type": "field", "inboundTag": [f"in{i}"], "outboundTag": f"out{i}"}
+                              for i in range(n)]},
+    }
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(cfg, f)
+        path = f.name
+    proc = subprocess.Popen([xray, "run", "-c", path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        for _ in range(80):  # ждём, пока Xray поднимет порты (до 8 с)
+            if proc.poll() is not None:
+                raise _XrayFail()
+            try:
+                socket.create_connection(("127.0.0.1", port0 + n - 1), timeout=0.2).close()
+                break
+            except OSError:
+                time.sleep(0.1)
+        else:
+            raise _XrayFail()
+        with ThreadPoolExecutor(min(n, 100)) as ex:
+            ms = list(ex.map(lambda i: _proxy_get_ms(port0 + i, url, timeout), range(n)))
+        return {idx: m for (idx, _), m in zip(items, ms)}
+    finally:
+        proc.kill()
+        proc.wait()
+        os.unlink(path)
+
+
+def _measure(xray: str, items: list, port0: int, url: str, timeout: float, deadline: float, out: dict) -> None:
+    if not items or time.time() > deadline:
+        return
+    try:
+        out.update(_run_batch(xray, items, port0, url, timeout))
+    except _XrayFail:  # один из серверов ломает конфиг — делим пополам и ищем его
+        if len(items) == 1:
+            out[items[0][0]] = None
+        else:
+            mid = len(items) // 2
+            _measure(xray, items[:mid], port0, url, timeout, deadline, out)
+            _measure(xray, items[mid:], port0, url, timeout, deadline, out)
 
 
 def sort_alive(pairs: list):
-    """Порядок серверов: ответившие по TCP и маскирующиеся под российский сайт, затем просто ответившие,
-    затем hysteria/UDP (не проверить). Не ответившие убираются (drop_dead) или идут в самый конец.
-    Первый сервер становится запасным в автовыборе, поэтому он должен быть рабочим."""
+    """Пинг каждого сервера через прокси (GET, как в Happ): рабочие по возрастанию пинга, нерабочие и
+    слишком медленные убираются (drop_dead). «Белые» серверы с российским SNI не убираем: с GitHub
+    они могут не отвечать, хотя у тебя работают. Первый сервер становится запасным в автовыборе."""
     if not CFG.get("check_alive", True) or not pairs:
-        return pairs, "проверка TCP отключена"
-    eps = [_endpoint(p[1]) for p in pairs]
-    uniq = list({e for e in eps if e})
-    with ThreadPoolExecutor(64) as ex:
-        res = dict(zip(uniq, ex.map(_tcp_ok, uniq)))
+        return pairs, "проверка пинга отключена"
+    xray = _find_xray()
+    if not xray:
+        return pairs, "xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись"
+    url = CFG.get("ping_url", "http://www.gstatic.com/generate_204")
+    timeout = CFG.get("ping_timeout", 6)
+    deadline = time.time() + CFG.get("proxy_check_seconds", 900)
+    batch = max(CFG.get("proxy_check_batch", 150), 1)
+    port0 = CFG.get("proxy_check_port", 21000)
 
-    def rank(i):
-        if eps[i] is None:
-            return 2
-        if not res[eps[i]]:
-            return 3
-        return 0 if ru_sni(pairs[i][1]) else 1
+    pending, seen = [], set()
+    for i, p in enumerate(pairs[:CFG.get("proxy_check_max", 4000)]):
+        k = _ob_key(p[1])
+        if k not in _PING_CACHE and k not in seen:
+            seen.add(k)
+            pending.append((i, p[1]))
+    res = {}
+    # как в halyava_vpn/pinger.py: пачки маленькие (каждая — свой Xray с отдельными SOCKS-портами),
+    # пачки идут параллельно, общий бюджет времени ограничивает проверку
+    starts = list(range(0, len(pending), batch))
+    workers = max(CFG.get("proxy_check_workers", 20), 1)
+    with ThreadPoolExecutor(workers) as ex:
+        futs = [ex.submit(_measure, xray, pending[a:a + batch], port0 + a, url, timeout, deadline, res)
+                for a in starts]
+        for f in futs:
+            f.result()
+    for i, ob in pending:
+        if i in res:
+            _PING_CACHE[_ob_key(ob)] = res[i]
 
-    ranks = [rank(i) for i in range(len(pairs))]
-    alive = sum(1 for r in ranks if r < 2)
-    dead = sum(1 for r in ranks if r == 3)
+    max_ms = CFG.get("max_ping_ms", 3000)
+    keep_ru = CFG.get("keep_ru_sni_dead", True)
+
+    def rank(p):
+        k = _ob_key(p[1])
+        if k not in _PING_CACHE:
+            return (2, 0)  # не успели проверить
+        ms = _PING_CACHE[k]
+        if ms is not None and ms <= max_ms:
+            return (0, ms)
+        return (1, 0) if keep_ru and ru_sni(p[1]) else (3, 0)
+
+    ranks = [rank(p) for p in pairs]
+    good = sorted(r[1] for r in ranks if r[0] == 0)
+    dead = sum(1 for r in ranks if r[0] == 3)
+    unchecked = sum(1 for r in ranks if r[0] == 2)
     order = sorted(range(len(pairs)), key=lambda i: ranks[i])  # сортировка устойчивая
-    note = "мёртвые стоят в конце"
+    note = "не ответившие стоят в конце"
     if CFG.get("drop_dead", True):
-        if alive + dead and alive / (alive + dead) >= 0.05:
-            order = [i for i in order if ranks[i] != 3]
-            note = f"убрано не ответивших: {dead}"
+        if good and len(good) / (len(good) + dead) >= 0.03:
+            order = [i for i in order if ranks[i][0] != 3]
+            note = f"убрано не ответивших и медленнее {max_ms} мс: {dead}"
         else:
-            note = "проверка не сработала (почти все не ответили), мёртвые не убраны"
-    stats = f"по TCP отвечают: {alive}, не отвечают: {dead}; {note}; hysteria/UDP не проверяются"
+            note = "почти никто не ответил, проверка ненадёжна — ничего не убрано"
+    median = good[len(good) // 2] if good else "-"
+    stats = (f"пинг через прокси (GET): ответили {len(good)}, не ответили {dead}, не проверено {unchecked}; "
+             f"медианный пинг {median} мс; {note}")
     return [pairs[i] for i in order], stats
+
+
+DEFAULT_NAMES = {
+    "all": "⚡ Автовыбор | Все",
+    "lte_auto": "🇪🇺 📶 Автовыбор | LTE",
+    "lte_n": "🇪🇺 🔥 LTE - вариант {n}",
+    "country": "{flag} {emoji} {country} - {label}",
+    "labels": {
+        "tcp-reality": [
+            "⭐",
+            "Надёжный"
+        ],
+        "tcp-tls": [
+            "⭐",
+            "Надёжный"
+        ],
+        "grpc": [
+            "⚡",
+            "Скоростной"
+        ],
+        "xhttp": [
+            "🔥",
+            "Резервный"
+        ],
+        "ws": [
+            "🔥",
+            "Запасной"
+        ],
+        "hysteria": [
+            "🚀",
+            "UDP"
+        ]
+    },
+    "author": "Автор подписки @vpnradarnet"
+}
+
+
+def _names() -> dict:
+    return {**DEFAULT_NAMES, **CFG.get("names", {})}  # работает и без блока names в config.json
 
 
 def kind_of(ob: dict) -> str:
@@ -548,14 +720,32 @@ def kind_of(ob: dict) -> str:
 
 def entry_name(kind: str, arg, head_ob: dict) -> str:
     """Название записи в стиле «⭐ Германия - Стабильный», «🚀 Балансер | LTE»."""
-    N = CFG["names"]
+    N = _names()
     if kind == "country":
         flag, country = arg
         emoji, label = N["labels"].get(kind_of(head_ob), N["labels"]["tcp-reality"])
         return N["country"].format(flag=flag, emoji=emoji, country=country, label=label)
     if kind == "lte_n":
         return N["lte_n"].format(n=arg)
+    if kind == "author":
+        return N["author"]
     return N[kind]
+
+
+def filter_named(named: list):
+    """Пинг через прокси для всех серверов: нерабочие убираем, рабочие по возрастанию пинга."""
+    pairs, others = [], []
+    for link, name in named:
+        try:
+            ob = to_xray(link, "srv")
+        except Exception:
+            ob = None
+        if ob:
+            pairs.append((name, ob, link))
+        else:
+            others.append((link, name))  # vmess/ss и т.п. — через Xray здесь не проверяем, оставляем
+    kept, stats = sort_alive(pairs)
+    return [(l, n) for n, _, l in kept] + others, stats
 
 
 def main() -> None:
@@ -591,6 +781,11 @@ def main() -> None:
             named.append((link, name))
         except Exception:
             continue
+
+    named, check_stats = filter_named(named)
+    REPORT.append(check_stats)
+    print(check_stats)
+    result = [set_name(l, n) for l, n in named]
 
     OUT.mkdir(exist_ok=True)
     plain = "\n".join(result)
