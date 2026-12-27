@@ -253,7 +253,7 @@
   "all_max": 20,
   "same_auto_max_entries": 0,
   "same_auto_max_mb": 30,
-  "check_alive": true,
+  "check_alive": false,
   "drop_dead": true,
   "same_auto": true,
   "same_auto_json": false,
