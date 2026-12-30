@@ -419,14 +419,16 @@ def write_xray(named: list) -> None:
         entries.append(("author", None, base))
     # служебная запись: Happ не показывает её как сервер, поле ниже читается как описание подписки
     info = None  # служебная запись с пустыми outbounds могла ронять Happ; выключено
+    cap = CFG.get("all_max") or None
     configs = []
     for kind, arg, own in entries:
-        if CFG.get("same_auto", True) and kind != "country":  # страны: только свои обычные серверы
-            # везде один и тот же набор серверов; первым стоит свой (рабочий) сервер записи
-            head = own[0] if CFG.get("own_first_server", True) else base[0]
-            items = ([head] + [x for x in base if x[1] is not head[1]])[:CFG.get('all_max') or None]
-        else:
-            head, items = own[0], own[:CFG.get('all_max') or AUTO_MAX]
+        if kind == "all":  # общий автовыбор: все серверы
+            items = base[:cap]
+        elif kind == "lte_auto":  # LTE-записи: сначала LTE-серверы, потом остальные
+            items = (own + [x for x in base if all(x[1] is not y[1] for y in own)])[:cap]
+        else:  # страны: только свои обычные серверы
+            items = own[:cap]
+        head = items[0]
         configs.append(_auto_config(entry_name(kind, arg, head[1]), items))
     configs.sort(key=lambda c: 2 if "Автор" in c["remarks"] else (1 if "LTE" in c["remarks"] else 0))  # LTE внизу
     all_cfg = configs[0]
@@ -578,7 +580,6 @@ def _run_batch(xray: str, items: list, port0: int, url: str, timeout: float) -> 
     try:
         for _ in range(80):  # ждём, пока Xray поднимет порты (до 8 с)
             if proc.poll() is not None:
-                global _XRAY_ERR
                 tail = errlog.read_text(encoding="utf-8", errors="ignore").strip().splitlines()
                 _XRAY_ERR = (tail[-1] if tail else f"код {proc.returncode}")[:200]
                 raise _XrayFail()
@@ -613,6 +614,7 @@ def _measure(xray: str, items: list, port0: int, url: str, timeout: float, deadl
 
 
 def sort_alive(pairs: list):
+    global _XRAY_ERR
     """Пинг каждого сервера через прокси (GET, как в Happ): рабочие по возрастанию пинга, нерабочие и
     слишком медленные убираются (drop_dead). «Белые» серверы с российским SNI не убираем: с GitHub
     они могут не отвечать, хотя у тебя работают. Первый сервер становится запасным в автовыборе."""
@@ -642,7 +644,11 @@ def sort_alive(pairs: list):
         futs = [ex.submit(_measure, xray, pending[a:a + batch], port0 + a, url, timeout, deadline, res)
                 for a in starts]
         for f in futs:
-            f.result()
+            try:
+                f.result()
+            except Exception as e:  # нет xray, битый конфиг и т.п. — не роняем сборку
+                global _XRAY_ERR
+                _XRAY_ERR = f"{type(e).__name__}: {e}"[:200]
     for i, ob in pending:
         if i in res:
             _PING_CACHE[_ob_key(ob)] = res[i]

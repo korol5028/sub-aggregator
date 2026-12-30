@@ -63,6 +63,10 @@
     {
       "url": "https://pozor.bond/sub/crya13fnly",
       "brand": "crya13fnly"
+    },
+    {
+      "url": "https://zerosub.zerovpn-sub.workers.dev/?id=6430746058-b8b168004abe",
+      "brand": "zerosub"
     }
   ],
   "keyword_rules": [
@@ -267,14 +271,14 @@
   "name_suffix": "🧟🧬",
   "brands_in_names": false,
   "auto_in_names": false,
-  "all_max": 30,
+  "all_max": 50,
   "same_auto_max_entries": 0,
   "same_auto_max_mb": 30,
   "check_alive": true,
   "drop_dead": true,
   "same_auto": true,
   "same_auto_json": false,
-  "own_first_server": true,
+  "own_first_server": false,
   "names": {
     "all": "⚡ Автовыбор | Все",
     "lte_auto": "🇪🇺 📶 Автовыбор | LTE",
