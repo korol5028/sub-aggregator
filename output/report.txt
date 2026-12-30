@@ -15,7 +15,7 @@ OK      25  https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026
 OK       1  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum
 OK       4  https://pozor.bond/sub/crya13fnly
 xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись
-обновлено: 2026-12-30 03:35 UTC
+обновлено: 2026-12-30 03:41 UTC
 серверов скачано (без дублей): 477
 подошли для автовыбора: 358
 записей в xray.json: 20
