@@ -51,6 +51,18 @@
     {
       "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn",
       "brand": "hiddifyvpn"
+    },
+    {
+      "url": "https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026",
+      "brand": "zero-sub"
+    },
+    {
+      "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
+      "brand": "sigridforum"
+    },
+    {
+      "url": "https://pozor.bond/sub/crya13fnly",
+      "brand": "crya13fnly"
     }
   ],
   "keyword_rules": [
@@ -62,7 +74,12 @@
         "бел(ые|ый)\\s+спис",
         "\\bбс\\b",
         "улиц",
-        "моб(ильн)?"
+        "моб(ильн)?",
+        "обход",
+        "bypass",
+        "whitelist",
+        "белые",
+        "мобил"
       ]
     }
   ],
@@ -250,7 +267,7 @@
   "name_suffix": "🧟🧬",
   "brands_in_names": false,
   "auto_in_names": false,
-  "all_max": 20,
+  "all_max": 30,
   "same_auto_max_entries": 0,
   "same_auto_max_mb": 30,
   "check_alive": false,

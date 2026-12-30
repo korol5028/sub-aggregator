@@ -419,13 +419,14 @@ def write_xray(named: list) -> None:
     info = None  # служебная запись с пустыми outbounds могла ронять Happ; выключено
     configs = []
     for kind, arg, own in entries:
-        if CFG.get("same_auto", True):
+        if CFG.get("same_auto", True) and kind != "country":  # страны: только свои обычные серверы
             # везде один и тот же набор серверов; первым стоит свой (рабочий) сервер записи
             head = own[0] if CFG.get("own_first_server", True) else base[0]
-            items = [head] + [x for x in base if x[1] is not head[1]]
+            items = ([head] + [x for x in base if x[1] is not head[1]])[:CFG.get('all_max') or None]
         else:
-            head, items = own[0], own[:AUTO_MAX]
+            head, items = own[0], own[:CFG.get('all_max') or AUTO_MAX]
         configs.append(_auto_config(entry_name(kind, arg, head[1]), items))
+    configs.sort(key=lambda c: 2 if "Автор" in c["remarks"] else (1 if "LTE" in c["remarks"] else 0))  # LTE внизу
     all_cfg = configs[0]
     (OUT / "xray.json").write_text(json.dumps(([info] if info else []) + configs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     sig = lambda c: frozenset(json.dumps({k: v for k, v in o.items() if k != "tag"}, sort_keys=True)
