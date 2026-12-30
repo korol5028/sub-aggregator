@@ -496,7 +496,8 @@ class _XrayFail(Exception):
     pass
 
 
-_PING_CACHE = {}  # ключ outbound -> пинг в мс (None = не ответил)
+_PING_CACHE = {}
+_XRAY_ERR = None  # ключ outbound -> пинг в мс (None = не ответил)
 
 
 def _ob_key(ob: dict) -> str:
@@ -571,10 +572,15 @@ def _run_batch(xray: str, items: list, port0: int, url: str, timeout: float) -> 
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(cfg, f)
         path = f.name
-    proc = subprocess.Popen([xray, "run", "-c", path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    errlog = ROOT / "xray_err.log"
+    with open(errlog, "w", encoding="utf-8") as ef:
+        proc = subprocess.Popen([xray, "run", "-c", path], stdout=ef, stderr=ef)
     try:
         for _ in range(80):  # ждём, пока Xray поднимет порты (до 8 с)
             if proc.poll() is not None:
+                global _XRAY_ERR
+                tail = errlog.read_text(encoding="utf-8", errors="ignore").strip().splitlines()
+                _XRAY_ERR = (tail[-1] if tail else f"код {proc.returncode}")[:200]
                 raise _XrayFail()
             try:
                 socket.create_connection(("127.0.0.1", port0 + n - 1), timeout=0.2).close()
@@ -643,6 +649,9 @@ def sort_alive(pairs: list):
 
     max_ms = CFG.get("max_ping_ms", 3000)
     keep_ru = CFG.get("keep_ru_sni_dead", True)
+
+    if _XRAY_ERR and not any(v is not None for v in res.values()):
+        return pairs, f"xray не запустился, пинг не применён: {_XRAY_ERR}"
 
     def rank(p):
         k = _ob_key(p[1])
