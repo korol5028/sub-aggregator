@@ -366,6 +366,8 @@ def _auto_config(title: str, items: list) -> dict:
 
 
 def _interleave(pairs: list) -> list:
+    if CFG.get("fastest_first", True):
+        return list(pairs)  # уже отсортировано по пингу
     """Чередуем источники (по бренду), чтобы в авто-группу попали серверы из всех."""
     buckets = {}
     for name, ob in pairs:

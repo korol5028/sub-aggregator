@@ -270,7 +270,7 @@
   "all_max": 30,
   "same_auto_max_entries": 0,
   "same_auto_max_mb": 30,
-  "check_alive": false,
+  "check_alive": true,
   "drop_dead": true,
   "same_auto": true,
   "same_auto_json": false,
@@ -313,13 +313,14 @@
   "ping_url": "http://www.gstatic.com/generate_204",
   "ping_timeout": 5,
   "max_ping_ms": 3000,
-  "proxy_check_max": 600,
-  "proxy_check_seconds": 300,
+  "proxy_check_max": 100000,
+  "proxy_check_seconds": 2400,
   "proxy_check_batch": 60,
   "keep_ru_sni_dead": true,
   "xray_path": "xray",
   "proxy_check_workers": 40,
   "exclude_protocols": [
     "hysteria"
-  ]
+  ],
+  "fastest_first": true
 }
