@@ -1,93 +1,41 @@
 {
   "sources": [
-    {
-      "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
-      "brand": "vlessforu"
-    },
-    {
-      "url": "https://bit.ly/SubMain",
-      "brand": "speedvpn"
-    },
-    {
-      "url": "https://github.com/theakres/VPN/raw/main/all",
-      "brand": "akresvpn"
-    },
-    {
-      "url": "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
-      "brand": "Роскомпозор"
-    },
-    {
-      "url": "https://bit.ly/SubscribeMirror#PieProject",
-      "brand": "PieProject"
-    },
-    {
-      "url": "https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt",
-      "brand": "steklo vpn"
-    },
-    {
-      "url": "https://pozor.bond/sub/aeryxvpn",
-      "brand": "aeryxvpn"
-    },
-    {
-      "url": "https://tgmansion.fun/sub/4a37e8e90b4f8331",
-      "brand": "tgmansion"
-    },
-    {
-      "url": "https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56",
-      "brand": "newcode"
-    },
-    {
-      "url": "https://gidroksi.fun/free",
-      "brand": "gidroksi"
-    },
-    {
-      "url": "https://sub.safecdn.eu.cc/sub",
-      "brand": "safecdn"
-    },
-    {
-      "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
-      "brand": "HavenVPN"
-    },
-    {
-      "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn",
-      "brand": "hiddifyvpn"
-    },
-    {
-      "url": "https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026",
-      "brand": "zero-sub"
-    },
-    {
-      "url": "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
-      "brand": "sigridforum"
-    },
-    {
-      "url": "https://pozor.bond/sub/crya13fnly",
-      "brand": "crya13fnly"
-    },
-    {
-      "url": "https://zerosub.zerovpn-sub.workers.dev/?id=6430746058-b8b168004abe",
-      "brand": "zerosub"
-    }
+    "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
+    "https://bit.ly/SubMain",
+    "https://github.com/theakres/VPN/raw/main/all",
+    "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
+    "https://bit.ly/SubscribeMirror#PieProject",
+    "https://sub-steklo-pluse.apruxdomain.shop/configs/okeania_auto.txt",
+    "https://pozor.bond/sub/aeryxvpn",
+    "https://tgmansion.fun/sub/4a37e8e90b4f8331",
+    "https://notfreesubnewcode.newcodevless.workers.dev/3c0d5cf434d9be6230e74c0ac9c014b0c17c4990b27ef7141b6a290ce0fb7c56",
+    "https://gidroksi.fun/free",
+    "https://sub.safecdn.eu.cc/sub",
+    "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
+    "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn",
+    "https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026",
+    "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
+    "https://pozor.bond/sub/crya13fnly",
+    "https://zerosub.zerovpn-sub.workers.dev/?id=6430746058-b8b168004abe"
   ],
-  "keyword_rules": [
-    {
-      "label": "🇪🇺LTE",
-      "patterns": [
-        "lte",
-        "white\\s?-?list",
-        "бел(ые|ый)\\s+спис",
-        "\\bбс\\b",
-        "улиц",
-        "моб(ильн)?",
-        "обход",
-        "bypass",
-        "whitelist",
-        "белые",
-        "мобил"
-      ]
-    }
+  "max_entries": 20,
+  "max_per_group": 100,
+  "name_suffix": "🧟🧬",
+  "all_name": "🇪🇺Автовыбор",
+  "lte_name": "🇪🇺LTE автовыбор",
+  "lte_patterns": [
+    "lte",
+    "white\\s?-?list",
+    "бел(ые|ый)\\s+спис",
+    "\\bбс\\b",
+    "улиц",
+    "моб(ильн)?",
+    "обход",
+    "bypass",
+    "whitelist",
+    "белые",
+    "мобил"
   ],
-  "fallback": "🌐 Другое",
   "countries": {
     "CH": "Швейцария",
     "DE": "Германия",
@@ -267,18 +215,14 @@
     "domain:xn--90aivcdt6dxbc.xn--p1ai",
     "domain:xn--b1aew.xn--p1ai"
   ],
-  "max_entries": 20,
-  "name_suffix": "🧟🧬",
-  "brands_in_names": false,
-  "auto_in_names": false,
+  "country_name": "{flag} {country}",
+  "lte_groups": 5,
+  "lte_group_name": "🇪🇺LTE {n}",
+  "same_auto": true,
   "all_max": 50,
-  "same_auto_max_entries": 0,
-  "same_auto_max_mb": 30,
   "check_alive": true,
   "drop_dead": true,
-  "same_auto": true,
-  "same_auto_json": false,
-  "own_first_server": false,
+  "own_first_server": true,
   "names": {
     "all": "⚡ Автовыбор | Все",
     "lte_auto": "🇪🇺 📶 Автовыбор | LTE",
@@ -312,7 +256,7 @@
     },
     "author": "Автор подписки @vpnradarnet"
   },
-  "info_title": "Sub Aggregator",
+  "info_title": "VPN Frankenstein",
   "info_description": "Создатель @vpnradarnet",
   "ping_url": "http://www.gstatic.com/generate_204",
   "ping_timeout": 5,
@@ -326,5 +270,6 @@
   "exclude_protocols": [
     "hysteria"
   ],
-  "fastest_first": true
+  "fastest_first": true,
+  "lte_by_sni": false
 }
