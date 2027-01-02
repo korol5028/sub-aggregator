@@ -15,8 +15,8 @@ OK      25  https://zero-sub-vpn-f7zn.vercel.app/api/sub?key=bunker2026
 OK      64  https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum
 OK      12  https://pozor.bond/sub/crya13fnly
 OK       1  https://zerosub.zerovpn-sub.workers.dev/?id=6430746058-b8b168004abe
-обновлено: 2027-01-02 16:27 UTC
-уникальных серверов скачано: 457
+обновлено: 2027-01-02 17:29 UTC
+уникальных серверов скачано: 458
 из них в автовыборе: 50
 xray не найден: пинг через прокси не измерен, состав и порядок серверов не менялись
 записей в подписке: 20
